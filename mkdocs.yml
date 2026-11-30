@@ -1,0 +1,134 @@
+# Builds the primer as a static website with Zensical, which reads this
+# MkDocs-style settings file as it is. See WEBSITE.md for how to preview it and
+# how to publish it.
+
+site_name: "Help Me Help You: The Friendly AI Primer"
+site_description: >-
+  A friendly, plain-English primer on working well with an AI assistant,
+  at home and at work.
+# site_url: https://primer.example.com/   # fill in once you know the address
+
+# The pages live next to this file, so the docs folder is this folder.
+docs_dir: .
+site_dir: site
+
+# A folder called templates/ is often left out by default; the primer's
+# templates are pages, so they're let back in here. The rest keeps the
+# build's own files off the website.
+exclude_docs: |
+  !/templates/
+  /mkdocs.yml
+  /site/
+  /overrides/
+  /requirements.txt
+  /CLAUDE.md
+  /AGENTS.md
+  /handoffs/
+  /IDEAS.md
+  /setup/
+
+theme:
+  name: material
+  custom_dir: overrides
+  font: false            # use the reader's own fonts, no calls to a font service
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - toc.follow
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - tables
+  - sane_lists          # keeps a list that starts at 20 numbered from 20
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.snippets:     # lets SET-ME-UP.md include setup/WALKTHROUGH.md as it is
+      base_path: ["."]
+      check_paths: true
+
+extra:
+  # true asks search engines not to list the site, so only people with the
+  # link find it. Set it to false to let it show up in searches.
+  noindex: true
+
+# With --strict, a link to a page or a heading that doesn't exist stops the
+# build. A page left out of nav: below doesn't: it's built, with no menu entry.
+validation:
+  not_found: warn
+  anchors: warn
+
+nav:
+  - Home: README.md
+  - Foreword: FOREWORD.md
+  - Help me help you: HELP-ME-HELP-YOU.md
+  - Let your assistant set you up: SET-ME-UP.md
+  - The ten habits: HABITS.md
+  - Getting better at it: GETTING-BETTER.md
+  - Everyday examples: EXAMPLES.md
+  - Prompts to copy: PROMPTS.md
+  - Sample rules notes: SAMPLE-RULES.md
+  - Cheat sheet: CHEATSHEET.md
+  - Common questions: FAQ.md
+  - Templates:
+      - How to use them: templates/README.md
+      - About me: templates/ABOUT-ME.example.md
+      - Rules note for any AI app: templates/INSTRUCTIONS.example.md
+      - What we decided: templates/DECISIONS.example.md
+      - A plan: templates/PLAN.example.md
+      - Where we left off: templates/HANDOFF.example.md
+      - Someday list: templates/IDEAS.example.md
+      - Rules file for a repo: templates/CLAUDE.example.md
+      - A subject repo's README: templates/SUBJECT-README.example.md
+  - Afterword: AFTERWORD.md
+  - Keeping your notes:
+      - Notes on your phone: NOTES-ON-YOUR-PHONE.md
+      - GitHub without the terminal: GITHUB-ON-THE-WEB.md
+  - The technical setup:
+      - Start here: GITHUB.md
+      - Working with Git: WORKING-WITH-GIT.md
+      - Scripts and automation: AUTOMATION.md
+  - Technical edition:
+      - Start here: technical/README.md
+      - Guardrails: technical/GUARDRAILS.md
+      - Workflows: technical/WORKFLOWS.md
+      - Verifying the work: technical/VERIFYING.md
+      - Worked examples: technical/EXAMPLES.md
+      - Rules files: technical/RULES-FILES.md
+      - Cheat sheet: technical/CHEATSHEET.md
+      - Templates:
+          - How to use them: technical/templates/README.md
+          - A repo rules file: technical/templates/AGENTS.example.md
+          - A plan: technical/templates/PLAN.example.md
+          - A handoff note: technical/templates/HANDOFF.example.md
+          - A runbook: technical/templates/RUNBOOK.example.md
+          - An eval: technical/templates/EVAL.example.md
+          - A decision record: technical/templates/ADR.example.md
+  - About this guide:
+      - How this website is built: WEBSITE.md
+      - How to contribute: CONTRIBUTING.md
+      - Licence: LICENSE.md

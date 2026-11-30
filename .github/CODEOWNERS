@@ -1,0 +1,12 @@
+# The files that tell an AI assistant how to behave, in this repo or in a reader's
+# own setup (setup/), and the files that build and publish the website. GitHub asks
+# the owner to review any change to them.
+/CLAUDE.md          @YSFish
+/AGENTS.md          @YSFish
+/.claude/           @YSFish
+/setup/             @YSFish
+/.github/           @YSFish
+/.do/               @YSFish
+/mkdocs.yml         @YSFish
+/overrides/         @YSFish
+/requirements.txt   @YSFish

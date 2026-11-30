@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {% if config.extra.noindex %}
+    <meta name="robots" content="noindex, nofollow">
+  {% endif %}
+  <style>
+    /* A Copy button on each prompt. Prompts are quote blocks; the "At work:"
+       notes are quote blocks too, but start with bold text and get no button. */
+    .md-typeset blockquote.prompt { position: relative; padding-right: 4.5em;
+                                    color: var(--md-default-fg-color); }
+    .md-typeset .prompt-copy {
+      position: absolute; top: 0.4em; right: 0.4em;
+      padding: 0.2em 0.6em; font-size: 0.7rem; cursor: pointer;
+      color: var(--md-default-fg-color--light);
+      border: 1px solid var(--md-default-fg-color--lighter); border-radius: 0.2em;
+      background: var(--md-default-bg-color);
+    }
+    .md-typeset .prompt-copy:hover,
+    .md-typeset .prompt-copy:focus { color: var(--md-accent-fg-color);
+                                     border-color: var(--md-accent-fg-color); }
+    /* The "Copy the walkthrough" buttons on SET-ME-UP.md. */
+    .md-typeset .walkthrough-copy { cursor: pointer; margin: 0.4em 0 0.8em; }
+  </style>
+{% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  <script>
+    // Puts the prompt's words on the clipboard as plain text: paragraphs
+    // separated by a blank line, list items starting with "- ", and numbered
+    // items with their numbers.
+    function promptText(quote) {
+      var parts = [];
+      quote.querySelectorAll(":scope > p, :scope > ul, :scope > ol").forEach(function (el) {
+        if (el.tagName === "UL" || el.tagName === "OL") {
+          var n = parseInt(el.getAttribute("start") || "1", 10);
+          parts.push(Array.from(el.children).map(function (li, i) {
+            var mark = el.tagName === "OL" ? (n + i) + ". " : "- ";
+            return mark + li.innerText.replace(/\s+/g, " ").trim();
+          }).join("\n"));
+        } else {
+          parts.push(el.innerText.replace(/\s+/g, " ").trim());
+        }
+      });
+      return parts.join("\n\n");
+    }
+
+    function addPromptButtons() {
+      document.querySelectorAll(".md-content blockquote").forEach(function (quote) {
+        if (quote.classList.contains("prompt")) return;
+        var first = quote.querySelector(":scope > p");
+        if (first && first.firstElementChild &&
+            first.firstElementChild.tagName === "STRONG" &&
+            first.innerText.trim().indexOf(first.firstElementChild.innerText) === 0) {
+          return;  // an "At work:" style note, not a prompt
+        }
+        quote.classList.add("prompt");
+        var button = document.createElement("button");
+        button.type = "button";
+        button.className = "prompt-copy";
+        button.textContent = "Copy";
+        button.setAttribute("aria-label", "Copy this prompt");
+        button.addEventListener("click", function () {
+          navigator.clipboard.writeText(promptText(quote)).then(function () {
+            button.textContent = "Copied";
+            setTimeout(function () { button.textContent = "Copy"; }, 2000);
+          });
+        });
+        quote.appendChild(button);
+      });
+    }
+
+    // The "Copy the walkthrough" buttons copy the walkthrough box on SET-ME-UP.md:
+    // the first code box after the "The walkthrough" heading.
+    function addWalkthroughButtons() {
+      var heading = document.getElementById("the-walkthrough");
+      if (!heading) return;
+      var el = heading.nextElementSibling, code = null;
+      while (el && !code) {
+        code = el.querySelector("pre code");
+        el = el.nextElementSibling;
+      }
+      if (!code) return;
+      document.querySelectorAll(".walkthrough-copy").forEach(function (button) {
+        button.addEventListener("click", function () {
+          navigator.clipboard.writeText(code.innerText).then(function () {
+            button.textContent = "Copied. Now paste it into a new conversation";
+            setTimeout(function () {
+              button.textContent = "Copy the walkthrough";
+            }, 4000);
+          });
+        });
+      });
+    }
+
+    function addButtons() {
+      addPromptButtons();
+      addWalkthroughButtons();
+    }
+
+    if (typeof document$ !== "undefined") {
+      document$.subscribe(addButtons);   // pages loaded without a full reload
+    } else {
+      document.addEventListener("DOMContentLoaded", addButtons);
+    }
+  </script>
+{% endblock %}

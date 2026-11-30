@@ -1,0 +1,8 @@
+# The built website; it is made fresh from the pages each time.
+site/
+
+# The Python setup for previewing it on your own computer.
+.venv/
+
+# Zensical's build cache, which makes the next build faster.
+.cache/

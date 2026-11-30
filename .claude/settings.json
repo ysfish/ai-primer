@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git push *)",
+      "Bash(git -C * push *)",
+      "Bash(git -c push.negotiate=true push *)",
+      "Bash(git -C * -c push.negotiate=true push *)"
+    ],
+    "deny": [
+      "Bash(git *push*--force*)",
+      "Bash(git *push* -f*)",
+      "Bash(git *push*+*)",
+      "Bash(git *push*--mirror*)",
+      "Bash(git *push*--delete*)",
+      "Bash(git *push* -d *)",
+      "Bash(git *push* :*)"
+    ]
+  }
+}
