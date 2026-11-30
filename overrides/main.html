@@ -19,6 +19,8 @@
     .md-typeset .prompt-copy:hover,
     .md-typeset .prompt-copy:focus { color: var(--md-accent-fg-color);
                                      border-color: var(--md-accent-fg-color); }
+    /* Notes meant only for people reading the page on GitHub, which drops the class. */
+    .md-typeset .github-only { display: none; }
     /* The "Copy the walkthrough" buttons on SET-ME-UP.md. */
     .md-typeset .walkthrough-copy { cursor: pointer; margin: 0.4em 0 0.8em; }
   </style>
@@ -83,7 +85,10 @@
       }
       if (!code) return;
       document.querySelectorAll(".walkthrough-copy").forEach(function (button) {
-        button.addEventListener("click", function () {
+        // On GitHub the button is a plain link to the walkthrough as text. On the
+        // website it copies instead.
+        button.addEventListener("click", function (event) {
+          event.preventDefault();
           navigator.clipboard.writeText(code.innerText).then(function () {
             button.textContent = "Copied. Now paste it into a new conversation";
             setTimeout(function () {

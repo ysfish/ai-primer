@@ -3,6 +3,13 @@
 <!-- nav-top -->
 [← Back to the start](README.md)
 
+<p class="github-only"><strong>Reading this on GitHub?</strong> The boxes on this page
+are filled in when the website is built, so here they look empty. Open
+<a href="https://github.com/ysfish/ai-primer/blob/main/setup/WALKTHROUGH.md">the
+walkthrough itself</a> and use GitHub's copy button for the whole file, at the top
+right of it. The skill and coding-agent files are in
+<a href="https://github.com/ysfish/ai-primer/tree/main/setup">the setup folder</a>.</p>
+
 You don't have to set up your notes by hand. The walkthrough at the bottom of this page
 is a set of instructions written for your AI assistant. Give it to the assistant, say
 "set me up", and it walks you through the whole setup, one step at a time, at your
@@ -84,7 +91,7 @@ Open the agent in that folder and say "set me up".
 
 ## The walkthrough
 
-<button type="button" class="md-button md-button--primary walkthrough-copy">Copy the walkthrough</button>
+<a class="md-button md-button--primary walkthrough-copy" href="https://raw.githubusercontent.com/ysfish/ai-primer/main/setup/WALKTHROUGH.md">Copy the walkthrough</a>
 
 Press the button, then paste into a new conversation and say "set me up". If the
 button doesn't work on your phone, [open the walkthrough as plain text](https://raw.githubusercontent.com/ysfish/ai-primer/main/setup/WALKTHROUGH.md),
@@ -96,7 +103,7 @@ This is what you're copying, if you'd like to read it first:
 --8<-- "setup/WALKTHROUGH.md"
 ````
 
-<button type="button" class="md-button md-button--primary walkthrough-copy">Copy the walkthrough</button>
+<a class="md-button md-button--primary walkthrough-copy" href="https://raw.githubusercontent.com/ysfish/ai-primer/main/setup/WALKTHROUGH.md">Copy the walkthrough</a>
 
 ---
 
