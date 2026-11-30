@@ -1,0 +1,57 @@
+# Builds a temporary copy of the website for every pull request into main, and
+# comments the preview link on the pull request. More commits on the branch update
+# the same preview. See WEBSITE.md, "Previews for pull requests".
+name: Preview site
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: preview-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    # Only branches in this repo get a preview. Pull requests from forks never see
+    # the DigitalOcean token.
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@v4
+
+      - name: Deploy a preview to App Platform
+        id: deploy
+        uses: digitalocean/app_action/deploy@v2
+        with:
+          token: ${{ secrets.DIGITALOCEAN_ACCESS_TOKEN }}
+          deploy_pr_preview: "true"
+
+      - name: Comment the preview link
+        uses: actions/github-script@v7
+        with:
+          script: |
+            github.rest.issues.createComment({
+              issue_number: context.issue.number,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body: `📖 Preview is ready: ${{ fromJson(steps.deploy.outputs.app).live_url }}\n\nLooks good? Merge to publish it.`
+            })
+
+      - name: Comment if the preview failed
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            github.rest.issues.createComment({
+              issue_number: context.issue.number,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body: `⚠️ The preview didn't deploy. Logs: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}`
+            })
