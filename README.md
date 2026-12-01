@@ -48,7 +48,7 @@ it, and starts with a link back here, so you can't get lost.
 | 5 | [Getting better at it](GETTING-BETTER.md) | Asking well, checking its work, fixing what goes wrong, and handing over more as trust grows |
 | 6 | [Everyday examples](EXAMPLES.md) | The habits at work in two dozen situations. Pick the ones that fit your life |
 | 7 | [Prompts to copy](PROMPTS.md) | Eleven ready-made prompts, from "explain this letter" to "tell me what's wrong with it" |
-| 8 | [Rules notes to borrow](SAMPLE-RULES.md) | Ten finished rules notes, from someone new to computers to a doctor |
+| 8 | [Robert's Rules for Robots](SAMPLE-RULES.md) | Rules notes to borrow: ten finished ones, from someone new to computers to a doctor |
 | 9 | [Cheat sheet](CHEATSHEET.md) | The whole thing on one page, to print or screenshot |
 | 10 | [Common questions](FAQ.md) | Plain answers about cost, memory, privacy and mistakes, and AI words explained |
 | 11 | [Templates](templates/README.md) | Blank notes to copy and fill in |
