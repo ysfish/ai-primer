@@ -44,7 +44,7 @@ running sound for a local band. That used to mean months of configuring and trou
 time I'd have to set aside just for those tasks. The work got done while I was doing something
 else I enjoyed. That's the real magic.
 
-So when Claude tells me he doesn't remember making any of this, that is exactly why we wrote it
+Claude tells me he doesn't remember making any of this, which is exactly why we wrote it
 all down.
 
 *Fish*
