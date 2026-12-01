@@ -9,7 +9,7 @@ funny picture. Then you came back the next day and had to explain everything all
 again.
 
 This guide is a handful of habits that fix that. They made working with an AI assistant
-(we use Claude) faster, calmer and a lot more useful. None of them needs any technical
+faster and a lot more useful. None of these habits needs any technical
 skill, and they work in whichever AI app you already have: ChatGPT, Claude, Gemini,
 Copilot or another.
 
