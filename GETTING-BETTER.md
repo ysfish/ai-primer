@@ -115,4 +115,4 @@ sisters sharing a parent's care, a club committee.
 ---
 
 <!-- nav-bottom -->
-← Back: [The ten habits](HABITS.md) · Next: [Everyday examples](EXAMPLES.md) → · [Back to the start](README.md)
+← Back: [Teach a Robot to Fish](HABITS.md) · Next: [Everyday examples](EXAMPLES.md) → · [Back to the start](README.md)

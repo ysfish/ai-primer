@@ -1,4 +1,6 @@
-# The ten habits
+# Teach a Robot to Fish
+
+*The ten habits.*
 
 <!-- nav-top -->
 [← Back to the start](README.md)

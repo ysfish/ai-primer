@@ -44,7 +44,7 @@ it, and starts with a link back here, so you can't get lost.
 | 1 | [Foreword](FOREWORD.md) | How this guide came to be, from the assistant that helped write it |
 | 2 | [Help me help you](HELP-ME-HELP-YOU.md) | What to set up before you start: five short notes, and how to make them |
 | 3 | [Let your assistant set you up](SET-ME-UP.md) | Instructions to hand your assistant, so it walks you through the setup at your own level |
-| 4 | [The ten habits](HABITS.md) | The habits in full, each with an example to copy |
+| 4 | [Teach a Robot to Fish](HABITS.md) | The ten habits in full, each with an example to copy |
 | 5 | [Getting better at it](GETTING-BETTER.md) | Asking well, checking its work, fixing what goes wrong, and handing over more as trust grows |
 | 6 | [Everyday examples](EXAMPLES.md) | The habits at work in two dozen situations. Pick the ones that fit your life |
 | 7 | [Prompts to copy](PROMPTS.md) | Eleven ready-made prompts, from "explain this letter" to "tell me what's wrong with it" |
@@ -118,7 +118,7 @@ it walks you through all five.
 
 ## The ten habits
 
-[The ten habits](HABITS.md) has each one in full, with an example to copy.
+[Teach a Robot to Fish](HABITS.md) has each one in full, with an example to copy.
 
 1. **[Give each subject its own home.](HABITS.md#1-give-each-subject-its-own-home)**
    One Project or folder per subject, not one endless conversation.
