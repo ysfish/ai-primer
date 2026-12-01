@@ -54,7 +54,7 @@ Plans change often, so check the app's own pricing page before you decide.
 Not by talking to it. A conversation can't change anything on your computer or in your
 accounts. The only time to be careful is if you connect it to other apps that can act,
 like your email or a payment app. That's what the "ask me first" list in
-[habit 3](HABITS.md#3-agree-on-what-it-can-do-without-asking) is for.
+[habit 3](HABITS.md#3-could-you-please-not) is for.
 
 ### Can I talk to it instead of typing?
 

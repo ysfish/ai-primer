@@ -124,7 +124,7 @@ it walks you through all five.
    One Project or folder per subject, not one endless conversation.
 2. **[Write your rules down once.](HABITS.md#2-write-your-rules-down-once)** When it
    gets something wrong, add a rule so it never happens again.
-3. **[Agree on what it can do without asking.](HABITS.md#3-agree-on-what-it-can-do-without-asking)**
+3. **[Could you please not? Agree on what it can do without asking.](HABITS.md#3-could-you-please-not)**
    Drafting and research go ahead. Anything that leaves your hands waits for your yes.
 4. **[Turn big jobs into small steps.](HABITS.md#4-turn-big-jobs-into-small-steps)**
    Each step ends with a check you can see, and the first one fits in twenty minutes.
@@ -182,7 +182,7 @@ prompts to try.
 3. Copy the [rules note template](templates/INSTRUCTIONS.example.md) into each one,
    and change it to suit you.
 4. Add your "go ahead" and "ask me first" lists from
-   [habit 3](HABITS.md#3-agree-on-what-it-can-do-without-asking).
+   [habit 3](HABITS.md#3-could-you-please-not).
 5. Pick one thing you keep putting off and ask for a plan
    ([prompt 2](PROMPTS.md#2-make-me-a-plan)). Do the tiny first step tonight.
 6. When you stop, ask for a where-we-left-off note
