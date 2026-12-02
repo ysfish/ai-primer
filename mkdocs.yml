@@ -6,7 +6,8 @@ site_name: "Symphony From Chaos"
 site_description: >-
   Session notes for working with AI: a friendly, plain-English guide to
   working well with any AI assistant, at home and at work.
-# site_url: https://primer.example.com/   # fill in once you know the address
+# The site's address. If you publish your own copy, change it to yours.
+site_url: https://symphonyfromchaos.com/
 
 # The pages live next to this file, so the docs folder is this folder.
 docs_dir: .
@@ -79,7 +80,7 @@ markdown_extensions:
 extra:
   # true asks search engines not to list the site, so only people with the
   # link find it. Set it to false to let it show up in searches.
-  noindex: true
+  noindex: false
 
 # With --strict, a link to a page or a heading that doesn't exist stops the
 # build. A page left out of nav: below doesn't: it's built, with no menu entry.
