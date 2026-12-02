@@ -1,5 +1,7 @@
-# Help Me Help You: The Friendly AI Primer
+# Symphony From Chaos
 <!-- contents: Plain-English primer for anyone on working well with any AI assistant: the assistant's own "help me help you" starter kit, ten habits, two dozen everyday examples, sample rules notes, a cheat sheet and FAQ; no-terminal setups for notes on your phone (Obsidian) and GitHub in a browser; an optional technical setup with Git and scripts; and a technical edition for engineers working with coding agents -->
+
+**Session notes for working with AI.**
 
 *[Foreword](FOREWORD.md): how this guide came to be, from the assistant that helped
 write it.*

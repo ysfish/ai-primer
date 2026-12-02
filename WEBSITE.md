@@ -33,13 +33,16 @@ A handful of files do the rest:
 | `mkdocs.yml` | The site's settings: its name, its look, and the menu down the side |
 | `requirements.txt` | The exact versions of the programs that build it |
 | `overrides/main.html` | Two small additions to every page: the line that asks search engines not to list it, and a **Copy** button on each prompt |
+| `stylesheets/brand.css` | The Symphony From Chaos look: colours for light and dark mode, the fonts, and the shapes of prompts, notes and buttons |
+| `assets/` | The logo, the small icon browsers show in a tab, and the font files |
 | `.gitignore` | Keeps the built site, the build's cache and the setup for previewing it out of Git |
 | `.do/app.yaml` | DigitalOcean's settings, for the command-line route below |
 
 A few choices worth knowing about:
 
 - **No tracking.** There's no visitor counting, no cookie banner and no fonts loaded
-  from another company's servers. The site uses the reader's own fonts.
+  from another company's servers. The fonts are free, open-licence files kept with the
+  site and served from it.
 - **No link back to the repo.** Nothing on the site points to where its pages are kept,
   so the repo can stay private.
 - **Kept out of search engines** until you change one line. See

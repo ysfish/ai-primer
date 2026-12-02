@@ -1,10 +1,9 @@
 ---
 name: set-me-up
 description: >-
-  Walk someone through setting up the notes from "Help Me Help You: The Friendly AI
-  Primer" (an about-me note, a home per subject, rules, handoffs) at their own
-  technical level. Use when they say "set me up" or ask for help getting started with
-  these notes.
+  Walk someone through setting up the notes from "Symphony From Chaos" (an about-me
+  note, a home per subject, rules, handoffs) at their own technical level. Use when
+  they say "set me up" or ask for help getting started with these notes.
 ---
 
 # Set me up

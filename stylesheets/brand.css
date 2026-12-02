@@ -1,0 +1,263 @@
+/* Symphony From Chaos: the brand's colours, type and shapes for this website.
+   The values come from the brand's tokens (brand/tokens.json in the project's
+   private repo). The fonts are served from this site, never from a font service. */
+
+/* ---------- Fonts (SIL Open Font License, see assets/fonts/) ---------- */
+
+@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 400;
+  font-display: swap; src: url("../assets/fonts/fraunces-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Fraunces"; font-style: italic; font-weight: 400;
+  font-display: swap; src: url("../assets/fonts/fraunces-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 600;
+  font-display: swap; src: url("../assets/fonts/fraunces-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-style: normal; font-weight: 400;
+  font-display: swap; src: url("../assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-style: italic; font-weight: 400;
+  font-display: swap; src: url("../assets/fonts/atkinson-hyperlegible-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-style: normal; font-weight: 700;
+  font-display: swap; src: url("../assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-style: italic; font-weight: 700;
+  font-display: swap; src: url("../assets/fonts/atkinson-hyperlegible-latin-700-italic.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400;
+  font-display: swap; src: url("../assets/fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2"); }
+
+/* ---------- Brand tokens ---------- */
+
+:root {
+  --sfc-font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --sfc-font-sans: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --sfc-font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --md-text-font: "Atkinson Hyperlegible";
+  --md-code-font: "JetBrains Mono";
+  --sfc-radius-sm: 6px;
+  --sfc-radius-md: 10px;
+  --sfc-radius-lg: 18px;
+  /* Stage: dark in both themes (header, footer). */
+  --sfc-stage: #1E1B22;
+  --sfc-stage-ink: #F3ECDF;
+  --sfc-stage-muted: #B3AAB6;
+  --sfc-stage-brass: #E8AE48;
+}
+
+/* Sheet music (light) */
+[data-md-color-scheme="default"] {
+  --sfc-paper: #F7F2E8;
+  --sfc-paper-raised: #FFFCF6;
+  --sfc-paper-sunk: #EFE6D6;
+  --sfc-ink: #1E1B22;
+  --sfc-ink-muted: #5C5560;
+  --sfc-hairline: #C9BDA8;
+  --sfc-brass: #D99A2B;
+  --sfc-brass-text: #8A5A0E;
+  --sfc-brass-tint: #F4DFB4;
+  --sfc-cue-text: #B23B1E;
+  --sfc-patch-text: #1A6B65;
+
+  --md-default-bg-color: var(--sfc-paper);
+  --md-default-bg-color--light: rgba(247, 242, 232, .7);
+  --md-default-bg-color--lighter: rgba(247, 242, 232, .3);
+  --md-default-bg-color--lightest: rgba(247, 242, 232, .12);
+  --md-default-fg-color: var(--sfc-ink);
+  --md-default-fg-color--light: var(--sfc-ink-muted);
+  --md-default-fg-color--lighter: rgba(30, 27, 34, .32);
+  --md-default-fg-color--lightest: rgba(30, 27, 34, .08);
+  --md-primary-fg-color: var(--sfc-patch-text);
+  --md-primary-fg-color--light: #2B857B;
+  --md-primary-fg-color--dark: #14524D;
+  --md-primary-bg-color: var(--sfc-paper);
+  --md-primary-bg-color--light: rgba(247, 242, 232, .7);
+  --md-accent-fg-color: var(--sfc-brass-text);
+  --md-accent-fg-color--transparent: rgba(217, 154, 43, .16);
+  --md-accent-bg-color: var(--sfc-paper);
+  --md-typeset-color: var(--sfc-ink);
+  --md-typeset-a-color: var(--sfc-patch-text);
+  --md-typeset-mark-color: rgba(217, 154, 43, .35);
+  --md-code-bg-color: var(--sfc-paper-sunk);
+  --md-code-fg-color: var(--sfc-ink);
+  --md-footer-bg-color: var(--sfc-stage);
+  --md-footer-bg-color--dark: #141218;
+  --md-footer-fg-color: var(--sfc-stage-ink);
+  --md-footer-fg-color--light: var(--sfc-stage-muted);
+  --md-footer-fg-color--lighter: rgba(243, 236, 223, .45);
+}
+
+/* Stage (dark) */
+[data-md-color-scheme="slate"] {
+  --sfc-paper: #16141A;
+  --sfc-paper-raised: #1F1C24;
+  --sfc-paper-sunk: #110F14;
+  --sfc-ink: #F3ECDF;
+  --sfc-ink-muted: #B3AAB6;
+  --sfc-hairline: #4A4450;
+  --sfc-brass: #E8AE48;
+  --sfc-brass-text: #E8AE48;
+  --sfc-brass-tint: #4A3A1C;
+  --sfc-cue-text: #F38A70;
+  --sfc-patch-text: #5CC2B6;
+
+  --md-hue: 270;
+  --md-default-bg-color: var(--sfc-paper);
+  --md-default-bg-color--light: rgba(22, 20, 26, .7);
+  --md-default-bg-color--lighter: rgba(22, 20, 26, .3);
+  --md-default-bg-color--lightest: rgba(22, 20, 26, .12);
+  --md-default-fg-color: var(--sfc-ink);
+  --md-default-fg-color--light: var(--sfc-ink-muted);
+  --md-default-fg-color--lighter: rgba(243, 236, 223, .32);
+  --md-default-fg-color--lightest: rgba(243, 236, 223, .08);
+  --md-primary-fg-color: var(--sfc-patch-text);
+  --md-primary-fg-color--light: #7FD3C9;
+  --md-primary-fg-color--dark: #2B857B;
+  --md-primary-bg-color: var(--sfc-paper);
+  --md-primary-bg-color--light: rgba(22, 20, 26, .7);
+  --md-accent-fg-color: var(--sfc-brass);
+  --md-accent-fg-color--transparent: rgba(232, 174, 72, .16);
+  --md-accent-bg-color: var(--sfc-paper);
+  --md-typeset-color: var(--sfc-ink);
+  --md-typeset-a-color: var(--sfc-patch-text);
+  --md-typeset-mark-color: rgba(232, 174, 72, .3);
+  --md-code-bg-color: var(--sfc-paper-raised);
+  --md-code-fg-color: var(--sfc-ink);
+  --md-footer-bg-color: #0F0D12;
+  --md-footer-bg-color--dark: #0A090C;
+  --md-footer-fg-color: var(--sfc-stage-ink);
+  --md-footer-fg-color--light: var(--sfc-stage-muted);
+  --md-footer-fg-color--lighter: rgba(243, 236, 223, .45);
+}
+
+/* ---------- Type ---------- */
+
+body, input { font-family: var(--sfc-font-sans); }
+code, kbd, pre { font-family: var(--sfc-font-mono); }
+
+.md-typeset { font-size: .85rem; line-height: 1.65; }
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-family: var(--sfc-font-display);
+  font-weight: 600;
+  color: var(--sfc-ink);
+  letter-spacing: -0.005em;
+}
+.md-typeset h1 { font-size: 2.2rem; line-height: 1.1; margin-bottom: .6em; }
+.md-typeset h2 { font-size: 1.45rem; line-height: 1.2; }
+.md-typeset h3 { font-size: 1.1rem; line-height: 1.3; }
+.md-typeset h4 { font-weight: 700; }
+
+/* The staff: five hairlines and one brass note under each page title. */
+.md-typeset h1 {
+  padding-bottom: calc(17px + .45em);
+  background:
+    radial-gradient(circle 5px at calc(7rem * .82) calc(100% - 11px), var(--sfc-brass) 98%, transparent 100%) no-repeat,
+    repeating-linear-gradient(to bottom, var(--sfc-hairline) 0 1.5px, transparent 1.5px 4px) left bottom / 7rem 17px no-repeat;
+}
+
+.md-typeset a { text-underline-offset: .18em; }
+.md-typeset a:hover { color: var(--sfc-brass-text); }
+
+/* ---------- Header and footer: the stage ---------- */
+
+.md-header,
+.md-header[data-md-state="shadow"],
+.md-header--shadow {
+  background-color: var(--sfc-stage);
+  color: var(--sfc-stage-ink);
+  box-shadow: none;
+  border-bottom: 3px solid var(--sfc-stage-brass);
+}
+.md-header__title,
+.md-header__topic,
+.md-header__topic .md-ellipsis {
+  font-family: var(--sfc-font-display);
+  font-weight: 600;
+  color: var(--sfc-stage-ink);
+}
+.md-header__button,
+.md-header__button.md-logo,
+.md-header .md-icon { color: var(--sfc-stage-ink); }
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg { height: 1.5rem; width: auto; }
+.md-header .md-search__button {
+  color: var(--sfc-stage-ink);
+  background-color: rgba(243, 236, 223, .1);
+}
+.md-header .md-search__button:hover,
+.md-header .md-search__button:focus {
+  color: var(--sfc-stage-ink);
+  background-color: rgba(243, 236, 223, .18);
+}
+.md-header .md-search__button::before { background-color: var(--sfc-stage-ink); }
+
+/* ---------- Prompts and notes ---------- */
+
+/* Prompts (quote blocks with a Copy button) are cards you copy from. */
+.md-typeset blockquote.prompt {
+  background: var(--sfc-paper-raised);
+  border: 1px solid var(--sfc-hairline);
+  border-radius: var(--sfc-radius-md);
+  padding: .7em 4.8em .7em 1em;
+  color: var(--sfc-ink);
+}
+.md-typeset blockquote.prompt > :nth-last-child(2) { margin-bottom: 0; }
+.md-typeset blockquote.prompt > :first-child { margin-top: 0; }
+.md-typeset blockquote.prompt .prompt-copy {
+  font-family: var(--sfc-font-sans);
+  font-weight: 700;
+  color: var(--sfc-stage);
+  background: var(--sfc-brass);
+  border: none;
+  border-radius: 999px;
+}
+.md-typeset blockquote.prompt .prompt-copy:hover,
+.md-typeset blockquote.prompt .prompt-copy:focus {
+  color: var(--sfc-stage);
+  background: var(--sfc-stage-brass);
+  outline: 2px solid var(--sfc-patch-text);
+  outline-offset: 2px;
+}
+
+/* "At work:" and other notes: a soft brass highlight. */
+.md-typeset blockquote:not(.prompt) {
+  background: var(--sfc-brass-tint);
+  border: none;
+  border-radius: var(--sfc-radius-md);
+  padding: .7em 1em;
+  color: var(--sfc-ink);
+}
+.md-typeset blockquote:not(.prompt) > :first-child { margin-top: 0; }
+.md-typeset blockquote:not(.prompt) > :last-child { margin-bottom: 0; }
+
+/* ---------- Code, tables, buttons ---------- */
+
+.md-typeset pre > code,
+.md-typeset code { border-radius: var(--sfc-radius-sm); }
+.md-typeset pre { border-radius: var(--sfc-radius-md); }
+
+.md-typeset table:not([class]) {
+  border: 1px solid var(--sfc-hairline);
+  border-radius: var(--sfc-radius-md);
+  box-shadow: none;
+}
+.md-typeset table:not([class]) th {
+  background: var(--sfc-paper-sunk);
+  color: var(--sfc-ink);
+}
+
+.md-typeset .md-button,
+.md-typeset .walkthrough-copy {
+  font-family: var(--sfc-font-sans);
+  font-weight: 700;
+  color: var(--sfc-stage);
+  background: var(--sfc-brass);
+  border: none;
+  border-radius: var(--sfc-radius-md);
+}
+.md-typeset .md-button:hover,
+.md-typeset .walkthrough-copy:hover { color: var(--sfc-stage); background: var(--sfc-stage-brass); }
+
+/* ---------- Focus ---------- */
+
+:focus-visible { outline-color: var(--sfc-patch-text); }
+
+/* A page title's ¶ link would wrap a long title onto a second, empty line. */
+.md-typeset h1 .headerlink { display: none; }
