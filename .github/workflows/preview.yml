@@ -1,6 +1,7 @@
 # Builds a temporary copy of the website for every pull request into main, and
 # comments the preview link on the pull request. More commits on the branch update
-# the same preview. See WEBSITE.md, "Previews for pull requests".
+# the same preview. Only one preview exists at a time: while one pull request has
+# it, others get a comment instead. See WEBSITE.md, "Previews for pull requests".
 name: Preview site
 
 on:
@@ -26,8 +27,42 @@ jobs:
       - name: Check out the pull request
         uses: actions/checkout@v4
 
+      # Each preview is a separate app, and apps past the free allowance cost money.
+      # Previews are named after the repo and the pull request number, like
+      # owner-repo-12-..., so any app with this repo's prefix and another number
+      # belongs to another pull request.
+      - name: Check the preview slot is free
+        id: slot
+        env:
+          DIGITALOCEAN_TOKEN: ${{ secrets.DIGITALOCEAN_ACCESS_TOKEN }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          prefix="$(printf '%s' "$REPO" | tr '[:upper:]/' '[:lower:]-')-"
+          others="$(curl -fsS -H "Authorization: Bearer $DIGITALOCEAN_TOKEN" \
+              "https://api.digitalocean.com/v2/apps?per_page=200" \
+            | jq -r --arg p "$prefix" --arg mine "${prefix}${PR}-" \
+              '[.apps[]?.spec.name | select(startswith($p) and (startswith($mine) | not))]
+               | join(", ")')"
+          echo "taken_by=$others" >> "$GITHUB_OUTPUT"
+          if [ -n "$others" ]; then echo "Preview slot in use by: $others"; fi
+
+      - name: Say the slot is taken
+        if: steps.slot.outputs.taken_by != ''
+        uses: actions/github-script@v7
+        with:
+          script: |
+            github.rest.issues.createComment({
+              issue_number: context.issue.number,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body: `⏸️ No preview yet: another pull request has the one preview slot (${{ steps.slot.outputs.taken_by }}). Merge or close that one, then push a commit here, or close and reopen this pull request.`
+            })
+
       - name: Deploy a preview to App Platform
         id: deploy
+        if: steps.slot.outputs.taken_by == ''
         uses: digitalocean/app_action/deploy@v2
         with:
           token: ${{ secrets.DIGITALOCEAN_ACCESS_TOKEN }}
@@ -37,6 +72,7 @@ jobs:
           project_id: ${{ vars.DIGITALOCEAN_PROJECT_ID }}
 
       - name: Comment the preview link
+        if: steps.slot.outputs.taken_by == ''
         uses: actions/github-script@v7
         with:
           script: |

@@ -188,13 +188,17 @@ To turn it on in your own copy:
    project in DigitalOcean and copy its ID from the address bar (the long code after
    `/projects/`). Then, on the same GitHub page, open the **Variables** tab and add a
    repository variable named `DIGITALOCEAN_PROJECT_ID` with the ID as its value.
+   The token then also needs the **project** read and update scopes, so it can put the
+   preview in that project.
    Without it, previews go in your account's default project.
 
 Two things to know:
 
-- **Each open preview is an app of its own,** and counts toward the free static sites
-  (see [What it costs](#what-it-costs)). Close or merge pull requests you've finished
-  with, and their previews go away.
+- **Only one preview exists at a time.** Each preview is an app of its own and counts
+  toward the free static sites (see [What it costs](#what-it-costs)), so while one pull
+  request has a preview, the others get a comment saying the slot is taken. Merge or
+  close that pull request, and its preview goes away; then push a commit to the next
+  one, or close and reopen it, to get its preview.
 - **Pull requests from forks don't get a preview.** GitHub doesn't give them the
   token, which keeps it safe. To see someone else's change, build it on your own
   computer, as in [Trying it on your own computer](#trying-it-on-your-own-computer).
