@@ -54,4 +54,4 @@ If you send a change, you agree it can be shared under these same licences. See
 ---
 
 <!-- nav-bottom -->
-← Back: [How to contribute](CONTRIBUTING.md) · [Back to the start](README.md)
+← Back: [How to contribute](CONTRIBUTING.md) · Next: [Why the name](WHY-THE-NAME.md) → · [Back to the start](README.md)
