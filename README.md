@@ -51,8 +51,9 @@ it, and starts with a link back here, so you can't get lost.
 | 8 | [Robert's Rules for Robots](SAMPLE-RULES.md) | Rules notes to borrow: ten finished ones, from someone new to computers to a doctor |
 | 9 | [Cheat sheet](CHEATSHEET.md) | The whole thing on one page, to print or screenshot |
 | 10 | [Common questions](FAQ.md) | Plain answers about cost, memory, privacy and mistakes, and AI words explained |
-| 11 | [Templates](templates/README.md) | Blank notes to copy and fill in |
-| 12 | [Afterword](AFTERWORD.md) | A last word from the person who started it |
+| 11 | [Your notes, not their data](YOUR-NOTES.md) | Why keeping your own notes is different from AI data collection, and where to still take care |
+| 12 | [Templates](templates/README.md) | Blank notes to copy and fill in |
+| 13 | [Afterword](AFTERWORD.md) | A last word from the person who started it |
 
 After that, pick what fits you from [Going further](#going-further): your notes on
 your phone, on GitHub, or in the full technical setup.
