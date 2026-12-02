@@ -1,5 +1,15 @@
 {% extends "base.html" %}
 
+{# Pages in technical/ get a banner, so it's clear which edition you're reading.
+   The sidebar's "Technical edition" section is marked by the script below. #}
+{% block announce %}{%- if page and page.url and page.url[:10] == "technical/" %}
+    <div class="sfc-edition-banner">
+      <span class="sfc-edition-tag">Technical edition</span>
+      <span>For people who work with coding agents, in whichever tool you use.
+        New here? <a href="{{ base_url }}/">The friendly primer starts here.</a></span>
+    </div>
+  {%- endif %}{% endblock %}
+
 {% block extrahead %}
   {% if config.extra.noindex %}
     <meta name="robots" content="noindex, nofollow">
@@ -99,9 +109,22 @@
       });
     }
 
+    // Marks the sidebar's "Technical edition" section, so brand.css can set it apart:
+    // the top-level section whose first link is the technical edition's start page.
+    function markTechnicalNav() {
+      document.querySelectorAll(".md-nav--primary > .md-nav__list > .md-nav__item--section")
+        .forEach(function (item) {
+          var first = item.querySelector("a.md-nav__link[href]");
+          if (first && new URL(first.href).pathname.endsWith("/technical/")) {
+            item.classList.add("sfc-nav-technical");
+          }
+        });
+    }
+
     function addButtons() {
       addPromptButtons();
       addWalkthroughButtons();
+      markTechnicalNav();
     }
 
     if (typeof document$ !== "undefined") {

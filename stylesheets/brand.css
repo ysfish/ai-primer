@@ -261,3 +261,99 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
 
 /* A page title's ¶ link would wrap a long title onto a second, empty line. */
 .md-typeset h1 .headerlink { display: none; }
+
+/* ---------- The technical edition ---------- */
+
+/* In the sidebar, its section sits on its own stage: dark, with a brass rule on
+   top, so it reads as a separate book. The script in overrides/main.html adds the
+   class. On narrow screens the menu is a drawer, so only the heading changes. */
+.md-nav--primary .sfc-nav-technical > .md-nav__link {
+  font-family: var(--sfc-font-display);
+  font-weight: 600;
+  color: var(--sfc-brass-text);
+}
+.md-nav--primary .sfc-nav-technical > .md-nav__link {
+  flex-wrap: wrap;
+  row-gap: .25em;
+}
+.md-nav--primary .sfc-nav-technical > .md-nav__link .md-ellipsis {
+  overflow: visible;
+  white-space: nowrap;
+}
+.md-nav--primary .sfc-nav-technical > .md-nav__link::after {
+  content: "For engineers";
+  order: 3;
+  flex-basis: auto;
+  margin-right: auto;
+  padding: .05em .55em;
+  font-family: var(--sfc-font-sans);
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+  white-space: nowrap;
+  color: var(--sfc-stage);
+  background: var(--sfc-brass);
+  border-radius: 999px;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .sfc-nav-technical {
+    margin: 1.4em -.6em 0;
+    padding: .55em .6em .7em;
+    background: var(--sfc-stage);
+    border-top: 3px solid var(--sfc-stage-brass);
+    border-radius: var(--sfc-radius-md);
+  }
+  .md-nav--primary .sfc-nav-technical > .md-nav__link {
+    font-size: .8rem;
+    color: var(--sfc-stage-brass);
+  }
+  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__link {
+    color: var(--sfc-stage-ink);
+  }
+  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__link:hover,
+  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__link:focus,
+  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__link--active {
+    color: var(--sfc-stage-brass);
+  }
+  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__item--section > .md-nav__link {
+    color: var(--sfc-stage-muted);
+  }
+}
+
+/* On its pages, a banner across the top says which edition you're in. */
+.md-banner { background-color: var(--sfc-stage); color: var(--sfc-stage-ink); }
+.sfc-edition-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4em .8em;
+  font-size: .75rem;
+}
+.sfc-edition-banner a { color: var(--sfc-stage-brass); }
+.sfc-edition-banner a:hover { color: var(--sfc-stage-ink); }
+.sfc-edition-tag {
+  font-family: var(--sfc-font-display);
+  font-weight: 600;
+  font-size: .85rem;
+  color: var(--sfc-stage-brass);
+}
+
+/* On the home page, the pointer to the technical edition is a stage card too. */
+.md-typeset .sfc-technical-card {
+  margin: 1.5em 0;
+  padding: .9em 1.1em;
+  color: var(--sfc-stage-ink);
+  background: var(--sfc-stage);
+  border-top: 3px solid var(--sfc-stage-brass);
+  border-radius: var(--sfc-radius-md);
+}
+.md-typeset .sfc-technical-card strong { color: var(--sfc-stage-brass); }
+.md-typeset .sfc-technical-card a { color: var(--sfc-stage-brass); }
+.md-typeset .sfc-technical-card a:hover { color: var(--sfc-stage-ink); }
+.md-typeset .sfc-technical-card code {
+  color: var(--sfc-stage-ink);
+  background: rgba(243, 236, 223, .1);
+}
+.md-typeset .sfc-technical-card > :first-child { margin-top: 0; }
+.md-typeset .sfc-technical-card > :last-child { margin-bottom: 0; }

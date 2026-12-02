@@ -4,14 +4,15 @@
 [← Technical edition start](README.md) · [The friendly primer](../README.md)
 
 Part of the [technical edition](README.md). A rules file is the Markdown file your
-agent loads at the start of every session: `CLAUDE.md` for Claude Code, `AGENTS.md`
-for Codex CLI and others. [Practice 2](README.md#2-a-rules-file-per-repo-and-one-for-you)
-has the file names for each tool.
+agent loads at the start of every session: `AGENTS.md` for Codex CLI, Copilot CLI,
+Cursor CLI, Antigravity CLI and many others, and `CLAUDE.md` for Claude Code.
+[Same Song, Different Band](HARNESSES.md#rules-files) has the file names and folders
+for each tool. The examples below work in any of them.
 
 Below are five complete ones to start from, then how to share one file between tools,
 how to scope rules to part of a repo, and what to leave out. Each one is short on
-purpose. Claude Code's own guidance is to keep each file under 200 lines, and the
-best ones are much shorter.
+purpose. Claude Code's own guidance is to keep each file under 200 lines, Codex CLI
+stops reading at 32 KiB by default, and the best ones are much shorter.
 
 **Contents:** [what goes in one](#what-goes-in-one) ·
 [1. You](#1-your-personal-file) ·
@@ -45,7 +46,9 @@ agent doesn't keep trying.
 
 ## 1. Your personal file
 
-Goes in `~/.claude/CLAUDE.md` for Claude Code or `~/.codex/AGENTS.md` for Codex CLI.
+Goes in `~/.claude/CLAUDE.md` for Claude Code, `~/.codex/AGENTS.md` for Codex CLI,
+`~/.copilot/copilot-instructions.md` for Copilot CLI or `~/.gemini/AGENTS.md` for
+Antigravity CLI ([the full list](HARNESSES.md#rules-files)).
 It applies to every repo you open, so keep it to how you like to work, not facts about
 any one project.
 
@@ -215,8 +218,8 @@ their tests against dev.
 ## One file for several tools
 
 If your team uses more than one agent, keep the shared rules in `AGENTS.md`, which
-Codex CLI, Cursor and many others read, and make `CLAUDE.md` a short file that
-imports it:
+Codex CLI, Copilot CLI, Cursor CLI, Antigravity CLI and many others read as it is, and
+make `CLAUDE.md` a short file that imports it:
 
 ```markdown
 @AGENTS.md
@@ -227,8 +230,10 @@ imports it:
 
 Claude Code reads `AGENTS.md` on its own only when there's no `CLAUDE.md` (version
 2.1.277 and later), so the import is what keeps both tools on the same rules once you
-add a `CLAUDE.md`. For GitHub Copilot, `.github/copilot-instructions.md` can say
-"Follow AGENTS.md in the repo root", or hold a copy.
+add a `CLAUDE.md`. Copilot CLI reads `AGENTS.md` itself; if you also use Copilot in
+places that only read `.github/copilot-instructions.md`, that file can say "Follow
+AGENTS.md in the repo root". Antigravity CLI reads `AGENTS.md` and `GEMINI.md` side by
+side, so there's no need for a `GEMINI.md` as well.
 
 ## Rules for part of a repo
 
@@ -244,8 +249,11 @@ them.
   that subfolder's rules.
 - **GitHub Copilot:** `.github/instructions/<name>.instructions.md` with an `applyTo`
   glob in its frontmatter.
-- **Cursor:** rule files in `.cursor/rules/` can be scoped to file patterns; see its
-  docs for the fields.
+- **Cursor:** rule files in `.cursor/rules/` (`.mdc`) can be scoped to file patterns
+  with globs in their frontmatter.
+- **Antigravity CLI:** it reads rules from the folder you start in and each parent up
+  to the repo root, but not from subfolders below it. Start it in a subfolder to pick
+  up that subfolder's `AGENTS.md` or `.agents/rules/`.
 
 A path-scoped rule for Claude Code, in `.claude/rules/migrations.md`:
 

@@ -69,6 +69,7 @@ markdown_extensions:
   - tables
   - sane_lists          # keeps a list that starts at 20 numbered from 20
   - attr_list
+  - md_in_html          # lets a <div markdown> box hold ordinary Markdown
   - toc:
       permalink: true
   - pymdownx.highlight
@@ -121,6 +122,7 @@ nav:
       - Scripts and automation: AUTOMATION.md
   - Technical edition:
       - Start here: technical/README.md
+      - Same Song, Different Band: technical/HARNESSES.md
       - Guardrails: technical/GUARDRAILS.md
       - Workflows: technical/WORKFLOWS.md
       - Verifying the work: technical/VERIFYING.md

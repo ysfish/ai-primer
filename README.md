@@ -3,15 +3,26 @@
 
 **Session notes for working with AI.**
 
-*[Foreword](FOREWORD.md): how this guide came to be, from the assistant that helped
-write it.*
+Every project starts as noise. Half an idea in one chat, a decision buried in another,
+a fix you meant to write down. Hand that to an AI assistant and you get a talented
+session player who has never heard the song: it hums a few bars and fakes it.
 
-So you've tried an AI assistant. Maybe it wrote a decent email, or helped you make a
-funny picture. Then you came back the next day and had to explain everything all over
-again.
+This guide started out as that kind of noise, between the person who wrote it and the
+assistant that helped (Claude). We worked through a long run of sessions together: a
+band's website, a home network, scripts, and whatever else came up. The assistant forgot
+everything between sessions, every single time. So we started writing things down. A
+rules note it reads first. A list of what was decided, and why. A "where we left off"
+note at the end of each session. Every note was a fix for something that kept going
+wrong.
 
-This guide is a handful of habits that fix that. They made working with an AI assistant
-faster and a lot more useful. None of these habits needs any technical
+Bit by bit, the notes turned the noise into something that worked. Projects stopped
+stalling halfway and got finished. Then we noticed that none of it was really about
+computers, so we wrote it down for everyone. This guide was made the same way, right
+down to its name, a play on notes of both kinds: a symphony from chaos.
+
+*The [Foreword](FOREWORD.md) tells the longer version, from the assistant's side.*
+
+The habits ahead are those notes, tidied up for anyone. None of them needs any technical
 skill, and they work in whichever AI app you already have: ChatGPT, Claude, Gemini,
 Copilot or another.
 
@@ -64,8 +75,14 @@ your phone, on GitHub, or in the full technical setup.
 back button, or the "Back to the start" link at the top of every page, to come back.
 The files ending in `.md` are the pages, and you never need to open anything else.
 
-**Engineers:** if you work with coding agents, the [technical edition](technical/README.md)
-is written for you: permission configs, hooks, sandboxes, verification and evals.
+<div class="sfc-technical-card" markdown>
+
+**The technical edition, for engineers.** If you work with coding agents, the
+[technical edition](technical/README.md) is written for you: rules files, permission
+configs, hooks, sandboxes, verification and evals, with a map of where each one lives in
+Claude Code, Codex CLI, Gemini CLI, GitHub Copilot and Cursor.
+
+</div>
 
 ## What changes
 

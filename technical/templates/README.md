@@ -13,7 +13,7 @@ permission settings and the hook script, see [GUARDRAILS.md](../GUARDRAILS.md).
 
 | File | What it is | Where it goes |
 |------|------------|---------------|
-| [AGENTS.example.md](AGENTS.example.md) | A repo rules file, blank | `AGENTS.md` or `CLAUDE.md` in the repo root |
+| [AGENTS.example.md](AGENTS.example.md) | A repo rules file, blank | `AGENTS.md` in the repo root (`CLAUDE.md` for Claude Code) |
 | [PLAN.example.md](PLAN.example.md) | A plan in small steps, each a pull request with a check | `PLAN.md` on the feature branch |
 | [HANDOFF.example.md](HANDOFF.example.md) | A where-we-left-off note | `HANDOFF.md` on the branch, updated at every stop |
 | [RUNBOOK.example.md](RUNBOOK.example.md) | A runbook for one service or one job | `runbooks/<service>.md` |
