@@ -286,7 +286,7 @@ or missing, or the habits worked for you in a way worth sharing, see
 [how to contribute](CONTRIBUTING.md). The one firm rule: real stories only.
 
 You're free to copy, share and adapt it, as long as you say where it came from. The
-[licence](LICENSE.md) has the details.
+[license](LICENSE.md) has the details.
 
 ---
 

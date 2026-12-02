@@ -41,7 +41,7 @@ A handful of files do the rest:
 A few choices worth knowing about:
 
 - **No tracking.** There's no visitor counting, no cookie banner and no fonts loaded
-  from another company's servers. The fonts are free, open-licence files kept with the
+  from another company's servers. The fonts are free, open-license files kept with the
   site and served from it.
 - **No link back to the repo.** Nothing on the site points to where its pages are kept,
   so the repo can stay private.

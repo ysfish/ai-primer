@@ -14,4 +14,4 @@ It seemed like the right name for a site about turning chaos into finished work.
 ---
 
 <!-- nav-bottom -->
-← Back: [Licence](LICENSE.md) · [Back to the start](README.md)
+← Back: [License](LICENSE.md) · [Back to the start](README.md)

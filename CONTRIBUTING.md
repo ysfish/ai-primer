@@ -75,10 +75,10 @@ the `.github/`, `.do/` and `overrides/` folders, `mkdocs.yml` and `requirements.
 build and publish the website. Pull requests that change them won't be merged. If you
 think one of them should change, open an issue and say why.
 
-By sending a change, you agree it can be shared under the same licences as the rest of
-the primer. See the [licence](LICENSE.md).
+By sending a change, you agree it can be shared under the same licenses as the rest of
+the primer. See the [license](LICENSE.md).
 
 ---
 
 <!-- nav-bottom -->
-← Back: [How this website is built](WEBSITE.md) · Next: [Licence](LICENSE.md) → · [Back to the start](README.md)
+← Back: [How this website is built](WEBSITE.md) · Next: [License](LICENSE.md) → · [Back to the start](README.md)

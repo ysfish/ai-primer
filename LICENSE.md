@@ -1,4 +1,4 @@
-# Licence
+# License
 
 <!-- nav-top -->
 [← Back to the start](README.md)
@@ -9,9 +9,9 @@ you say where it came from.
 ## The writing: CC BY 4.0
 
 The pages, the templates and the images are licensed under the
-[Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/)
+[Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/)
 (CC BY 4.0). You can copy them, share them and build on them for any purpose, if you
-give credit, link to the licence, and say if you changed anything. A line like this is
+give credit, link to the license, and say if you changed anything. A line like this is
 enough:
 
 > Based on "Symphony From Chaos" (link to this repo), CC BY 4.0.
@@ -19,7 +19,7 @@ enough:
 ## The scripts: MIT
 
 The scripts and code examples on these pages, and the files that build the website,
-are under the MIT licence, so you can paste them into your own setup without adding a
+are under the MIT license, so you can paste them into your own setup without adding a
 credit line to each one:
 
 ```text
@@ -48,7 +48,7 @@ SOFTWARE.
 
 ## Your contributions
 
-If you send a change, you agree it can be shared under these same licences. See
+If you send a change, you agree it can be shared under these same licenses. See
 [how to contribute](CONTRIBUTING.md).
 
 ---
