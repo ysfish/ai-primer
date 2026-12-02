@@ -127,7 +127,7 @@ it.
 ### Or from the command line
 
 If you use `doctl`, DigitalOcean's command-line tool, the settings are already written
-down in `.do/app.yaml`:
+down in `.do/app.yaml`. Change its `repo` line to your own repo first:
 
 ```yaml
 name: ai-primer
@@ -166,6 +166,38 @@ Change the pages the usual way, yourself or with your assistant. Once a change i
 - **Placeholders:** write anything in angle brackets, like `<your-account>`, inside
   backticks. Outside them, a web browser takes it for a piece of the page's code, and
   it vanishes.
+
+## Previews for pull requests
+
+The repo can also build a temporary copy of the site for each pull request, so you can
+look at a change before you merge it. A small GitHub Action (a script GitHub runs for
+you) in `.github/workflows/preview.yml` deploys the pull request's branch as its own
+app, from the settings in `.do/app.yaml`, and comments the address on the pull request.
+More commits update the same preview. When the pull request is merged or closed,
+`.github/workflows/preview-cleanup.yml` deletes it.
+
+To turn it on in your own copy:
+
+1. In DigitalOcean, go to **API**, then **Tokens**, and generate a new token. Give it
+   only the **app** scopes it needs to create, read, update and delete apps, and an
+   expiry date you'll remember.
+2. In your repo on GitHub, go to **Settings**, then **Secrets and variables**, then
+   **Actions**, and add a repository secret named `DIGITALOCEAN_ACCESS_TOKEN` with the
+   token as its value.
+3. Optional: to keep previews in the same DigitalOcean project as the site, open that
+   project in DigitalOcean and copy its ID from the address bar (the long code after
+   `/projects/`). Then, on the same GitHub page, open the **Variables** tab and add a
+   repository variable named `DIGITALOCEAN_PROJECT_ID` with the ID as its value.
+   Without it, previews go in your account's default project.
+
+Two things to know:
+
+- **Each open preview is an app of its own,** and counts toward the free static sites
+  (see [What it costs](#what-it-costs)). Close or merge pull requests you've finished
+  with, and their previews go away.
+- **Pull requests from forks don't get a preview.** GitHub doesn't give them the
+  token, which keeps it safe. To see someone else's change, build it on your own
+  computer, as in [Trying it on your own computer](#trying-it-on-your-own-computer).
 
 ## Its own address
 
