@@ -4,9 +4,13 @@
 [← Technical edition start](README.md) · [The friendly primer](../README.md)
 
 Part of the [technical edition](README.md). This page is about the walls: permission
-rules, modes, the sandbox, hooks, credentials, MCP servers and prompt injection. The
-examples use Claude Code's settings, with Codex CLI's equivalents at the end. Facts
-checked against each tool's docs on 28 November 2026, with Claude Code 2.1.332.
+rules, modes, the sandbox, hooks, credentials, MCP servers and prompt injection.
+
+The ideas hold in every harness. The config files on this page are Claude Code's,
+because a real file teaches more than a description of one; each section says so, and
+[Same Song, Different Band](HARNESSES.md) has the same settings for Codex CLI, Copilot
+CLI, Cursor CLI and Antigravity CLI. Claude Code facts checked against its docs on 28
+November 2026, with version 2.1.332.
 
 **Contents:** [the layers](#the-layers) ·
 [permission rules](#permission-rules) ·
@@ -18,7 +22,7 @@ checked against each tool's docs on 28 November 2026, with Claude Code 2.1.332.
 [MCP servers and other tools](#mcp-servers-and-other-tools) ·
 [prompt injection](#prompt-injection) ·
 [the server side](#the-server-side) ·
-[Codex CLI](#codex-cli)
+[in other tools](#in-other-tools)
 
 ## The layers
 
@@ -42,7 +46,9 @@ loaded, and not every place a session runs loads them: see
 
 ## Permission rules
 
-Claude Code reads rules from settings files and combines them:
+Every harness has allow and deny rules, and most have an ask list. The details below
+are Claude Code's; [each tool's equivalent](HARNESSES.md#permissions) is in Same Song,
+Different Band. Claude Code reads rules from settings files and combines them:
 
 | File | Scope | Shared? |
 |------|-------|---------|
@@ -106,7 +112,8 @@ The matching rules that catch people out:
 
 ## A starter settings file
 
-This is `.claude/settings.json` for a typical service repo. It lets the agent build,
+This is a Claude Code `.claude/settings.json` for a typical service repo. In another
+tool, keep the three lists and [translate the syntax](HARNESSES.md#permissions). It lets the agent build,
 test and commit on its own, asks before anything leaves your machine, and refuses the
 things nobody should do by accident.
 
@@ -167,7 +174,9 @@ tests. The first two should be refused and the third should just run.
 
 ## Permission modes
 
-The mode decides what happens to anything your rules don't settle. Switch with
+The mode decides what happens to anything your rules don't settle. Every tool has
+modes; [here they are side by side](HARNESSES.md#modes-and-the-off-switch). Claude
+Code's, which you switch with
 Shift+Tab in a session, `--permission-mode` on the command line, or
 `permissions.defaultMode` in settings.
 
@@ -191,7 +200,8 @@ Deny rules hold in every mode, `bypassPermissions` included, and ask rules like
 
 ## The sandbox
 
-The sandbox wraps the shell commands the agent runs, and everything they start, in an
+[Most tools have one](HARNESSES.md#the-sandbox). In Claude Code, the sandbox wraps the
+shell commands the agent runs, and everything they start, in an
 OS-level boundary: Seatbelt on macOS, `bubblewrap` and `socat` on Linux and WSL2. It's
 off by default. Turn it on with `/sandbox` in a session or `"sandbox": {"enabled":
 true}` in settings. Native Windows doesn't have it.
@@ -238,8 +248,11 @@ credentials the task needs, and throw it away afterwards. That's also the only p
 
 ## Hooks
 
-A hook is your own script that runs at a point in the agent's loop. A `PreToolUse`
-hook sees every tool call before it runs and can let it through, ask you, or block it.
+A hook is your own script that runs at a point in the agent's loop. A hook that runs
+before each tool call sees it and can let it through, ask you, or block it. Claude Code,
+Codex CLI, Copilot CLI, Cursor CLI and Antigravity CLI all have them, each with its
+own file and event names ([the map](HARNESSES.md#hooks)). The script logic below
+carries over; the wiring is Claude Code's, where the event is `PreToolUse`.
 Use one when a rule needs logic a pattern can't express: matching a flag anywhere in
 the command, checking which cluster a command targets, or allowing a command only on
 certain branches.
@@ -445,7 +458,8 @@ MCP servers give the agent new tools: a ticket tracker, a database, a cloud API,
 browser. Each one is someone else's code running with whatever access you give it,
 and everything it returns lands in the agent's context.
 
-Claude Code basics:
+Claude Code basics (the [other tools' config files](HARNESSES.md#subagents-skills-and-mcp)
+are in Same Song, Different Band):
 
 ```bash
 # A remote server over HTTP, just for you in this repo (the default "local" scope)
@@ -578,25 +592,19 @@ upstream the old commit is unreachable and `gc` deletes it within weeks. The fir
 primer has [a whole script](../AUTOMATION.md#a-copy-of-every-repo-at-home) for every
 repo in a list.
 
-## Codex CLI
+## In other tools
 
-Codex CLI separates two questions: what the sandbox allows, and when to ask you.
+Everything on this page outside the Claude Code config files applies to every
+harness: the layers, credentials, MCP hygiene, prompt injection and the server side.
+For the config itself, [Same Song, Different Band](HARNESSES.md) lays out each tool's
+permission file, modes, sandbox and hooks side by side, with the same "ask before
+`git push`" rule written in each.
 
-| Setting | Values |
-|---------|--------|
-| `--sandbox` | `read-only`, `workspace-write` (edit the working folder; network off by default; `.git` stays read-only), `danger-full-access` |
-| `--ask-for-approval` | `on-request` (it asks when it needs more than the sandbox allows), `never`, or a granular policy |
-
-`--sandbox workspace-write --ask-for-approval on-request` is its Auto preset.
-`--dangerously-bypass-approvals-and-sandbox` (also `--yolo`) turns both off, and,
-like `bypassPermissions`, belongs only in a disposable container. Everything else on
-this page, from credentials to server-side rules, applies the same way.
-
-For GitHub Copilot, Cursor and other tools, look for the same three things in their
-docs: what runs without asking, what can be allowed or denied by pattern, and whether
-commands run in a sandbox.
+For a tool that isn't there, look for the same three things in its docs: what runs
+without asking, what can be allowed or denied by pattern, and whether commands run in
+a sandbox.
 
 ---
 
 <!-- nav-bottom -->
-← Back: [The technical edition](README.md) · Next: [Workflows](WORKFLOWS.md) → · [Technical edition start](README.md)
+← Back: [Same Song, Different Band](HARNESSES.md) · Next: [Workflows](WORKFLOWS.md) → · [Technical edition start](README.md)

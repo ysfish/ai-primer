@@ -1,4 +1,4 @@
-# The AI primer, technical edition
+# Symphony From Chaos: the technical edition
 
 <!-- nav-top -->
 [← Back to the start](../README.md)
@@ -9,14 +9,17 @@ The habits are the same. Here they're about repos, rules files, permission confi
 dry runs, CI and evals instead of notes and folders.
 
 It's written for coding agents, the kind that read your files, run commands and make
-changes, because that's where the habits matter most. We use Claude Code, so most
-examples use it, and the [rules files](#2-a-rules-file-per-repo-and-one-for-you)
-section shows the equivalent files for Codex CLI, GitHub Copilot and Cursor. The ideas
-carry over to any tool.
+changes, because that's where the habits matter most. The practices belong to any
+harness (the program around the model that reads your files, asks your permission and
+runs the commands): Claude Code, Codex CLI, GitHub Copilot CLI, Cursor CLI,
+Antigravity CLI or whatever you use. Where a page needs a real config file to show an
+idea, it uses one tool's and says which, and
+[Same Song, Different Band](HARNESSES.md) has the same thing in each of the others.
 
-**Tool facts were checked** against each tool's own documentation on 28 November 2026,
-with Claude Code 2.1.332. These tools change every few weeks, so check your version's
-docs before you rely on a detail. Anything we couldn't confirm says so.
+**Tool facts were checked** against each tool's own documentation: Claude Code on 28
+November 2026 with version 2.1.332, and the others on 2 December 2026. These tools
+change every few weeks, so check your version's docs before you rely on a detail.
+Anything we couldn't confirm says so.
 
 > **At work:** use only the AI tools, models and plans your employer has approved, for
 > the kinds of data they're approved for. Every work example here assumes that. Keep
@@ -28,6 +31,7 @@ docs before you rely on a detail. Anything we couldn't confirm says so.
 
 | Page | What's in it |
 |------|--------------|
+| [HARNESSES.md](HARNESSES.md) | Same Song, Different Band: where each practice lives in Claude Code, Codex CLI, Copilot CLI, Cursor CLI and Antigravity CLI |
 | [GUARDRAILS.md](GUARDRAILS.md) | Permission rules, modes, the sandbox, hooks, secrets, MCP servers and prompt injection |
 | [WORKFLOWS.md](WORKFLOWS.md) | Explore, plan, build, verify; context, worktrees, subagents, headless runs, dry-run scripts |
 | [VERIFYING.md](VERIFYING.md) | Tests first, reviewing agent diffs, checking claims, and a small eval harness |
@@ -87,16 +91,21 @@ starts by reading them instead of you explaining again.
 A rules file is a Markdown file the tool loads at the start of every session. It's
 where the build and test commands, the conventions and the "don't touch" list live.
 
-| Tool | Repo rules file | Your personal file | Notes |
-|------|-----------------|--------------------|-------|
-| Claude Code | `CLAUDE.md` or `.claude/CLAUDE.md`; `CLAUDE.local.md` for your own untracked notes | `~/.claude/CLAUDE.md` | Reads `AGENTS.md` when there's no `CLAUDE.md` (2.1.277 and later). `@path` imports other files. `.claude/rules/*.md` can apply to some paths only |
-| Codex CLI | `AGENTS.md`, plus `AGENTS.override.md` | `~/.codex/AGENTS.md` | Files nearer the working folder win. Combined size is capped at 32 KiB by default |
-| GitHub Copilot | `.github/copilot-instructions.md`, and `.github/instructions/*.instructions.md` with `applyTo` globs | See its docs | Its agents also read `AGENTS.md`; support varies by surface |
-| Cursor | `.cursor/rules/*.mdc` | See its docs | Also reads `AGENTS.md`. `.cursorrules` is the old format |
+Most tools now read `AGENTS.md`, so that's the name to start with:
 
-If your team uses more than one tool, put the shared rules in `AGENTS.md` and make
-`CLAUDE.md` one line, `@AGENTS.md`, plus anything only Claude needs. Claude Code reads
-only `CLAUDE.md` when both exist, so the import is what keeps them in step.
+| Tool | Repo rules file | Your personal file |
+|------|-----------------|--------------------|
+| Claude Code | `CLAUDE.md` (reads `AGENTS.md` only when there's no `CLAUDE.md`) | `~/.claude/CLAUDE.md` |
+| Codex CLI | `AGENTS.md` | `~/.codex/AGENTS.md` |
+| Copilot CLI | `AGENTS.md`, `.github/copilot-instructions.md` | `~/.copilot/copilot-instructions.md` |
+| Cursor CLI | `AGENTS.md`, `.cursor/rules/*.mdc` | User Rules, in its settings |
+| Antigravity CLI | `AGENTS.md`, `GEMINI.md` | `~/.gemini/AGENTS.md` |
+
+Rules for part of a repo, size limits and the details for each tool are in
+[Same Song, Different Band](HARNESSES.md#rules-files). If your team uses more than one
+tool, put the shared rules in `AGENTS.md` and make `CLAUDE.md` one line, `@AGENTS.md`,
+plus anything only Claude needs. Claude Code reads only `CLAUDE.md` when both exist,
+so the import is what keeps them in step.
 
 What makes a good one:
 
@@ -110,7 +119,8 @@ What makes a good one:
 - **Not a security control.** Anything that must never happen goes in the
   [permission config](GUARDRAILS.md#permission-rules) too.
 
-`/init` in Claude Code writes a starter from the repo. Trim it hard: it tends to
+Most tools can write a starter from the repo (`/init` in Claude Code and Copilot CLI,
+for example). Trim it hard: it tends to
 describe what the agent could have found by reading. [RULES-FILES.md](RULES-FILES.md)
 has five complete examples.
 
@@ -119,17 +129,19 @@ has five complete examples.
 Sort every action into three tiers and write them down where the harness enforces
 them:
 
-| Tier | Examples | In Claude Code |
-|------|----------|----------------|
-| **Go ahead** | Read files, run tests and linters, `git diff`, `git commit` on a branch | `allow` rules |
-| **Ask me first** | `git push`, installing packages, network fetches, anything that touches shared state | `ask` rules |
-| **Never** | Force pushes, `terraform apply`, `kubectl delete` against prod, reading `.env` | `deny` rules, plus a [hook](GUARDRAILS.md#hooks) or the [sandbox](GUARDRAILS.md#the-sandbox) where it has to hold |
+| Tier | Examples | Where it's enforced |
+|------|----------|---------------------|
+| **Go ahead** | Read files, run tests and linters, `git diff`, `git commit` on a branch | Allow rules |
+| **Ask me first** | `git push`, installing packages, network fetches, anything that touches shared state | Ask rules, where the tool has them |
+| **Never** | Force pushes, `terraform apply`, `kubectl delete` against prod, reading `.env` | Deny rules, plus a [hook](GUARDRAILS.md#hooks) or the [sandbox](GUARDRAILS.md#the-sandbox) where it has to hold |
 
-Claude Code checks deny rules first, then ask, then allow, and a deny at any level
-beats an allow at any other. Your organization's managed settings sit above
-everything, including command-line flags. [GUARDRAILS.md](GUARDRAILS.md) has a
-complete settings file, the matching rules that catch people out, and when you need
-a hook or a container instead.
+In every tool covered here, a deny beats an allow. Not every tool has an "ask" list,
+and each writes its rules differently: `Bash(git push *)` in Claude Code,
+`prefix_rule(...)` in Codex CLI, `command(git push)` in Antigravity CLI.
+[Same Song, Different Band](HARNESSES.md#permissions) has the same rule in each.
+[GUARDRAILS.md](GUARDRAILS.md) has a complete settings file (Claude Code's), the
+matching rules that catch people out, and when you need a hook or a container
+instead.
 
 ### 4. Small diffs on branches
 
@@ -167,9 +179,10 @@ the apply.
 Long tasks outlive a session, and a fresh session with a good note beats a stale one
 with a full context. Before you stop, ask for `HANDOFF.md`: what's done, what's
 half-done, what was tried and ruled out, the exact next command. The next session
-starts with "read HANDOFF.md and PLAN.md, then continue." Claude Code can also pick up
-a session with `claude --continue` or `claude --resume`, but the file survives
-machines, tools and teammates.
+starts with "read HANDOFF.md and PLAN.md, then continue." Most tools can also pick up
+an old session (`claude --continue`, `codex resume`, `copilot --continue` and
+[the rest](HARNESSES.md#headless-runs-and-resuming)), but the file survives machines,
+tools and teammates.
 
 ### 7. Keep secrets out of reach
 
@@ -223,8 +236,9 @@ Once the basics hold, hand off more, each piece with its own limits:
 - **Subagents** for searching, reviewing or summarizing in their own context, so the
   main session stays clean.
 - **Worktrees** for two or three tasks at once.
-- **Headless runs** (`claude -p`) for scripts, CI steps and scheduled jobs, with a
-  tool allowlist and a spending cap.
+- **Headless runs** (`claude -p`, `codex exec`, `copilot -p`, `agent -p`, `agy -p`)
+  for scripts, CI steps and scheduled jobs, with a tool allowlist and, where the tool
+  has one, a spending cap.
 
 The rule that makes this safe: the less you'll watch it, the less it may do. A nightly
 job gets read-only tools and writes a report. It doesn't open pull requests until it's
@@ -234,11 +248,13 @@ earned it. Details in [WORKFLOWS.md](WORKFLOWS.md).
 
 One repo you know well, one small step a day:
 
-1. **Day 1:** run `/init` (or write `AGENTS.md` by hand), then cut it to the commands,
-   the layout and the gotchas. Check: a new teammate could build and test from it.
-2. **Day 2:** add `.claude/settings.json` with allow, ask and deny rules from the
-   [starter in GUARDRAILS.md](GUARDRAILS.md#a-starter-settings-file). Check: ask for a
-   force push and watch it get refused.
+1. **Day 1:** run your tool's `/init` (or write `AGENTS.md` by hand), then cut it to
+   the commands, the layout and the gotchas. Check: a new teammate could build and
+   test from it.
+2. **Day 2:** add allow, ask and deny rules in your tool's permission config, starting
+   from the [starter in GUARDRAILS.md](GUARDRAILS.md#a-starter-settings-file) and
+   [translated](HARNESSES.md#permissions) if you don't use Claude Code. Check: ask for
+   a force push and watch it get refused.
 3. **Day 3:** a small real task on a branch, start to finish: plan, one phase, tests,
    your review of the diff. Check: you'd have merged it from a colleague.
 4. **Day 4:** add the secret scan and one [hook](GUARDRAILS.md#hooks) for something
@@ -301,6 +317,7 @@ Replace the parts in angle brackets.
 
 ## Where to go next
 
+- [Same Song, Different Band](HARNESSES.md) to find each practice in your own tool.
 - [GUARDRAILS.md](GUARDRAILS.md) if you're about to let an agent near anything that
   matters.
 - [EXAMPLES.md](EXAMPLES.md) to find the situation closest to yours.
@@ -310,4 +327,4 @@ Replace the parts in angle brackets.
 ---
 
 <!-- nav-bottom -->
-← Back: [Scripts and automation](../AUTOMATION.md) · Next: [Guardrails](GUARDRAILS.md) → · [Back to the start](../README.md)
+← Back: [Scripts and automation](../AUTOMATION.md) · Next: [Same Song, Different Band](HARNESSES.md) → · [Back to the start](../README.md)

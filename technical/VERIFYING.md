@@ -414,7 +414,10 @@ Pass rate: 8/9 runs (89%)
 - **Every run is a paid model call.** Cases times repeats is the bill; the budget flag
   caps each run.
 - Any other tool works the same way: put its command in `--cmd`, with `{input}` where
-  the prompt goes, or leave it out to send the prompt on stdin.
+  the prompt goes, or leave it out to send the prompt on stdin. For example
+  `codex exec --sandbox read-only {input}` or `agy -p {input}`, with that tool's own
+  way of narrowing what it may do
+  ([Same Song, Different Band](HARNESSES.md#headless-runs-and-resuming)).
 
 We tested the harness against a stand-in script instead of a real model: passing,
 flaky, failing, crashing and timed-out cases, prompts on stdin and as an argument, and

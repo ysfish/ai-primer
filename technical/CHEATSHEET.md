@@ -3,8 +3,9 @@
 <!-- nav-top -->
 [← Technical edition start](README.md) · [The friendly primer](../README.md)
 
-The whole [technical edition](README.md) on one page. Commands are for Claude Code
-2.1.332 unless they say otherwise; check your version's docs.
+The whole [technical edition](README.md) on one page, for any harness. Where a command
+belongs to one tool it says which; [Same Song, Different Band](HARNESSES.md) has the
+rest. Check your version's docs.
 
 ## Six facts
 
@@ -21,7 +22,7 @@ The whole [technical edition](README.md) on one page. Commands are for Claude Co
 
 - Open it in the repo, on a branch, with a clean working tree.
 - Say what done looks like and what's out of scope.
-- Bigger than a few files? Plan mode first (`/plan` or Shift+Tab), and save the plan
+- Bigger than a few files? Plan mode first (most tools have one), and save the plan
   to `PLAN.md`.
 - Picking up old work: "Read `HANDOFF.md` and `PLAN.md`, then tell me the next step."
 
@@ -34,12 +35,22 @@ The whole [technical edition](README.md) on one page. Commands are for Claude Co
 
 | Tier | Examples | Where it lives |
 |------|----------|----------------|
-| Go ahead | read, search, test, lint, build, `plan`, `--check`, commit on a branch | `allow` rules |
-| Ask me first | push, install, network fetches, anything outside the repo | `ask` rules |
-| Never | force push, `reset --hard`, `apply`, `destroy`, reading secrets | `deny` rules, a hook, the sandbox |
+| Go ahead | read, search, test, lint, build, `plan`, `--check`, commit on a branch | allow rules |
+| Ask me first | push, install, network fetches, anything outside the repo | ask rules, where the tool has them |
+| Never | force push, `reset --hard`, `apply`, `destroy`, reading secrets | deny rules, a hook, the sandbox |
 
-Deny beats ask beats allow, at every scope. Deny rules match command text, so back
-them with a [hook](GUARDRAILS.md#hooks) and the [sandbox](GUARDRAILS.md#the-sandbox).
+Deny beats allow in every tool here. Deny rules match command text, so back them with
+a [hook](GUARDRAILS.md#hooks) and the [sandbox](GUARDRAILS.md#the-sandbox).
+
+## The same move in each tool
+
+| | Claude Code | Codex CLI | Copilot CLI | Cursor CLI | Antigravity CLI |
+|-|-------------|-----------|-------------|------------|-----------------|
+| Rules file | `CLAUDE.md` | `AGENTS.md` | `AGENTS.md` | `AGENTS.md` | `AGENTS.md` |
+| Permissions | `.claude/settings.json` | `~/.codex/rules/*.rules` | `--allow-tool`, `--deny-tool` | `.cursor/cli.json` | `~/.gemini/antigravity-cli/settings.json` |
+| Hooks | `hooks` in settings | `.codex/hooks.json` | `.github/hooks/*.json` | `.cursor/hooks.json` | `.agents/hooks.json` |
+| One-shot run | `claude -p` | `codex exec` | `copilot -p` | `agent -p` | `agy -p` |
+| Pick it up again | `claude --continue` | `codex resume` | `copilot --continue` | `agent resume` | `agy --continue` |
 
 ## Before you trust an answer
 
@@ -59,6 +70,9 @@ them with a [hook](GUARDRAILS.md#hooks) and the [sandbox](GUARDRAILS.md#the-sand
 - For infra: you read the plan yourself, especially every destroy and replace.
 
 ## Commands worth knowing
+
+In Claude Code (2.1.332). Other tools have most of these under similar names; type
+`/help` in a session to see yours.
 
 | Command | What it does |
 |---------|--------------|
@@ -80,7 +94,8 @@ them with a [hook](GUARDRAILS.md#hooks) and the [sandbox](GUARDRAILS.md#the-sand
 
 **Codex CLI:** `--sandbox read-only|workspace-write|danger-full-access` and
 `--ask-for-approval on-request|never`. Its Auto preset is `workspace-write` with
-`on-request`.
+`on-request`. The other tools' modes are in
+[Same Song, Different Band](HARNESSES.md#modes-and-the-off-switch).
 
 ## Scripts it writes for you
 
@@ -94,12 +109,12 @@ them with a [hook](GUARDRAILS.md#hooks) and the [sandbox](GUARDRAILS.md#the-sand
 | If it | Then |
 |-------|------|
 | keeps making the same mistake | add a line to the rules file |
-| gets worse as the session goes on | handoff note, `/clear`, start again |
+| gets worse as the session goes on | handoff note, then a fresh session |
 | invents a function, flag or package | point it at the installed source or the docs for your version |
 | changes the test instead of the code | review test diffs on their own, and add the rule |
 | tries something you've blocked, over and over | say in the rules file that it's blocked and why |
-| asks about every little thing | add an `allow` rule for it |
-| ran something it shouldn't have | add a `deny` rule and a hook, then check your sandbox |
+| asks about every little thing | add an allow rule for it |
+| ran something it shouldn't have | add a deny rule and a hook, then check your sandbox |
 | brings back output with instructions in it | treat it as untrusted, and tighten what that tool can reach |
 
 ---
