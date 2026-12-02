@@ -3,9 +3,10 @@
 <!-- nav-top -->
 [← Back to the start](README.md)
 
-This primer lives on GitHub so anyone can help it grow. If you've found something
-that's wrong, unclear or missing, or you have a real example of these habits working
-in your own life, you're welcome here.
+This primer lives on GitHub so anyone can help it grow:
+[github.com/ysfish/ai-primer](https://github.com/ysfish/ai-primer). If you've found
+something that's wrong, unclear or missing, or you have a real example of these habits
+working in your own life, you're welcome here.
 
 ## Real stories only
 
@@ -26,7 +27,8 @@ people who don't exist.
 - **Your example:** a situation where the habits helped, for the everyday examples page.
 - **A prompt or rules note** that worked well for you, with what it's for.
 - **Questions:** if something confused you, that's worth an
-  [issue](https://docs.github.com/en/issues), even without a fix.
+  [issue](https://github.com/ysfish/ai-primer/issues), even without a fix. (New to
+  issues? GitHub explains them [here](https://docs.github.com/en/issues).)
 
 ## How the pages are written
 
