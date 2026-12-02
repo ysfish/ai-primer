@@ -14,6 +14,40 @@
   {% if config.extra.noindex %}
     <meta name="robots" content="noindex, nofollow">
   {% endif %}
+  {#- The share card: the picture and words apps show when someone pastes a link.
+      Pages in technical/ get the technical edition's card. The images are made from
+      the brand's cover art; their address has to be the full one, so it's built from
+      site_url in mkdocs.yml. -#}
+  {%- set technical = page and page.url and page.url[:10] == "technical/" %}
+  {%- set card = "social-card-technical.png" if technical else "social-card.png" %}
+  {%- set card_url = config.site_url ~ "assets/images/" ~ card %}
+  {%- if page and page.url == "technical/" %}
+    {%- set share_title = "The technical edition · " ~ config.site_name %}
+  {%- elif page and page.title and page.url %}
+    {%- set share_title = page.title ~ " · " ~ config.site_name %}
+  {%- else %}
+    {%- set share_title = config.site_name %}
+  {%- endif %}
+  {%- if technical %}
+    {%- set share_description = "The technical edition: rules files, guardrails, workflows and checks for people who work with coding agents, in whichever tool you use." %}
+  {%- else %}
+    {%- set share_description = config.site_description %}
+  {%- endif %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ share_title }}">
+  <meta property="og:description" content="{{ share_description | trim }}">
+  {%- if page and page.canonical_url %}
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  {%- endif %}
+  <meta property="og:image" content="{{ card_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ 'Symphony From Chaos, technical edition' if technical else 'Symphony From Chaos: session notes for working with AI' }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ share_title }}">
+  <meta name="twitter:description" content="{{ share_description | trim }}">
+  <meta name="twitter:image" content="{{ card_url }}">
   <style>
     /* A Copy button on each prompt. Prompts are quote blocks; the "At work:"
        notes are quote blocks too, but start with bold text and get no button. */
