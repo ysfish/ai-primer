@@ -1,5 +1,7 @@
-# Help Me Help You: The Friendly AI Primer
+# Symphony From Chaos
 <!-- contents: Plain-English primer for anyone on working well with any AI assistant: the assistant's own "help me help you" starter kit, ten habits, two dozen everyday examples, sample rules notes, a cheat sheet and FAQ; no-terminal setups for notes on your phone (Obsidian) and GitHub in a browser; an optional technical setup with Git and scripts; and a technical edition for engineers working with coding agents -->
+
+**Session notes for working with AI.**
 
 *[Foreword](FOREWORD.md): how this guide came to be, from the assistant that helped
 write it.*
@@ -9,7 +11,7 @@ funny picture. Then you came back the next day and had to explain everything all
 again.
 
 This guide is a handful of habits that fix that. They made working with an AI assistant
-(we use Claude) faster, calmer and a lot more useful. None of them needs any technical
+faster and a lot more useful. None of these habits needs any technical
 skill, and they work in whichever AI app you already have: ChatGPT, Claude, Gemini,
 Copilot or another.
 
@@ -44,15 +46,16 @@ it, and starts with a link back here, so you can't get lost.
 | 1 | [Foreword](FOREWORD.md) | How this guide came to be, from the assistant that helped write it |
 | 2 | [Help me help you](HELP-ME-HELP-YOU.md) | What to set up before you start: five short notes, and how to make them |
 | 3 | [Let your assistant set you up](SET-ME-UP.md) | Instructions to hand your assistant, so it walks you through the setup at your own level |
-| 4 | [The ten habits](HABITS.md) | The habits in full, each with an example to copy |
+| 4 | [Teach a Robot to Fish](HABITS.md) | The ten habits in full, each with an example to copy |
 | 5 | [Getting better at it](GETTING-BETTER.md) | Asking well, checking its work, fixing what goes wrong, and handing over more as trust grows |
 | 6 | [Everyday examples](EXAMPLES.md) | The habits at work in two dozen situations. Pick the ones that fit your life |
 | 7 | [Prompts to copy](PROMPTS.md) | Eleven ready-made prompts, from "explain this letter" to "tell me what's wrong with it" |
-| 8 | [Rules notes to borrow](SAMPLE-RULES.md) | Ten finished rules notes, from someone new to computers to a doctor |
+| 8 | [Robert's Rules for Robots](SAMPLE-RULES.md) | Rules notes to borrow: ten finished ones, from someone new to computers to a doctor |
 | 9 | [Cheat sheet](CHEATSHEET.md) | The whole thing on one page, to print or screenshot |
 | 10 | [Common questions](FAQ.md) | Plain answers about cost, memory, privacy and mistakes, and AI words explained |
-| 11 | [Templates](templates/README.md) | Blank notes to copy and fill in |
-| 12 | [Afterword](AFTERWORD.md) | A last word from the person who started it |
+| 11 | [Your notes, not their data](YOUR-NOTES.md) | Why keeping your own notes is different from AI data collection, and where to still take care |
+| 12 | [Templates](templates/README.md) | Blank notes to copy and fill in |
+| 13 | [Afterword](AFTERWORD.md) | A last word from the person who started it |
 
 After that, pick what fits you from [Going further](#going-further): your notes on
 your phone, on GitHub, or in the full technical setup.
@@ -118,13 +121,13 @@ it walks you through all five.
 
 ## The ten habits
 
-[The ten habits](HABITS.md) has each one in full, with an example to copy.
+[Teach a Robot to Fish](HABITS.md) has each one in full, with an example to copy.
 
 1. **[Give each subject its own home.](HABITS.md#1-give-each-subject-its-own-home)**
    One Project or folder per subject, not one endless conversation.
 2. **[Write your rules down once.](HABITS.md#2-write-your-rules-down-once)** When it
    gets something wrong, add a rule so it never happens again.
-3. **[Agree on what it can do without asking.](HABITS.md#3-agree-on-what-it-can-do-without-asking)**
+3. **[Could you please not? Agree on what it can do without asking.](HABITS.md#3-could-you-please-not)**
    Drafting and research go ahead. Anything that leaves your hands waits for your yes.
 4. **[Turn big jobs into small steps.](HABITS.md#4-turn-big-jobs-into-small-steps)**
    Each step ends with a check you can see, and the first one fits in twenty minutes.
@@ -182,7 +185,7 @@ prompts to try.
 3. Copy the [rules note template](templates/INSTRUCTIONS.example.md) into each one,
    and change it to suit you.
 4. Add your "go ahead" and "ask me first" lists from
-   [habit 3](HABITS.md#3-agree-on-what-it-can-do-without-asking).
+   [habit 3](HABITS.md#3-could-you-please-not).
 5. Pick one thing you keep putting off and ask for a plan
    ([prompt 2](PROMPTS.md#2-make-me-a-plan)). Do the tiny first step tonight.
 6. When you stop, ask for a where-we-left-off note

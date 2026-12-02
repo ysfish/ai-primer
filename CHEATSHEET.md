@@ -70,4 +70,4 @@ The whole [primer](README.md) on one page. Print it, or screenshot it on your ph
 ---
 
 <!-- nav-bottom -->
-← Back: [Rules notes to borrow](SAMPLE-RULES.md) · Next: [Common questions](FAQ.md) → · [Back to the start](README.md)
+← Back: [Robert's Rules for Robots](SAMPLE-RULES.md) · Next: [Common questions](FAQ.md) → · [Back to the start](README.md)

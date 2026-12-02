@@ -18,8 +18,13 @@ every change made here.
   has its own chain. When a page is added, moved or removed, update its neighbours'
   links, the README table and `nav:` in the same change. The `*.example.md` templates
   get no links, since readers copy them whole.
-- `handoffs/` holds where-we-left-off notes, if there are any. Before starting work,
-  check it for an open note (`status: open`) on the same subject and read it first.
+- This repo is public, so it holds no working notes: no handoffs, plans, someday lists
+  or research. Those live in the owner's private `symphonyfromchaos` repo, the
+  project's home: handoffs in its `handoffs/` folder, ideas in its `IDEAS.md`, and the
+  brand in its `brand/` folder. Older research is still in the private `tech` repo's
+  `ai-primer/` folder. Before starting work, check `symphonyfromchaos`'s `handoffs/` for
+  an open note (`status: open`) and read it first. Never create a `handoffs/` folder
+  here.
 
 ## Writing
 

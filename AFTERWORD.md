@@ -6,7 +6,7 @@
 For a long time, I didn't get the AI hype. I'd use an AI assistant to make some funny
 meme images, or to get a useful bit of code, but I was always explaining myself. Every
 new conversation started with no idea what I was asking about, so I spent more time
-describing the situation, the problem and what I needed than actually working on a
+describing the situation, the problem, and what I needed, than actually working on a
 solution.
 
 My band's website was where that started to change. That project began as "make me a
@@ -35,13 +35,14 @@ including how we work together. That's how we got to the handoff. I used to ask 
 write-up at the end of a session, then copy and paste it into a note for next time. That
 works fine, and the notes really are the heart of this primer. But now I say "prep a
 handoff for a new session", it lands in that project's repo on GitHub, and I get one
-line to paste into the next session: read the handoff and let's go. That's where things
-really took off.
+line to paste into the next session: "read the handoff and let's go".
 
-One Saturday night, Claude was working on hardening my home network while I was out
-running sound at a show. That used to mean months of configuring and troubleshooting, on
-time I'd set aside just for it. This time, the work got done while I was doing something
-else. That's the real magic.
+That's where things really took off.
+
+One recent Saturday night, Claude was working on hardening my home network while I was out
+running sound for a local band. That used to mean months of configuring and troubleshooting,
+time I'd have to set aside just for those tasks. The work got done while I was doing something
+else I enjoyed. That's the real magic.
 
 Claude tells me he doesn't remember making any of this, which is exactly why we wrote it
 all down.

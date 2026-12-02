@@ -54,7 +54,7 @@ Plans change often, so check the app's own pricing page before you decide.
 Not by talking to it. A conversation can't change anything on your computer or in your
 accounts. The only time to be careful is if you connect it to other apps that can act,
 like your email or a payment app. That's what the "ask me first" list in
-[habit 3](HABITS.md#3-agree-on-what-it-can-do-without-asking) is for.
+[habit 3](HABITS.md#3-could-you-please-not) is for.
 
 ### Can I talk to it instead of typing?
 
@@ -100,6 +100,9 @@ It depends on the app and your settings. Most let you choose whether your conver
 can be used to improve the AI, and some let you delete your history. Look in the app's
 privacy settings. A good rule of thumb: don't type anything you wouldn't put in an
 email. Passwords, ID numbers and card or bank numbers never go in at all.
+
+Wondering how keeping notes about yourself fits with all this? See
+[Your notes, not their data](YOUR-NOTES.md).
 
 ### Can it see my email, calendar or files?
 
@@ -177,4 +180,4 @@ deletes should wait for your yes.
 ---
 
 <!-- nav-bottom -->
-← Back: [The cheat sheet](CHEATSHEET.md) · Next: [Templates](templates/README.md) → · [Back to the start](README.md)
+← Back: [The cheat sheet](CHEATSHEET.md) · Next: [Your notes, not their data](YOUR-NOTES.md) → · [Back to the start](README.md)

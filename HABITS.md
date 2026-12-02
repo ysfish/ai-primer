@@ -1,4 +1,6 @@
-# The ten habits
+# Teach a Robot to Fish
+
+*The ten habits.*
 
 <!-- nav-top -->
 [← Back to the start](README.md)
@@ -10,7 +12,7 @@ first three, and add the rest as they come up. If you haven't yet, read
 
 1. [Give each subject its own home](#1-give-each-subject-its-own-home)
 2. [Write your rules down once](#2-write-your-rules-down-once)
-3. [Agree on what it can do without asking](#3-agree-on-what-it-can-do-without-asking)
+3. [Could you please not? Agree on what it can do without asking](#3-could-you-please-not)
 4. [Turn big jobs into small steps](#4-turn-big-jobs-into-small-steps)
 5. [Try it before it's real](#5-try-it-before-its-real)
 6. [Leave yourself a "where we left off" note](#6-leave-yourself-a-where-we-left-off-note)
@@ -121,7 +123,9 @@ first note the assistant would ask for, and
 [Help me help you](HELP-ME-HELP-YOU.md#an-about-me-note) has an example and a prompt
 that writes it with you.
 
-## 3. Agree on what it can do without asking
+## 3. Could you please not?
+
+*Agree on what it can do without asking.*
 
 An assistant that asks permission for everything wears you out, and you end up saying
 yes without reading. One that never asks will eventually do something you didn't want.

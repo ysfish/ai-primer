@@ -149,4 +149,4 @@ notes
 ---
 
 <!-- nav-bottom -->
-← Back: [Common questions](../FAQ.md) · Next: [Afterword](../AFTERWORD.md) → · [Back to the start](../README.md)
+← Back: [Your notes, not their data](../YOUR-NOTES.md) · Next: [Afterword](../AFTERWORD.md) → · [Back to the start](../README.md)

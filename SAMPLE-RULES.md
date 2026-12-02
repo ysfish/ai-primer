@@ -1,4 +1,6 @@
-# Rules notes to borrow
+# Robert's Rules for Robots
+
+*Rules notes to borrow.*
 
 <!-- nav-top -->
 [← Back to the start](README.md)
