@@ -101,6 +101,9 @@ can be used to improve the AI, and some let you delete your history. Look in the
 privacy settings. A good rule of thumb: don't type anything you wouldn't put in an
 email. Passwords, ID numbers and card or bank numbers never go in at all.
 
+Wondering how keeping notes about yourself fits with all this? See
+[Your notes, not their data](YOUR-NOTES.md).
+
 ### Can it see my email, calendar or files?
 
 Only if you connect them, or attach a file yourself. Many apps offer connectors: links to
@@ -177,4 +180,4 @@ deletes should wait for your yes.
 ---
 
 <!-- nav-bottom -->
-← Back: [The cheat sheet](CHEATSHEET.md) · Next: [Templates](templates/README.md) → · [Back to the start](README.md)
+← Back: [The cheat sheet](CHEATSHEET.md) · Next: [Your notes, not their data](YOUR-NOTES.md) → · [Back to the start](README.md)

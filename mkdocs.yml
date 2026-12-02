@@ -94,6 +94,7 @@ nav:
   - "Robert's Rules for Robots": SAMPLE-RULES.md
   - Cheat sheet: CHEATSHEET.md
   - Common questions: FAQ.md
+  - Your notes, not their data: YOUR-NOTES.md
   - Templates:
       - How to use them: templates/README.md
       - About me: templates/ABOUT-ME.example.md
