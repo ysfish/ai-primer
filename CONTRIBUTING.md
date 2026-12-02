@@ -18,7 +18,7 @@ people who don't exist.
 - Don't invent a story, a quote or a reader, and don't let an AI invent one for you.
   They read well and sound true, which is exactly the problem.
 - Leave out other people's names and private details unless they've said yes. "My
-  neighbour" or "my mom" is usually all a story needs.
+  neighbor" or "my mom" is usually all a story needs.
 
 ## Good things to send
 
@@ -34,6 +34,7 @@ people who don't exist.
 
 - Plain words, short sentences and a friendly tone. Explain any technical word the first
   time it's used on a page.
+- American spelling: license, color, organize, favorite.
 - It works with any AI assistant. Say what to look for in other apps rather than naming
   features that change often.
 - Anything about a product's features, prices or limits should be checked on that

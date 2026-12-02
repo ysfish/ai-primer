@@ -15,7 +15,7 @@ every change made here.
 - Every page has a "Back to the start" link under its heading (after `<!-- nav-top -->`)
   and Back/Next links at the end (after `<!-- nav-bottom -->`), following the reading
   order in `nav:` and in the README's "Where everything is" table. The technical edition
-  has its own chain. When a page is added, moved or removed, update its neighbours'
+  has its own chain. When a page is added, moved or removed, update its neighbors'
   links, the README table and `nav:` in the same change. The `*.example.md` templates
   get no links, since readers copy them whole.
 - This repo is public, so it holds no working notes: no handoffs, plans, someday lists
@@ -30,6 +30,7 @@ every change made here.
 
 - Plain words, short sentences, and a friendly tone. Explain any technical word the
   first time it appears on a page, or link to where it's explained.
+- American spelling: license, color, organize, favorite.
 - The primer works with any assistant. Name Claude where it's ours, and say what to
   look for in other apps rather than naming features that change often.
 - Anything about a product's current features, prices or limits gets checked against
