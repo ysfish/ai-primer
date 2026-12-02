@@ -2,10 +2,10 @@
 # MkDocs-style settings file as it is. See WEBSITE.md for how to preview it and
 # how to publish it.
 
-site_name: "Help Me Help You: The Friendly AI Primer"
+site_name: "Symphony From Chaos"
 site_description: >-
-  A friendly, plain-English primer on working well with an AI assistant,
-  at home and at work.
+  Session notes for working with AI: a friendly, plain-English guide to
+  working well with any AI assistant, at home and at work.
 # site_url: https://primer.example.com/   # fill in once you know the address
 
 # The pages live next to this file, so the docs folder is this folder.
@@ -30,20 +30,22 @@ exclude_docs: |
 theme:
   name: material
   custom_dir: overrides
-  font: false            # use the reader's own fonts, no calls to a font service
+  font: false            # no font service: the brand's fonts are served from this site
+  logo: assets/images/logo.svg
+  favicon: assets/images/favicon.svg
   language: en
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: teal
-      accent: teal
+      primary: custom    # the brand's colours are in stylesheets/brand.css
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: teal
-      accent: teal
+      primary: custom    # the brand's colours are in stylesheets/brand.css
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
@@ -55,6 +57,9 @@ theme:
     - search.highlight
     - toc.follow
     - content.code.copy
+
+extra_css:
+  - stylesheets/brand.css
 
 plugins:
   - search

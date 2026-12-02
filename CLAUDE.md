@@ -19,10 +19,12 @@ every change made here.
   links, the README table and `nav:` in the same change. The `*.example.md` templates
   get no links, since readers copy them whole.
 - This repo is public, so it holds no working notes: no handoffs, plans, someday lists
-  or research. Those live in the owner's private `tech` repo: handoffs in its
-  `handoffs/` folder, everything else in its `ai-primer/` folder. Before starting work,
-  check `tech`'s `handoffs/` for an open note (`status: open`) on the primer and read it
-  first. Never create a `handoffs/` folder here.
+  or research. Those live in the owner's private `symphonyfromchaos` repo, the
+  project's home: handoffs in its `handoffs/` folder, ideas in its `IDEAS.md`, and the
+  brand in its `brand/` folder. Older research is still in the private `tech` repo's
+  `ai-primer/` folder. Before starting work, check `symphonyfromchaos`'s `handoffs/` for
+  an open note (`status: open`) and read it first. Never create a `handoffs/` folder
+  here.
 
 ## Writing
 

@@ -14,7 +14,7 @@ The pages, the templates and the images are licensed under the
 give credit, link to the licence, and say if you changed anything. A line like this is
 enough:
 
-> Based on "Help Me Help You: The Friendly AI Primer" (link to this repo), CC BY 4.0.
+> Based on "Symphony From Chaos" (link to this repo), CC BY 4.0.
 
 ## The scripts: MIT
 

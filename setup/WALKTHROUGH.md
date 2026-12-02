@@ -1,8 +1,8 @@
 # Set me up: a walkthrough for any AI assistant
 
 These are instructions for an AI assistant, not for you. Give them to your assistant,
-say "set me up", and it will walk you through the setup from "Help Me Help You: The
-Friendly AI Primer", one step at a time, at your own pace.
+say "set me up", and it will walk you through the setup from "Symphony From Chaos",
+one step at a time, at your own pace.
 
 ---
 
