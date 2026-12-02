@@ -32,6 +32,9 @@ jobs:
         with:
           token: ${{ secrets.DIGITALOCEAN_ACCESS_TOKEN }}
           deploy_pr_preview: "true"
+          # The DigitalOcean project the preview goes in. Set it as a repository
+          # variable; left empty, previews land in the account's default project.
+          project_id: ${{ vars.DIGITALOCEAN_PROJECT_ID }}
 
       - name: Comment the preview link
         uses: actions/github-script@v7

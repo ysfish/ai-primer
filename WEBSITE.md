@@ -184,6 +184,11 @@ To turn it on in your own copy:
 2. In your repo on GitHub, go to **Settings**, then **Secrets and variables**, then
    **Actions**, and add a repository secret named `DIGITALOCEAN_ACCESS_TOKEN` with the
    token as its value.
+3. Optional: to keep previews in the same DigitalOcean project as the site, open that
+   project in DigitalOcean and copy its ID from the address bar (the long code after
+   `/projects/`). Then, on the same GitHub page, open the **Variables** tab and add a
+   repository variable named `DIGITALOCEAN_PROJECT_ID` with the ID as its value.
+   Without it, previews go in your account's default project.
 
 Two things to know:
 
