@@ -188,8 +188,14 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
 }
 .md-header .md-search__button::before { background-color: var(--sfc-stage-ink); }
 
-/* The footer's "Built from" line: small and quiet, for checking what's live. */
-.sfc-build-stamp { margin-top: .3em; font-size: .6rem; opacity: .7; }
+/* The footer's "Built from" line: small and quiet, for checking what's live. It sits
+   on the right, level with the bottom of the copyright lines; on a narrow screen it
+   drops below them and stays on the right. */
+.md-footer-meta__inner .md-copyright {
+  display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+  gap: .3em 1.5em; flex: 1 1 auto; width: auto;
+}
+.sfc-build-stamp { margin-left: auto; text-align: right; font-size: .6rem; opacity: .7; }
 .md-copyright .sfc-build-stamp code {
   font-family: var(--sfc-font-mono); color: inherit; background: none; padding: 0;
 }
