@@ -1,0 +1,28 @@
+# An issue form for questions. A question with no fix attached is still welcome:
+# if something confused one reader, it probably confused others too.
+name: Ask a question
+description: Something confused you, or you'd like the primer to cover something new.
+title: "Question: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        No question is too small. If a page left you stuck, that's worth knowing
+        even without a fix.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Which page were you reading? (optional)
+  - type: input
+    id: assistant
+    attributes:
+      label: Which AI app do you use? (optional)
+      description: Answers can differ a little from one app to another.
+      placeholder: "For example: ChatGPT, Claude, Gemini, Copilot"

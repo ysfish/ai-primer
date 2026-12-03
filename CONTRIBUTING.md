@@ -30,6 +30,11 @@ people who don't exist.
   [issue](https://github.com/ysfish/ai-primer/issues), even without a fix. (New to
   issues? GitHub explains them [here](https://docs.github.com/en/issues).)
 
+You don't have to change a page yourself. To report a problem, share an example or ask
+a question, open a [new issue](https://github.com/ysfish/ai-primer/issues/new/choose)
+and pick the form that fits. Each one asks a few short questions, so nothing gets
+missed.
+
 ## How the pages are written
 
 - Plain words, short sentences and a friendly tone. Explain any technical word the first

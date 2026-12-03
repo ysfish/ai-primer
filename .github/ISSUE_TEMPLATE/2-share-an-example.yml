@@ -1,0 +1,56 @@
+# An issue form for readers who want to share a real example, prompt or rules note.
+# The rules for stories are in CONTRIBUTING.md under "Real stories only".
+name: Share your example or prompt
+description: A real time the habits helped you, or a prompt or rules note that worked well.
+title: "Example: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Real stories are what make this primer useful, so thank you. The one firm
+        rule: it has to have actually happened to you. Leave out other people's names
+        and private details unless they've said yes; "my neighbor" or "my mom" is
+        usually all a story needs.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you sharing?
+      options:
+        - An everyday example (a time the habits helped)
+        - A prompt
+        - A rules note
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: story
+    attributes:
+      label: Your example
+      description: |
+        What was going on, what you tried, and how it turned out. For a prompt or
+        rules note, paste it and say what it's for.
+    validations:
+      required: true
+  - type: dropdown
+    id: ai-help
+    attributes:
+      label: Did an AI assistant help you write this?
+      description: That's fine either way. It just helps the review.
+      options:
+        - "No"
+        - Yes, it helped with the wording
+        - Yes, it wrote a first draft that I checked
+    validations:
+      required: true
+  - type: checkboxes
+    id: promises
+    attributes:
+      label: Before you send it
+      options:
+        - label: This is real and it happened to me (or it's my own prompt or note).
+          required: true
+        - label: I've left out passwords, company names, and other people's names and private details.
+          required: true
+        - label: I'm happy for it to be shared under the primer's license (see LICENSE.md).
+          required: true

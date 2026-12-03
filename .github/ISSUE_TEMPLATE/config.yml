@@ -1,0 +1,7 @@
+# The menu GitHub shows when someone clicks "New issue". Blank issues stay
+# allowed for anything the forms don't fit.
+blank_issues_enabled: true
+contact_links:
+  - name: How to contribute
+    url: https://symphonyfromchaos.com/CONTRIBUTING/
+    about: The rules for stories, how the pages are written, and how to send a change.
