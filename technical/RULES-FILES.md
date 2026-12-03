@@ -1,8 +1,5 @@
 # Rules files to borrow
 
-<!-- nav-top -->
-[← Technical edition start](README.md) · [The friendly primer](../README.md)
-
 Part of the [technical edition](README.md). A rules file is the Markdown file your
 agent loads at the start of every session: `AGENTS.md` for Codex CLI, Copilot CLI,
 Cursor CLI, Antigravity CLI and many others, and `CLAUDE.md` for Claude Code.
@@ -319,8 +316,3 @@ files and path-scoped rules entirely, and load only the root files and unscoped
 > lines that are out of date, commands that don't work, rules that contradict each
 > other, and anything the last few weeks of commits suggest is missing. Don't edit the
 > file; show me the changes you'd make.
-
----
-
-<!-- nav-bottom -->
-← Back: [Worked examples](EXAMPLES.md) · Next: [The technical cheat sheet](CHEATSHEET.md) → · [Technical edition start](README.md)

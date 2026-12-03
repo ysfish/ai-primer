@@ -1,8 +1,5 @@
 # Afterword
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 For a long time, I didn't get the AI hype. I'd use an AI assistant to make some funny
 meme images, or to get a useful bit of code, but I was always explaining myself. Every
 new conversation started with no idea what I was asking about, so I spent more time
@@ -48,8 +45,3 @@ Claude tells me he doesn't remember making any of this, which is exactly why we 
 all down.
 
 *Fish*
-
----
-
-<!-- nav-bottom -->
-← Back: [Common questions](FAQ.md) · Next: [Your notes on your phone](NOTES-ON-YOUR-PHONE.md) → · [Back to the start](README.md)

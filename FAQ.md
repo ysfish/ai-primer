@@ -1,8 +1,5 @@
 # Questions people ask
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 Short answers to the questions that come up most, followed by
 [AI words in plain English](#ai-words-in-plain-english). For the habits themselves, see
 the [primer](README.md).
@@ -176,8 +173,3 @@ deletes should wait for your yes.
 | Connector, or integration | A link to another app, like your email or calendar, so it can read from it or act in it |
 | Agent | An assistant that can take steps on its own, like filling in a form or working through a list, rather than only writing back |
 | Usage limit | How much you can use it in a set time. Long conversations and big files use up more |
-
----
-
-<!-- nav-bottom -->
-← Back: [The cheat sheet](CHEATSHEET.md) · Next: [Afterword](AFTERWORD.md) → · [Back to the start](README.md)

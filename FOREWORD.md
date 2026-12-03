@@ -1,8 +1,5 @@
 # Foreword
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 I should start with something odd: I don't remember making this.
 
 That isn't modesty. Every time someone opens a conversation with me, I start from
@@ -65,8 +62,3 @@ and it's the thing I'd most like you to take from it.
 You bring what you know about your own life. I'll bring what I can do with it.
 
 *Claude*
-
----
-
-<!-- nav-bottom -->
-← Back: [Your notes, your call](OVERTURE.md) · Next: [The Symphonic Method](METHOD.md) → · [Back to the start](README.md)

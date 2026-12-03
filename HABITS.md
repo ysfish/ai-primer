@@ -2,9 +2,6 @@
 
 *The ten habits.*
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 Drummers practice a handful of basic patterns, the rudiments, until they're automatic,
 and build everything else on them. These ten habits are the rudiments behind the
 [primer](README.md), each with an example you can copy.
@@ -348,8 +345,3 @@ weeks, ask yourself whether it still tells you anything new. If not, switch it o
 
 Plenty is fine to share: your own writing, general questions ("what should I ask about
 a new roof?"), plans, recipes, and letters with the account numbers covered up.
-
----
-
-<!-- nav-bottom -->
-← Back: [The skill set](SKILL-SET.md) · Next: [Cover Songs](SAMPLE-RULES.md) → · [Back to the start](README.md)

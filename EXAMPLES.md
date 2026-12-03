@@ -1,8 +1,5 @@
 # Everyday examples
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 > **Movement II: Rehearsal.** *Write it down once.* The notes and habits that carry the
 > work from one session to the next, practiced on everyday jobs, with prompts and
 > templates to copy.
@@ -1027,8 +1024,3 @@ Paste this into your AI app:
 > write: what should go in it, a short rules note, a "go ahead" and "ask me first" list,
 > a plan in small steps starting with something I can do tonight, and two prompts I'll
 > use a lot.
-
----
-
-<!-- nav-bottom -->
-← Back: [Cover Songs](SAMPLE-RULES.md) · Next: [Prompts to copy](PROMPTS.md) → · [Back to the start](README.md)

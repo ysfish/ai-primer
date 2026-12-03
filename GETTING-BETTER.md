@@ -1,8 +1,5 @@
 # Getting better at it
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 > **Movement III: Performance.** *You stay in charge.* Directing the work, checking it,
 > and handing over more as trust grows.
 
@@ -114,8 +111,3 @@ sisters sharing a parent's care, a club committee.
   where they stand, whether that's you next week or someone else tonight.
 - **Be kind about other people's details.** Before you add something about someone,
   ask yourself whether they'd be comfortable seeing it there.
-
----
-
-<!-- nav-bottom -->
-← Back: [Templates](templates/README.md) · Next: [Your notes, not their data](YOUR-NOTES.md) → · [Back to the start](README.md)

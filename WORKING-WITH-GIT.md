@@ -1,8 +1,5 @@
 # Working with Git
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 The [technical setup](GITHUB.md) leans on Git, and most days the assistant does the Git
 work for you. This page is for the days you want to look for yourself: what changed,
 what a branch holds, how to put something back, and what to do when Git says no.
@@ -182,8 +179,3 @@ You don't need to remember any of the commands above. These prompts work well:
   change anything yet."
 - "Walk me through pull request 12 file by file, and tell me anything you'd question."
 - "Teach me the one Git command I'd need for this, rather than doing it for me."
-
----
-
-<!-- nav-bottom -->
-← Back: [The technical setup](GITHUB.md) · Next: [Scripts and automation](AUTOMATION.md) → · [Back to the start](README.md)

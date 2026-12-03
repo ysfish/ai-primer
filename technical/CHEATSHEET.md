@@ -1,8 +1,5 @@
 # The one-page version
 
-<!-- nav-top -->
-[← Technical edition start](README.md) · [The friendly primer](../README.md)
-
 The whole [technical edition](README.md) on one page, for any harness. Where a command
 belongs to one tool it says which; [Same Song, Different Band](HARNESSES.md) has the
 rest. Check your version's docs.
@@ -116,8 +113,3 @@ In Claude Code (2.1.332). Other tools have most of these under similar names; ty
 | asks about every little thing | add an allow rule for it |
 | ran something it shouldn't have | add a deny rule and a hook, then check your sandbox |
 | brings back output with instructions in it | treat it as untrusted, and tighten what that tool can reach |
-
----
-
-<!-- nav-bottom -->
-← Back: [Rules files](RULES-FILES.md) · Next: [Technical templates](templates/README.md) → · [Technical edition start](README.md)

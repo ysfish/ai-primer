@@ -1,9 +1,5 @@
 # Prompts to copy
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
-
 Copy one, fill in the parts in angle brackets, and paste it into your AI app.
 
 ## 1. Write my rules for me
@@ -76,8 +72,3 @@ Copy one, fill in the parts in angle brackets, and paste it into your AI app.
 
 > Before we go ahead: what's the weakest part of this plan, and what would you do
 > differently? Don't be polite about it. If it's fine, say so and say why.
-
----
-
-<!-- nav-bottom -->
-← Back: [Everyday examples](EXAMPLES.md) · Next: [Templates](templates/README.md) → · [Back to the start](README.md)

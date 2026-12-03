@@ -1,8 +1,5 @@
 # Guardrails: what the agent may do, and what stops it
 
-<!-- nav-top -->
-[← Technical edition start](README.md) · [The friendly primer](../README.md)
-
 Part of the [technical edition](README.md). This page is about the walls: permission
 rules, modes, the sandbox, hooks, credentials, MCP servers and prompt injection.
 
@@ -603,8 +600,3 @@ permission file, modes, sandbox and hooks side by side, with the same "ask befor
 For a tool that isn't there, look for the same three things in its docs: what runs
 without asking, what can be allowed or denied by pattern, and whether commands run in
 a sandbox.
-
----
-
-<!-- nav-bottom -->
-← Back: [Same Song, Different Band](HARNESSES.md) · Next: [Workflows](WORKFLOWS.md) → · [Technical edition start](README.md)

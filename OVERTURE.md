@@ -2,9 +2,6 @@
 
 *The overture: privacy first, then on with the music.*
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 This guide has you write notes about yourself for an AI assistant to read. So before
 anything else, here's where privacy stands. The rest of the guide comes back to it
 where it matters.
@@ -44,8 +41,3 @@ the promise, and every habit ahead keeps it.
 
 Want the longer version, with a side-by-side comparison and where the line gets blurry?
 [Your notes, not their data](YOUR-NOTES.md) is waiting in the third movement.
-
----
-
-<!-- nav-bottom -->
-← Back: [Start](README.md) · Next: [Foreword](FOREWORD.md) → · [Back to the start](README.md)

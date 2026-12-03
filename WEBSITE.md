@@ -1,8 +1,5 @@
 # This website
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 The primer is a folder of plain Markdown pages, and the same pages build this website.
 You can read them on GitHub, print them, or publish your own copy as a website. On
 DigitalOcean's App Platform that's free for a small site like this, and it takes about
@@ -273,8 +270,3 @@ month.
 | A page is missing from the menu | Add it under `nav:` in `mkdocs.yml`. |
 | Something written in angle brackets is missing on the site | Put it in backticks, like `<this>`. |
 | The site looks right but the old version still shows | Your browser kept a copy. Reload the page, or open it in a private window. |
-
----
-
-<!-- nav-bottom -->
-[Back to the start](README.md) · [The technical setup](GITHUB.md) · Next: [How to contribute](CONTRIBUTING.md) →

@@ -2,9 +2,6 @@
 
 *Rules notes to borrow.*
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 Someone else wrote them; you make them yours. Ten complete rules notes for different kinds
 of people. Find the one closest to you,
 paste it into your AI app's standing instructions (in Claude, a Project's instructions),
@@ -271,8 +268,3 @@ same thing twice.
 > Always ask me first
 >
 > - Sending anything to the group, posting publicly, or spending group money.
-
----
-
-<!-- nav-bottom -->
-← Back: [The Rudiments](HABITS.md) · Next: [Everyday examples](EXAMPLES.md) → · [Back to the start](README.md)

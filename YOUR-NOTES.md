@@ -1,8 +1,5 @@
 # Your notes, not their data
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 People are right to worry about AI and privacy. So it's fair to ask: if this guide has
 you writing notes about yourself for an assistant to read, isn't that part of the
 problem? This page explains why it isn't, and where you still need to take care.
@@ -98,8 +95,3 @@ these:
 
 > Data collection is someone building a file on you. Your notes are you keeping your
 > own notebook, and deciding who gets to read a page.
-
----
-
-<!-- nav-bottom -->
-← Back: [Getting better at it](GETTING-BETTER.md) · Next: [The cheat sheet](CHEATSHEET.md) → · [Back to the start](README.md)

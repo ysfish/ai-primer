@@ -1,8 +1,5 @@
 # Help me help you
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 > **Movement I: Tuning Up.** *It only knows what you tell it.* Here the assistant learns
 > who you are and what you want: the notes it reads, a walkthrough that writes them with
 > you, the habits to start with, and rules notes to borrow.
@@ -248,8 +245,3 @@ Everything else in this primer builds on these notes.
 Rather be walked through the whole setup, step by step? The next page,
 [Let your assistant set you up](SET-ME-UP.md), has a set of instructions you hand your
 assistant. Say "set me up", and it does the rest with you.
-
----
-
-<!-- nav-bottom -->
-← Back: [The Symphonic Method](METHOD.md) · Next: [Let your assistant set you up](SET-ME-UP.md) → · [Back to the start](README.md)

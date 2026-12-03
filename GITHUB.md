@@ -1,8 +1,5 @@
 # The technical setup
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 This is the optional extra from the [primer](README.md). It takes the same habits and
 builds them on GitHub, so every subject has a full history of every change and the
 assistant can read and save files directly. You'll want to be comfortable typing a few
@@ -435,8 +432,3 @@ The starter files for this setup (`CLAUDE.md`, `.claude/settings.json`, `.gitign
   own copy for free on DigitalOcean.
 - [The technical edition](technical/README.md): the habits for engineers working with
   coding agents, with permission rules, hooks, sandboxes, evals and worked examples.
-
----
-
-<!-- nav-bottom -->
-← Back: [GitHub without the terminal](GITHUB-ON-THE-WEB.md) · Next: [Working with Git](WORKING-WITH-GIT.md) → · [Back to the start](README.md)

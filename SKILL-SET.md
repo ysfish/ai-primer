@@ -1,8 +1,5 @@
 # The Symphonic Method skill set
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 <p class="github-only"><strong>Reading this on GitHub?</strong> The boxes on this page
 are filled in when the website is built, so here they look empty. The skills themselves
 are in <a href="https://github.com/ysfish/ai-primer/tree/main/skills">the skills
@@ -145,8 +142,3 @@ what "retire it" means.
 ````
 
 </div>
-
----
-
-<!-- nav-bottom -->
-← Back: [Let your assistant set you up](SET-ME-UP.md) · Next: [The Rudiments](HABITS.md) → · [Back to the start](README.md)

@@ -1,8 +1,5 @@
 # Worked examples
 
-<!-- nav-top -->
-[← Technical edition start](README.md) · [The friendly primer](../README.md)
-
 The practices from the [technical edition](README.md), applied to fifteen jobs: five
 for system administrators, five for developers and five for ML engineers. Each one has
 the same parts:
@@ -689,8 +686,3 @@ your agent, in the repo:
 > questions, one at a time, and write: what should live where, five lines for the rules
 > file, a "go ahead" and "ask me first" list (and the permission rules for the second),
 > a plan in small steps with a check for each, and two prompts I'll use a lot.
-
----
-
-<!-- nav-bottom -->
-← Back: [Verifying the work](VERIFYING.md) · Next: [Rules files](RULES-FILES.md) → · [Technical edition start](README.md)
