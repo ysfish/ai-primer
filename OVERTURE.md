@@ -1,13 +1,13 @@
 # Your notes, your call
 
-*The overture: privacy first, said once, then on with the music.*
+*The overture: privacy first, then on with the music.*
 
 <!-- nav-top -->
 [← Back to the start](README.md)
 
 This guide has you write notes about yourself for an AI assistant to read. So before
-anything else, here's where privacy stands. It's said once, here, and the rest of the
-guide comes back to it only where it matters.
+anything else, here's where privacy stands. The rest of the guide comes back to it
+where it matters.
 
 ## The deal
 

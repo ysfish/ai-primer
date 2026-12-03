@@ -65,7 +65,7 @@ a link back here, so you can't get lost.
 <span class="sfc-kicker">Overture</span>
 <span class="sfc-big">Your notes, your call</span>
 
-Privacy first, said once: what never goes in, where your notes live, and who's in charge.
+Privacy first: what never goes in, where your notes live, and who's in charge.
 You write these notes, you keep them, and you can delete them.
 
 1. [Your notes, your call](OVERTURE.md)
