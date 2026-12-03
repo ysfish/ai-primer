@@ -1,0 +1,50 @@
+# An issue form: GitHub shows these questions instead of a blank box.
+# See CONTRIBUTING.md for what makes a good report.
+name: Something's wrong or unclear
+description: A typo, a broken link, a step that doesn't work, or a sentence you had to read twice.
+title: "Fix: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. A rough note is fine; you don't need to know
+        how to fix it.
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      description: The page's name or its web address.
+      placeholder: "For example: Cheat sheet, or symphonyfromchaos.com/CHEATSHEET/"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - A typo or wording slip
+        - A broken or wrong link
+        - A step that doesn't work any more
+        - Something that's out of date
+        - Hard to follow or unclear
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong?
+      description: Paste the sentence or step if you can, and say what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: How would you fix it? (optional)
+      description: Better words, the right link, or where you checked the facts.
+  - type: markdown
+    attributes:
+      value: |
+        Please leave out passwords, keys, company names and other people's private
+        details. Everything here is public.
