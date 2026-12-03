@@ -1,11 +1,13 @@
-# Teach a Robot to Fish
+# The Rudiments
 
 *The ten habits.*
 
 <!-- nav-top -->
 [← Back to the start](README.md)
 
-These are the habits behind the [primer](README.md), each with an example you can copy.
+Drummers practice a handful of basic patterns, the rudiments, until they're automatic,
+and build everything else on them. These ten habits are the rudiments behind the
+[primer](README.md), each with an example you can copy.
 None of them needs any technical skill, and they work in any AI app. Start with the
 first three, and add the rest as they come up. If you haven't yet, read
 [Help me help you](HELP-ME-HELP-YOU.md) first: it sets up the notes these habits use.
@@ -350,4 +352,4 @@ a new roof?"), plans, recipes, and letters with the account numbers covered up.
 ---
 
 <!-- nav-bottom -->
-← Back: [Let your assistant set you up](SET-ME-UP.md) · Next: [Robert's Rules for Robots](SAMPLE-RULES.md) → · [Back to the start](README.md)
+← Back: [Let your assistant set you up](SET-ME-UP.md) · Next: [Cover Songs](SAMPLE-RULES.md) → · [Back to the start](README.md)

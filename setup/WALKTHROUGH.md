@@ -205,7 +205,7 @@ Finish with a short summary, in plain words:
 - **The habits to keep:** when you stop, write a where-we-left-off note; when you
   decide something, add it to "What we decided"; when I get something wrong, add a
   rule.
-- **Where to read more:** the primer's pages "Teach a Robot to Fish" (the ten habits)
+- **Where to read more:** the primer's pages "The Rudiments" (the ten habits)
   and "Getting better at it", and, when they're ready, the next track up.
 
 ---
