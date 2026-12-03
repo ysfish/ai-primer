@@ -40,7 +40,7 @@ every change made here.
   apart from public products and companies.
 - One exception, with his permission: the owner is "Fish" once in the Foreword, and
   signs the Afterword as *Fish*. Don't add his name anywhere else.
-- Keep lines to about 88 characters, like the rest of the pages.
+- Keep lines to about 100 characters, like the rest of the pages.
 
 ## Checking a change
 
