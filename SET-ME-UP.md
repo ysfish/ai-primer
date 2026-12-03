@@ -70,9 +70,13 @@ instructions they follow when a job comes up. Make a folder called `set-me-up` w
 files in it: the walkthrough below, saved as `WALKTHROUGH.md`, and this one, saved as
 `SKILL.md`:
 
+<div class="walkthrough-text" markdown>
+
 ```markdown
 --8<-- "setup/SKILL.md"
 ```
+
+</div>
 
 Then add the folder to your assistant's skills. In Claude, at the time of writing, you
 zip the folder itself (so `set-me-up/` is at the top of the zip) and upload it in the
@@ -83,9 +87,13 @@ instructions file in the folder they open. Make an empty folder, save the walkth
 in it as `WALKTHROUGH.md`, and save this as `AGENTS.md` (Claude Code reads `CLAUDE.md`,
 so save a second copy under that name):
 
+<div class="walkthrough-text" markdown>
+
 ```markdown
 --8<-- "setup/AGENTS.md"
 ```
+
+</div>
 
 Open the agent in that folder and say "set me up".
 
