@@ -1,4 +1,4 @@
-# The Symphonic Method™
+# The Symphonic Method
 
 <!-- nav-top -->
 [← Back to the start](README.md)

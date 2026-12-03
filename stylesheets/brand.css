@@ -474,7 +474,6 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
   font-size: 1.35rem;
   line-height: 1.15;
 }
-.sfc-hero__method-name sup { font-size: .5em; font-weight: 400; margin-left: .1em; }
 .sfc-hero__method-text { margin-top: .4rem; font-size: .8rem; line-height: 1.55; color: var(--sfc-stage-muted); }
 .sfc-hero__method-more { margin-top: .6rem; font-size: .8rem; font-weight: 700; color: var(--sfc-stage-brass); }
 
