@@ -1,0 +1,28 @@
+{#- The footer's copyright line, copied from the theme and given one addition: the
+    commit the site was built from, set in mkdocs.yml under extra: build:. With no
+    commit (a build on your own computer), the line is left out. -#}
+<div class="md-copyright">
+  {% if config.copyright %}
+    <div class="md-copyright__highlight">
+      {{ config.copyright }}
+    </div>
+  {% endif %}
+  {% if not config.extra.generator == false %}
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  {% endif %}
+  {%- set build = config.extra.build or {} %}
+  {%- if build.commit %}
+    <div class="sfc-build-stamp">
+      Built from
+      {% if build.repo -%}
+        <a href="{{ build.repo }}/commit/{{ build.commit }}"
+           title="The commit this copy of the site was built from"><code>{{ build.commit[:7] }}</code></a>
+      {%- else -%}
+        <code>{{ build.commit[:7] }}</code>
+      {%- endif %}
+    </div>
+  {%- endif %}
+</div>
