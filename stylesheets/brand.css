@@ -188,6 +188,14 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
 }
 .md-header .md-search__button::before { background-color: var(--sfc-stage-ink); }
 
+/* The footer's "Built from" line: small and quiet, for checking what's live. */
+.sfc-build-stamp { margin-top: .3em; font-size: .6rem; opacity: .7; }
+.md-copyright .sfc-build-stamp code {
+  font-family: var(--sfc-font-mono); color: inherit; background: none; padding: 0;
+}
+.sfc-build-stamp a { color: inherit; }
+.sfc-build-stamp a:hover { color: var(--md-accent-fg-color); }
+
 /* ---------- Prompts and notes ---------- */
 
 /* Prompts (quote blocks with a Copy button) are cards you copy from. */

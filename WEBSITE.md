@@ -33,6 +33,7 @@ A handful of files do the rest:
 | `mkdocs.yml` | The site's settings: its name, its look, and the menu down the side |
 | `requirements.txt` | The exact versions of the programs that build it |
 | `overrides/main.html` | Two small additions to every page: the line that asks search engines not to list it, and a **Copy** button on each prompt |
+| `overrides/partials/copyright.html` | The footer's last lines, with one addition: which commit the site was built from (see [Which version is live?](#which-version-is-live)) |
 | `stylesheets/brand.css` | The Symphony From Chaos look: colours for light and dark mode, the fonts, and the shapes of prompts, notes and buttons |
 | `assets/` | The logo, the small icon browsers show in a tab, and the font files |
 | `.gitignore` | Keeps the built site, the build's cache and the setup for previewing it out of Git |
@@ -43,8 +44,10 @@ A few choices worth knowing about:
 - **No tracking.** There's no visitor counting, no cookie banner and no fonts loaded
   from another company's servers. The fonts are free, open-license files kept with the
   site and served from it.
-- **No link back to the repo.** Nothing on the site points to where its pages are kept,
-  so the repo can stay private.
+- **No link back to the repo, unless you want one.** The footer links its "Built from"
+  commit to GitHub only if you fill in `repo:` under `extra: build:` in `mkdocs.yml`.
+  Leave it empty and nothing on the site points to where its pages are kept, so the
+  repo can stay private.
 - **Kept out of search engines** until you change one line. See
   [Who can find it](#who-can-find-it).
 - **A strict build.** A broken link between pages, or a link to a heading that doesn't
@@ -117,6 +120,9 @@ it, and only the built pages are published, not the repo or its history.
    matters: a web service is billed every month, and a static site of this size isn't.
 5. Set the **build command** to `zensical build --strict` and the **output
    directory** to `site`.
+   Optional: so the footer shows which commit is live, add an environment variable to
+   the component named `COMMIT_HASH`, with the value `${primer.COMMIT_HASH}` (put your
+   component's name in place of `primer`) and the scope **Build time**.
 6. Check that the summary shows a static site at $0.00 a month, give the app a name,
    and create it.
 
@@ -141,6 +147,10 @@ static_sites:
     build_command: zensical build --strict
     output_dir: site
     error_document: 404.html
+    envs:
+      - key: COMMIT_HASH             # for the footer's "Built from" line
+        scope: BUILD_TIME
+        value: ${primer.COMMIT_HASH}
 ```
 
 Change the `repo` line (and `source_dir`, if the pages are in a folder), then:
@@ -166,6 +176,22 @@ Change the pages the usual way, yourself or with your assistant. Once a change i
 - **Placeholders:** write anything in angle brackets, like `<your-account>`, inside
   backticks. Outside them, a web browser takes it for a piece of the page's code, and
   it vanishes.
+
+### Which version is live?
+
+The last line of the footer says which commit the site was built from, like
+"Built from `a517c2a`". After you merge a change, wait for the rebuild, then reload a
+page: when that code matches the newest commit on `main`, your change is live. If it
+doesn't, the build is still running or it failed, and the app's **Activity** tab says
+which.
+
+DigitalOcean hands the commit to the build in a setting called `COMMIT_HASH` (see the
+`envs:` lines in `.do/app.yaml`), and `mkdocs.yml` passes it to the footer. A build on
+your own computer doesn't have it, so the line is left out there. To see it anyway:
+
+```sh
+COMMIT_HASH=$(git rev-parse HEAD) zensical build --strict
+```
 
 ## Previews for pull requests
 

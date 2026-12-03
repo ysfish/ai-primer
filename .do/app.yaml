@@ -17,3 +17,8 @@ static_sites:
     build_command: zensical build --strict
     output_dir: site
     error_document: 404.html
+    envs:
+      # Hands the build the commit it's building, for the footer (see mkdocs.yml).
+      - key: COMMIT_HASH
+        scope: BUILD_TIME
+        value: ${primer.COMMIT_HASH}

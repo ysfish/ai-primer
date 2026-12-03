@@ -86,6 +86,14 @@ extra:
   # true asks search engines not to list the site, so only people with the
   # link find it. Set it to false to let it show up in searches.
   noindex: false
+  # The footer shows which commit the site was built from, so you can tell at a
+  # glance whether a change has gone live. DigitalOcean passes the commit in
+  # COMMIT_HASH (see .do/app.yaml); built anywhere else, the footer leaves it out.
+  build:
+    commit: !ENV [COMMIT_HASH, ""]
+    # Links the commit to its page on GitHub. Leave it empty to show the commit
+    # without a link, such as when the repo is private.
+    repo: https://github.com/ysfish/ai-primer
 
 # With --strict, a link to a page or a heading that doesn't exist stops the
 # build. A page left out of nav: below doesn't: it's built, with no menu entry.
