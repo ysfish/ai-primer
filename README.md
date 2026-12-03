@@ -122,7 +122,7 @@ All five notes, used well · habits 9 and 10
 <div class="sfc-card sfc-card--wide" markdown>
 
 <span class="sfc-kicker">Coda</span>
-<span class="sfc-big">The whole symphony on one page</span>
+<span class="sfc-big">The whole method on one cheat sheet</span>
 
 13. [Cheat sheet](CHEATSHEET.md), to print, save or screenshot
 14. [Common questions](FAQ.md)
