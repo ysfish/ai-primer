@@ -90,8 +90,9 @@ who sees them.
 
 None of this needs GitHub or any technical skill. A notes app and the AI app you
 already use are enough. The quickest way in is to hand your assistant the walkthrough
-in [Let your assistant set you up](SET-ME-UP.md) and say "set me up". The whole method
-fits on [one cheat sheet](CHEATSHEET.md), too. Or read on: the
+in [Let your assistant set you up](SET-ME-UP.md) and say "set me up". After that,
+[the skill set](SKILL-SET.md) puts the five moves into your assistant's hands, one
+skill at a time. The whole method fits on [one cheat sheet](CHEATSHEET.md), too. Or read on: the
 next page explains each note, in the assistant's own words.
 
 ---

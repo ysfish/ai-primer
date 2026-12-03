@@ -85,8 +85,9 @@ The assistant learns who you are and what you want.
 
 4. [Help me help you](HELP-ME-HELP-YOU.md)
 5. [Let your assistant set you up](SET-ME-UP.md)
-6. [The Rudiments](HABITS.md), the ten habits
-7. [Cover Songs](SAMPLE-RULES.md), rules notes to borrow
+6. [The skill set](SKILL-SET.md), five skills for your assistant
+7. [The Rudiments](HABITS.md), the ten habits
+8. [Cover Songs](SAMPLE-RULES.md), rules notes to borrow
 
 </div>
 
@@ -99,9 +100,9 @@ The notes and habits that carry the work from one session to the next.
 
 `whats-in-here` `what-we-decided` `where-we-left-off` · habits 4 to 8
 
-8. [Everyday examples](EXAMPLES.md)
-9. [Prompts to copy](PROMPTS.md)
-10. [Templates](templates/README.md)
+9. [Everyday examples](EXAMPLES.md)
+10. [Prompts to copy](PROMPTS.md)
+11. [Templates](templates/README.md)
 
 </div>
 
@@ -114,8 +115,8 @@ Directing the work, checking it, and handing over more as trust grows.
 
 All five notes, used well · habits 9 and 10
 
-11. [Getting better at it](GETTING-BETTER.md)
-12. [Your notes, not their data](YOUR-NOTES.md), the longer read on privacy
+12. [Getting better at it](GETTING-BETTER.md)
+13. [Your notes, not their data](YOUR-NOTES.md), the longer read on privacy
 
 </div>
 
@@ -124,9 +125,9 @@ All five notes, used well · habits 9 and 10
 <span class="sfc-kicker">Coda</span>
 <span class="sfc-big">The whole method on one cheat sheet</span>
 
-13. [Cheat sheet](CHEATSHEET.md), to print, save or screenshot
-14. [Common questions](FAQ.md)
-15. [Afterword](AFTERWORD.md)
+14. [Cheat sheet](CHEATSHEET.md), to print, save or screenshot
+15. [Common questions](FAQ.md)
+16. [Afterword](AFTERWORD.md)
 
 </div>
 
