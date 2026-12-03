@@ -85,7 +85,7 @@ The assistant learns who you are and what you want.
 
 4. [Help me help you](HELP-ME-HELP-YOU.md)
 5. [Let your assistant set you up](SET-ME-UP.md)
-6. [Teach a Robot to Fish](HABITS.md), the ten habits
+6. [The Rudiments](HABITS.md), the ten habits
 7. [Robert's Rules for Robots](SAMPLE-RULES.md)
 
 </div>
@@ -206,7 +206,7 @@ it walks you through all five.
 
 ## The ten habits
 
-[Teach a Robot to Fish](HABITS.md) has each one in full, with an example to copy.
+[The Rudiments](HABITS.md) has each one in full, with an example to copy.
 
 1. **[Give each subject its own home.](HABITS.md#1-give-each-subject-its-own-home)**
    One Project or folder per subject, not one endless conversation.

@@ -93,7 +93,7 @@ have to write them yourself: [Help me help you](HELP-ME-HELP-YOU.md) shows how.
 
 ## The ten habits
 
-From [Teach a Robot to Fish](HABITS.md), where each one has an example to copy.
+From [The Rudiments](HABITS.md), where each one has an example to copy.
 
 <div class="sfc-two-col" markdown>
 
