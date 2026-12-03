@@ -98,6 +98,16 @@ A broken link or a link to a missing heading stops that build. A page missing fr
 - Commit messages say what changed and why, in plain words. They don't include links
   to AI chat sessions, which nobody else can open.
 
+## Word filter
+
+- `.github/word-filter/` and `.github/workflows/word-filter.yml` check posts and pull
+  requests against word lists. The lists live outside this repo (the public ones are
+  pinned in `lists.lock.json`; the private ones are in `symphonyfromchaos`'s
+  `word-filter/` folder).
+- Never write a list's words anywhere the owner reads: replies, pull requests, issues,
+  commit messages, logs, tests or docs. Refer to entries by tier and count only. Tests use
+  made-up words.
+
 ## Contributions
 
 - Outside contributions arrive as pull requests. `CONTRIBUTING.md` holds the rules for

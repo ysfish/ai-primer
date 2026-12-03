@@ -6,3 +6,6 @@ site/
 
 # Zensical's build cache, which makes the next build faster.
 .cache/
+
+# Python bytecode, from running the word filter or its tests.
+__pycache__/

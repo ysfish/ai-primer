@@ -1,0 +1,70 @@
+# Checks new and edited issues, comments, reviews and pull requests for slurs, hate terms
+# and profanity, and sorts what it finds into tiers. See .github/word-filter/README.md.
+#
+# It starts in report-only mode: with the repository variable FILTER_MODE unset or set to
+# "report", it changes nothing and writes what it would have done to the run's summary
+# page. Set FILTER_MODE to "enforce" to switch it on; set it back to "report" to switch it off.
+#
+# Safety, since this runs on pull requests from forks with write access:
+# - It never checks out or runs anything from a pull request. It reads the pull request's
+#   text and changed lines through GitHub's API, as plain text only.
+# - No text from an issue, comment or pull request is ever placed in a shell command.
+# - Its logs show tiers, counts and links only, never a word, since logs here are public.
+name: Word filter
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  issue_comment:
+    types: [created, edited]
+  pull_request_target:
+    types: [opened, edited, synchronize, reopened]
+  pull_request_review:
+    types: [submitted, edited]
+  pull_request_review_comment:
+    types: [created, edited]
+
+permissions: {}
+
+concurrency:
+  group: word-filter-${{ github.event.issue.number || github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  filter:
+    name: Word filter
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    env:
+      LISTS_TOKEN_SET: ${{ secrets.WORD_FILTER_LISTS_TOKEN != '' }}
+    steps:
+      # The filter's own code, from main. Never the pull request's code.
+      - name: Check out the filter from main
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          sparse-checkout: .github/word-filter
+          persist-credentials: false
+
+      # The private lists, read with a read-only token for that one repo.
+      - name: Check out the private lists
+        if: env.LISTS_TOKEN_SET == 'true'
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          repository: YSFish/symphonyfromchaos
+          token: ${{ secrets.WORD_FILTER_LISTS_TOKEN }}
+          path: private-lists
+          sparse-checkout: word-filter
+          persist-credentials: false
+
+      - name: Check the text
+        env:
+          FILTER_MODE: ${{ vars.FILTER_MODE || 'report' }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: >-
+          python3 -I .github/word-filter/word_filter.py event
+          --private-lists private-lists/word-filter
