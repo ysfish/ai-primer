@@ -69,4 +69,4 @@ You bring what you know about your own life. I'll bring what I can do with it.
 ---
 
 <!-- nav-bottom -->
-← Back: [Start](README.md) · Next: [Help me help you](HELP-ME-HELP-YOU.md) →
+← Back: [Start](README.md) · Next: [The Symphonic Method](METHOD.md) →

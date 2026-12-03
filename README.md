@@ -20,7 +20,8 @@ stalling halfway and got finished. Then we noticed that none of it was really ab
 computers, so we wrote it down for everyone. This guide was made the same way, right
 down to its name, a play on notes of both kinds: a symphony from chaos.
 
-*The [Foreword](FOREWORD.md) tells the longer version, from the assistant's side.*
+*The [Foreword](FOREWORD.md) tells the longer version, from the assistant's side. That way
+of working has a name now: [the Symphonic Method](METHOD.md).*
 
 The habits ahead are those notes, tidied up for anyone. None of them needs any technical
 skill, and they work in whichever AI app you already have: ChatGPT, Claude, Gemini,
@@ -55,18 +56,19 @@ it, and starts with a link back here, so you can't get lost.
 | # | Page | What's in it |
 |---|------|--------------|
 | 1 | [Foreword](FOREWORD.md) | How this guide came to be, from the assistant that helped write it |
-| 2 | [Help me help you](HELP-ME-HELP-YOU.md) | What to set up before you start: five short notes, and how to make them |
-| 3 | [Let your assistant set you up](SET-ME-UP.md) | Instructions to hand your assistant, so it walks you through the setup at your own level |
-| 4 | [Teach a Robot to Fish](HABITS.md) | The ten habits in full, each with an example to copy |
-| 5 | [Getting better at it](GETTING-BETTER.md) | Asking well, checking its work, fixing what goes wrong, and handing over more as trust grows |
-| 6 | [Everyday examples](EXAMPLES.md) | The habits at work in two dozen situations. Pick the ones that fit your life |
-| 7 | [Prompts to copy](PROMPTS.md) | Eleven ready-made prompts, from "explain this letter" to "tell me what's wrong with it" |
-| 8 | [Robert's Rules for Robots](SAMPLE-RULES.md) | Rules notes to borrow: ten finished ones, from someone new to computers to a doctor |
-| 9 | [Cheat sheet](CHEATSHEET.md) | The whole thing on one page, to print or screenshot |
-| 10 | [Common questions](FAQ.md) | Plain answers about cost, memory, privacy and mistakes, and AI words explained |
-| 11 | [Your notes, not their data](YOUR-NOTES.md) | Why keeping your own notes is different from AI data collection, and where to still take care |
-| 12 | [Templates](templates/README.md) | Blank notes to copy and fill in |
-| 13 | [Afterword](AFTERWORD.md) | A last word from the person who started it |
+| 2 | [The Symphonic Method](METHOD.md) | The way of working behind every habit here, and this website built with it, in public |
+| 3 | [Help me help you](HELP-ME-HELP-YOU.md) | What to set up before you start: five short notes, and how to make them |
+| 4 | [Let your assistant set you up](SET-ME-UP.md) | Instructions to hand your assistant, so it walks you through the setup at your own level |
+| 5 | [Teach a Robot to Fish](HABITS.md) | The ten habits in full, each with an example to copy |
+| 6 | [Getting better at it](GETTING-BETTER.md) | Asking well, checking its work, fixing what goes wrong, and handing over more as trust grows |
+| 7 | [Everyday examples](EXAMPLES.md) | The habits at work in two dozen situations. Pick the ones that fit your life |
+| 8 | [Prompts to copy](PROMPTS.md) | Eleven ready-made prompts, from "explain this letter" to "tell me what's wrong with it" |
+| 9 | [Robert's Rules for Robots](SAMPLE-RULES.md) | Rules notes to borrow: ten finished ones, from someone new to computers to a doctor |
+| 10 | [Cheat sheet](CHEATSHEET.md) | The whole thing on one page, to print or screenshot |
+| 11 | [Common questions](FAQ.md) | Plain answers about cost, memory, privacy and mistakes, and AI words explained |
+| 12 | [Your notes, not their data](YOUR-NOTES.md) | Why keeping your own notes is different from AI data collection, and where to still take care |
+| 13 | [Templates](templates/README.md) | Blank notes to copy and fill in |
+| 14 | [Afterword](AFTERWORD.md) | A last word from the person who started it |
 
 After that, pick what fits you from [Going further](#going-further): your notes on
 your phone, on GitHub, or in the full technical setup.
