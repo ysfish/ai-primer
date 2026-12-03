@@ -1,8 +1,5 @@
 # Let your assistant set you up
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 <p class="github-only"><strong>Reading this on GitHub?</strong> The boxes on this page
 are filled in when the website is built, so here they look empty. Open
 <a href="https://github.com/ysfish/ai-primer/blob/main/setup/WALKTHROUGH.md">the
@@ -119,8 +116,3 @@ This is what you're copying, if you'd like to read it first:
 </div>
 
 <a class="md-button md-button--primary walkthrough-copy" href="https://raw.githubusercontent.com/ysfish/ai-primer/main/setup/WALKTHROUGH.md">Copy the walkthrough</a>
-
----
-
-<!-- nav-bottom -->
-← Back: [Help me help you](HELP-ME-HELP-YOU.md) · Next: [The skill set](SKILL-SET.md) → · [Back to the start](README.md)

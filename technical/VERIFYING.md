@@ -1,8 +1,5 @@
 # Verifying: trust the output, not the confidence
 
-<!-- nav-top -->
-[← Technical edition start](README.md) · [The friendly primer](../README.md)
-
 Part of the [technical edition](README.md). An agent's work reads as finished whether
 it is or not. This page is how to tell: evidence over claims, tests first, what to look
 for in an agent's diff, checking what it says about libraries, infra and data, and a
@@ -431,8 +428,3 @@ summary='group_by(.id) | map({id: .[0].id, passed: (map(select(.passed)) | lengt
 jq -s "$summary" results-before.jsonl
 jq -s "$summary" results-after.jsonl
 ```
-
----
-
-<!-- nav-bottom -->
-← Back: [Workflows](WORKFLOWS.md) · Next: [Worked examples](EXAMPLES.md) → · [Technical edition start](README.md)

@@ -1,8 +1,5 @@
 # Same Song, Different Band: where each idea lives in your tool
 
-<!-- nav-top -->
-[← Technical edition start](README.md) · [The friendly primer](../README.md)
-
 Part of the [technical edition](README.md). Every practice in this edition belongs to
 the harness, not the brand: a rules file it reads, a permission config it enforces, a
 sandbox around its commands, hooks it calls, and a way to run it without you. Each
@@ -209,8 +206,3 @@ The pages these tables were checked against, on 2 December 2026:
   [move to Antigravity CLI](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/).
 
 Found something that's changed? [Tell us](../CONTRIBUTING.md), or send the fix.
-
----
-
-<!-- nav-bottom -->
-← Back: [The technical edition](README.md) · Next: [Guardrails](GUARDRAILS.md) → · [Technical edition start](README.md)

@@ -138,8 +138,8 @@ your phone, on GitHub, or in the full technical setup. On the website, those pag
 under **Backstage** in the menu.
 
 **Reading this on GitHub?** Click any link to open that page, and use your browser's
-back button, or the "Back to the start" link at the top of every page, to come back.
-The files ending in `.md` are the pages, and you never need to open anything else.
+back button to come back. The files ending in `.md` are the pages, and you never need to
+open anything else.
 
 <div class="sfc-technical-card" markdown>
 
@@ -356,8 +356,3 @@ or missing, or the habits worked for you in a way worth sharing, see
 
 You're free to copy, share and adapt it, as long as you say where it came from. The
 [license](LICENSE.md) has the details.
-
----
-
-<!-- nav-bottom -->
-Next: [Your notes, your call](OVERTURE.md) →

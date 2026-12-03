@@ -1,8 +1,5 @@
 # License
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 You're welcome to copy, share and change this primer, including for work, as long as
 you say where it came from.
 
@@ -50,8 +47,3 @@ SOFTWARE.
 
 If you send a change, you agree it can be shared under these same licenses. See
 [how to contribute](CONTRIBUTING.md).
-
----
-
-<!-- nav-bottom -->
-← Back: [How to contribute](CONTRIBUTING.md) · Next: [Why the name](WHY-THE-NAME.md) → · [Back to the start](README.md)

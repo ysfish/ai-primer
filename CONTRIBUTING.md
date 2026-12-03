@@ -1,8 +1,5 @@
 # How to contribute
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 This primer lives on GitHub so anyone can help it grow:
 [github.com/ysfish/ai-primer](https://github.com/ysfish/ai-primer). If you've found
 something that's wrong, unclear or missing, or you have a real example of these habits
@@ -94,8 +91,3 @@ think one of them should change, open an issue and say why.
 
 By sending a change, you agree it can be shared under the same licenses as the rest of
 the primer. See the [license](LICENSE.md).
-
----
-
-<!-- nav-bottom -->
-← Back: [How this website is built](WEBSITE.md) · Next: [License](LICENSE.md) → · [Back to the start](README.md)

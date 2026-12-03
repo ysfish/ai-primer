@@ -1,8 +1,5 @@
 # Workflows: how the work actually goes
 
-<!-- nav-top -->
-[← Technical edition start](README.md) · [The friendly primer](../README.md)
-
 Part of the [technical edition](README.md). The loop, how to keep the context clean,
 running work in parallel, handing pieces to subagents and scripts, and dry-run
 skeletons to copy.
@@ -484,8 +481,3 @@ function Remove-OldLogs {
 
 `-WhatIf` lists each file it would remove; `-Confirm` asks about each one. We didn't
 have PowerShell available to run this one, so try it with `-WhatIf` first.
-
----
-
-<!-- nav-bottom -->
-← Back: [Guardrails](GUARDRAILS.md) · Next: [Verifying the work](VERIFYING.md) → · [Technical edition start](README.md)

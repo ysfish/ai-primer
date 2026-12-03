@@ -1,8 +1,5 @@
 # The Symphonic Method
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 <p class="sfc-tagline">Turn notes into harmony.</p>
 
 *How this guide was made, and how you can work the same way.*
@@ -94,8 +91,3 @@ in [Let your assistant set you up](SET-ME-UP.md) and say "set me up". After that
 [the skill set](SKILL-SET.md) puts the five moves into your assistant's hands, one
 skill at a time. The whole method fits on [one cheat sheet](CHEATSHEET.md), too. Or read on: the
 next page explains each note, in the assistant's own words.
-
----
-
-<!-- nav-bottom -->
-← Back: [Foreword](FOREWORD.md) · Next: [Help me help you](HELP-ME-HELP-YOU.md) → · [Back to the start](README.md)

@@ -1,8 +1,5 @@
 # Templates
 
-<!-- nav-top -->
-[← Back to the start](../README.md)
-
 Fill-in-the-blank starting points for the [primer](../README.md). Copy one, fill in the
 parts in angle brackets, and make it yours. They end in `.example.md` so an assistant
 working in this folder doesn't mistake them for real instructions. Drop the `.example`
@@ -145,8 +142,3 @@ notes
 # Repos that belong to a group you're part of
 <group-org>:<group-repo>
 ```
-
----
-
-<!-- nav-bottom -->
-← Back: [Prompts to copy](../PROMPTS.md) · Next: [Getting better at it](../GETTING-BETTER.md) → · [Back to the start](../README.md)

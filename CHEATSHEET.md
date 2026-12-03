@@ -1,8 +1,5 @@
 # The Symphonic Method cheat sheet
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 <p class="sfc-tagline">Turn notes into harmony.</p>
 
 > **Coda.** The cheat sheet, plain answers to common questions, and a last word.
@@ -191,8 +188,3 @@ prompt into your assistant. It interviews you and writes the note. Then follow t
 
 Free to copy, share and change, as long as you say where it came from
 ([license](LICENSE.md)).
-
----
-
-<!-- nav-bottom -->
-← Back: [Your notes, not their data](YOUR-NOTES.md) · Next: [Common questions](FAQ.md) → · [Back to the start](README.md)

@@ -1,8 +1,5 @@
 # Your notes on your phone
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 The habits in this primer run on a handful of short notes. This page sets up a home for
 them on your phone, with no computer and nothing technical. Your notes stay with you,
 they work with any AI app, and you can paste them in whenever a conversation needs
@@ -147,8 +144,3 @@ read or update the notes on its own, and there's no history of every change. If 
 want those, the next step is [GitHub without the terminal](GITHUB-ON-THE-WEB.md). It
 works in a web browser, and an assistant connected to it can read your notes and save
 changes itself.
-
----
-
-<!-- nav-bottom -->
-← Back: [Afterword](AFTERWORD.md) · Next: [GitHub without the terminal](GITHUB-ON-THE-WEB.md) → · [Back to the start](README.md)

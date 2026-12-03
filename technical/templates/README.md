@@ -1,8 +1,5 @@
 # Templates
 
-<!-- nav-top -->
-[← Technical edition start](../README.md) · [The friendly primer](../../README.md)
-
 Starting points for the [technical edition](../README.md). Copy one into your repo,
 fill in the parts in angle brackets, and drop `.example` from the name. They end in
 `.example.md` so an agent working in this folder doesn't mistake them for real
@@ -23,8 +20,3 @@ permission settings and the hook script, see [GUARDRAILS.md](../GUARDRAILS.md).
 Plans and handoff notes are working files. Some teams commit them on the branch and
 delete them before merging; others keep them out of git with a line in
 `.git/info/exclude`. Either works, as long as the next session can read them.
-
----
-
-<!-- nav-bottom -->
-← Back: [The technical cheat sheet](../CHEATSHEET.md) · [Technical edition start](../README.md)

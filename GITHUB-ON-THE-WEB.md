@@ -1,8 +1,5 @@
 # GitHub without the terminal
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 GitHub is a website for keeping files, with a full history of every change. Programmers
 use it for code, but it's just as good for plain notes. This page sets it up for your
 [starter kit](HELP-ME-HELP-YOU.md#the-starter-kit-five-notes) using nothing but a web
@@ -168,8 +165,3 @@ That's everything most people need. If you'd like your notes on your computer as
 ordinary files that stay in step with GitHub, or want the assistant to work with
 scripts and settings as well as notes, [Part 2: the technical setup](GITHUB.md) is the
 next step. It uses a few typed commands, and walks through each one.
-
----
-
-<!-- nav-bottom -->
-← Back: [Your notes on your phone](NOTES-ON-YOUR-PHONE.md) · Next: [The technical setup](GITHUB.md) → · [Back to the start](README.md)

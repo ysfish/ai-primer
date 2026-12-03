@@ -1,8 +1,5 @@
 # Scripts and automation
 
-<!-- nav-top -->
-[← Back to the start](README.md)
-
 Small pieces of automation that keep the [technical setup](GITHUB.md) tidy and safe
 with almost no effort: a script that keeps every repo on a computer up to date, a
 check that stops passwords from being saved by mistake, a GitHub Action that keeps a
@@ -793,8 +790,3 @@ Anything else you automate gets the same treatment as the pieces above:
 - **On a branch,** for you to look over before it's merged.
 - **Anything on a schedule gets a review date.** After a month, ask whether it still
   earns its keep, and switch it off if not.
-
----
-
-<!-- nav-bottom -->
-← Back: [Working with Git](WORKING-WITH-GIT.md) · Next: [The technical edition](technical/README.md) → · [Back to the start](README.md)

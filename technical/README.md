@@ -1,8 +1,5 @@
 # Symphony From Chaos: the technical edition
 
-<!-- nav-top -->
-[← Back to the start](../README.md)
-
 This is the [friendly primer](../README.md) rewritten for people who live in a
 terminal: system administrators, software developers and machine learning engineers.
 The habits are the same. Here they're about repos, rules files, permission configs,
@@ -324,8 +321,3 @@ Replace the parts in angle brackets.
 - [EXAMPLES.md](EXAMPLES.md) to find the situation closest to yours.
 - The friendly primer's [technical setup](../GITHUB.md), [Git guide](../WORKING-WITH-GIT.md)
   and [scripts](../AUTOMATION.md), which this edition builds on.
-
----
-
-<!-- nav-bottom -->
-← Back: [Scripts and automation](../AUTOMATION.md) · Next: [Same Song, Different Band](HARNESSES.md) → · [Back to the start](../README.md)

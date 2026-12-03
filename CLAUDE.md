@@ -16,12 +16,9 @@ every change made here.
   skill stays in `setup/`. After changing any skill (or `setup/SKILL.md` or
   `setup/WALKTHROUGH.md`), rebuild the downloads with `python3 skills/make_zips.py`;
   a check on each pull request fails if they're out of date.
-- Every page has a "Back to the start" link under its heading (after `<!-- nav-top -->`)
-  and Back/Next links at the end (after `<!-- nav-bottom -->`), following the reading
-  order in `nav:` and in the README's "Where everything is" table. The technical edition
-  has its own chain. When a page is added, moved or removed, update its neighbors'
-  links, the README table and `nav:` in the same change. The `*.example.md` templates
-  get no links, since readers copy them whole.
+- The reading order is `nav:` and the README's "Where everything is" list. When a page
+  is added, moved or removed, update both in the same change. Pages don't carry their own
+  Back/Next links: the website's menu and its Previous/Next footer do that job.
 - This repo is public, so it holds no working notes: no handoffs, plans, someday lists
   or research. Those live in the owner's private `symphonyfromchaos` repo, the
   project's home: handoffs in its `handoffs/` folder, ideas in its `IDEAS.md`, and the
