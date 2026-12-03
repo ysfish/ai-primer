@@ -274,4 +274,4 @@ same thing twice.
 ---
 
 <!-- nav-bottom -->
-← Back: [Prompts to copy](PROMPTS.md) · Next: [The cheat sheet](CHEATSHEET.md) → · [Back to the start](README.md)
+← Back: [Teach a Robot to Fish](HABITS.md) · Next: [Everyday examples](EXAMPLES.md) → · [Back to the start](README.md)

@@ -3,6 +3,10 @@
 <!-- nav-top -->
 [← Back to the start](README.md)
 
+> **Movement II: Rehearsal.** *Write it down once.* The notes and habits that carry the
+> work from one session to the next, practiced on everyday jobs, with prompts and
+> templates to copy.
+
 These are the habits from the [primer](README.md) in action, at home and at work. Each
 example has the same parts:
 
@@ -1027,4 +1031,4 @@ Paste this into your AI app:
 ---
 
 <!-- nav-bottom -->
-← Back: [Getting better at it](GETTING-BETTER.md) · Next: [Prompts to copy](PROMPTS.md) → · [Back to the start](README.md)
+← Back: [Robert's Rules for Robots](SAMPLE-RULES.md) · Next: [Prompts to copy](PROMPTS.md) → · [Back to the start](README.md)

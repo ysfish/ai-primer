@@ -180,4 +180,4 @@ deletes should wait for your yes.
 ---
 
 <!-- nav-bottom -->
-← Back: [The cheat sheet](CHEATSHEET.md) · Next: [Your notes, not their data](YOUR-NOTES.md) → · [Back to the start](README.md)
+← Back: [The cheat sheet](CHEATSHEET.md) · Next: [Afterword](AFTERWORD.md) → · [Back to the start](README.md)

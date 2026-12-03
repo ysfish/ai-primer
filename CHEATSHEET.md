@@ -3,6 +3,9 @@
 <!-- nav-top -->
 [← Back to the start](README.md)
 
+> **Coda.** The whole symphony on one page, plain answers to common questions, and a last
+> word.
+
 The whole [primer](README.md) on one page. Print it, or screenshot it on your phone.
 
 ## Three ideas
@@ -10,6 +13,9 @@ The whole [primer](README.md) on one page. Print it, or screenshot it on your ph
 1. **It only knows what you tell it.** Give it the letter, the file, the background.
 2. **Write it down once.** Anything you explain twice goes in the rules note.
 3. **You stay in charge.** It drafts and suggests. You decide.
+
+They're the guide's three movements: Tuning Up, Rehearsal and Performance. Privacy comes
+first, in the [overture](OVERTURE.md).
 
 ## Build once
 
@@ -70,4 +76,4 @@ The whole [primer](README.md) on one page. Print it, or screenshot it on your ph
 ---
 
 <!-- nav-bottom -->
-← Back: [Robert's Rules for Robots](SAMPLE-RULES.md) · Next: [Common questions](FAQ.md) → · [Back to the start](README.md)
+← Back: [Your notes, not their data](YOUR-NOTES.md) · Next: [Common questions](FAQ.md) → · [Back to the start](README.md)

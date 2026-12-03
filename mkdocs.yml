@@ -105,55 +105,64 @@ validation:
 
 nav:
   - Home: README.md
-  - Foreword: FOREWORD.md
-  - The Symphonic Method: METHOD.md
-  - Help me help you: HELP-ME-HELP-YOU.md
-  - Let your assistant set you up: SET-ME-UP.md
-  - Teach a Robot to Fish: HABITS.md
-  - Getting better at it: GETTING-BETTER.md
-  - Everyday examples: EXAMPLES.md
-  - Prompts to copy: PROMPTS.md
-  - "Robert's Rules for Robots": SAMPLE-RULES.md
-  - Cheat sheet: CHEATSHEET.md
-  - Common questions: FAQ.md
-  - Your notes, not their data: YOUR-NOTES.md
-  - Templates:
-      - How to use them: templates/README.md
-      - About me: templates/ABOUT-ME.example.md
-      - Rules note for any AI app: templates/INSTRUCTIONS.example.md
-      - What we decided: templates/DECISIONS.example.md
-      - A plan: templates/PLAN.example.md
-      - Where we left off: templates/HANDOFF.example.md
-      - Someday list: templates/IDEAS.example.md
-      - Rules file for a repo: templates/CLAUDE.example.md
-      - A subject repo's README: templates/SUBJECT-README.example.md
-  - Afterword: AFTERWORD.md
-  - Keeping your notes:
-      - Notes on your phone: NOTES-ON-YOUR-PHONE.md
-      - GitHub without the terminal: GITHUB-ON-THE-WEB.md
-  - The technical setup:
-      - Start here: GITHUB.md
-      - Working with Git: WORKING-WITH-GIT.md
-      - Scripts and automation: AUTOMATION.md
-  - Technical edition:
-      - Start here: technical/README.md
-      - Same Song, Different Band: technical/HARNESSES.md
-      - Guardrails: technical/GUARDRAILS.md
-      - Workflows: technical/WORKFLOWS.md
-      - Verifying the work: technical/VERIFYING.md
-      - Worked examples: technical/EXAMPLES.md
-      - Rules files: technical/RULES-FILES.md
-      - Cheat sheet: technical/CHEATSHEET.md
+  # The guide reads like a symphony: an overture on privacy, three movements (one for each
+  # of the three ideas in README.md) and a coda. Backstage holds the reference pages.
+  - Overture:
+      - "Your notes, your call": OVERTURE.md
+      - Foreword: FOREWORD.md
+      - The Symphonic Method: METHOD.md
+  - "I. Tuning Up":
+      - Help me help you: HELP-ME-HELP-YOU.md
+      - Let your assistant set you up: SET-ME-UP.md
+      - Teach a Robot to Fish: HABITS.md
+      - "Robert's Rules for Robots": SAMPLE-RULES.md
+  - "II. Rehearsal":
+      - Everyday examples: EXAMPLES.md
+      - Prompts to copy: PROMPTS.md
       - Templates:
-          - How to use them: technical/templates/README.md
-          - A repo rules file: technical/templates/AGENTS.example.md
-          - A plan: technical/templates/PLAN.example.md
-          - A handoff note: technical/templates/HANDOFF.example.md
-          - A runbook: technical/templates/RUNBOOK.example.md
-          - An eval: technical/templates/EVAL.example.md
-          - A decision record: technical/templates/ADR.example.md
-  - About this guide:
-      - How this website is built: WEBSITE.md
-      - How to contribute: CONTRIBUTING.md
-      - License: LICENSE.md
-      - Why the name: WHY-THE-NAME.md
+          - How to use them: templates/README.md
+          - About me: templates/ABOUT-ME.example.md
+          - Rules note for any AI app: templates/INSTRUCTIONS.example.md
+          - What we decided: templates/DECISIONS.example.md
+          - A plan: templates/PLAN.example.md
+          - Where we left off: templates/HANDOFF.example.md
+          - Someday list: templates/IDEAS.example.md
+          - Rules file for a repo: templates/CLAUDE.example.md
+          - A subject repo's README: templates/SUBJECT-README.example.md
+  - "III. Performance":
+      - Getting better at it: GETTING-BETTER.md
+      - Your notes, not their data: YOUR-NOTES.md
+  - Coda:
+      - Cheat sheet: CHEATSHEET.md
+      - Common questions: FAQ.md
+      - Afterword: AFTERWORD.md
+  - Backstage:
+      - Keeping your notes:
+          - Notes on your phone: NOTES-ON-YOUR-PHONE.md
+          - GitHub without the terminal: GITHUB-ON-THE-WEB.md
+      - The technical setup:
+          - Start here: GITHUB.md
+          - Working with Git: WORKING-WITH-GIT.md
+          - Scripts and automation: AUTOMATION.md
+      - Technical edition:
+          - Start here: technical/README.md
+          - Same Song, Different Band: technical/HARNESSES.md
+          - Guardrails: technical/GUARDRAILS.md
+          - Workflows: technical/WORKFLOWS.md
+          - Verifying the work: technical/VERIFYING.md
+          - Worked examples: technical/EXAMPLES.md
+          - Rules files: technical/RULES-FILES.md
+          - Cheat sheet: technical/CHEATSHEET.md
+          - Templates:
+              - How to use them: technical/templates/README.md
+              - A repo rules file: technical/templates/AGENTS.example.md
+              - A plan: technical/templates/PLAN.example.md
+              - A handoff note: technical/templates/HANDOFF.example.md
+              - A runbook: technical/templates/RUNBOOK.example.md
+              - An eval: technical/templates/EVAL.example.md
+              - A decision record: technical/templates/ADR.example.md
+      - About this guide:
+          - How this website is built: WEBSITE.md
+          - How to contribute: CONTRIBUTING.md
+          - License: LICENSE.md
+          - Why the name: WHY-THE-NAME.md

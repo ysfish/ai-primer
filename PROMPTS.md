@@ -80,4 +80,4 @@ Copy one, fill in the parts in angle brackets, and paste it into your AI app.
 ---
 
 <!-- nav-bottom -->
-← Back: [Everyday examples](EXAMPLES.md) · Next: [Robert's Rules for Robots](SAMPLE-RULES.md) → · [Back to the start](README.md)
+← Back: [Everyday examples](EXAMPLES.md) · Next: [Templates](templates/README.md) → · [Back to the start](README.md)

@@ -102,4 +102,4 @@ these:
 ---
 
 <!-- nav-bottom -->
-← Back: [Common questions](FAQ.md) · Next: [Templates](templates/README.md) → · [Back to the start](README.md)
+← Back: [Getting better at it](GETTING-BETTER.md) · Next: [The cheat sheet](CHEATSHEET.md) → · [Back to the start](README.md)

@@ -3,6 +3,9 @@
 <!-- nav-top -->
 [← Back to the start](README.md)
 
+> **Movement III: Performance.** *You stay in charge.* Directing the work, checking it,
+> and handing over more as trust grows.
+
 Once the [habits](HABITS.md) are in place, these are the skills that make the biggest
 difference: how to ask, how to check what comes back, what to do when it goes wrong,
 and how to hand over more as trust grows.
@@ -115,4 +118,4 @@ sisters sharing a parent's care, a club committee.
 ---
 
 <!-- nav-bottom -->
-← Back: [Teach a Robot to Fish](HABITS.md) · Next: [Everyday examples](EXAMPLES.md) → · [Back to the start](README.md)
+← Back: [Templates](templates/README.md) · Next: [Your notes, not their data](YOUR-NOTES.md) → · [Back to the start](README.md)
