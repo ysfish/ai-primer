@@ -352,4 +352,4 @@ a new roof?"), plans, recipes, and letters with the account numbers covered up.
 ---
 
 <!-- nav-bottom -->
-← Back: [Let your assistant set you up](SET-ME-UP.md) · Next: [Robert's Rules for Robots](SAMPLE-RULES.md) → · [Back to the start](README.md)
+← Back: [Let your assistant set you up](SET-ME-UP.md) · Next: [Cover Songs](SAMPLE-RULES.md) → · [Back to the start](README.md)

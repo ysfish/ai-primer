@@ -1,11 +1,12 @@
-# Robert's Rules for Robots
+# Cover Songs
 
 *Rules notes to borrow.*
 
 <!-- nav-top -->
 [← Back to the start](README.md)
 
-Ten complete rules notes for different kinds of people. Find the one closest to you,
+Someone else wrote them; you make them yours. Ten complete rules notes for different kinds
+of people. Find the one closest to you,
 paste it into your AI app's standing instructions (in Claude, a Project's instructions),
 and change whatever doesn't fit. [Habit 2](HABITS.md#2-write-your-rules-down-once)
 explains why this helps, and

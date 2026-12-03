@@ -86,7 +86,7 @@ The assistant learns who you are and what you want.
 4. [Help me help you](HELP-ME-HELP-YOU.md)
 5. [Let your assistant set you up](SET-ME-UP.md)
 6. [The Rudiments](HABITS.md), the ten habits
-7. [Robert's Rules for Robots](SAMPLE-RULES.md)
+7. [Cover Songs](SAMPLE-RULES.md), rules notes to borrow
 
 </div>
 

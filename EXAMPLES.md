@@ -1031,4 +1031,4 @@ Paste this into your AI app:
 ---
 
 <!-- nav-bottom -->
-← Back: [Robert's Rules for Robots](SAMPLE-RULES.md) · Next: [Prompts to copy](PROMPTS.md) → · [Back to the start](README.md)
+← Back: [Cover Songs](SAMPLE-RULES.md) · Next: [Prompts to copy](PROMPTS.md) → · [Back to the start](README.md)
