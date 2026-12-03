@@ -85,11 +85,12 @@ A broken link or a link to a missing heading stops that build. A page missing fr
 
 ## Git
 
-- Documentation-only changes (Markdown, diagrams and their images; no scripts or config)
-  go straight to `main`.
-- Everything else arrives on a branch for the owner to review and merge. Trivial fixes
-  (typos, comment tweaks) may go straight to `main`.
-- When the owner says "merge it", merge the branch into `main` without asking again.
+- Every change arrives on a branch with a pull request, documentation and typo fixes
+  included. Nothing goes straight to `main`, because `main` is the live website and the
+  owner checks each change in the pull request's preview site first (see "Previews for
+  pull requests" in `WEBSITE.md`).
+- Merge only when the owner says "merge it". Then merge the branch into `main` without
+  asking again.
 - Before handing a branch over for review, merge the latest `main` into it and resolve
   any conflicts, so it merges cleanly. Open a pull request for it, so GitHub shows new
   conflicts as soon as they appear and deletes the branch when it's merged.
