@@ -55,7 +55,8 @@ missed.
   wrapped in backticks, like `` `<subject>` ``. That keeps them readable on a phone.
 - Keep lines to about 100 characters, like the rest of the pages. The setup files (`setup/SKILL.md`,
   `setup/AGENTS.md`, `setup/WALKTHROUGH.md`) are the exception: one line per paragraph, so
-  they wrap nicely in the boxes on the Set me up page.
+  they wrap nicely in the boxes on the Set me up page. So are the sample rules files and
+  skills in the technical edition, in `<div class="reading-text" markdown>` boxes.
 - No passwords, keys, real company names or internal details, even in examples. Use
   placeholders such as `example.com`.
 

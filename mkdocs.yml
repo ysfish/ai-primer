@@ -79,7 +79,8 @@ markdown_extensions:
   - md_in_html          # lets a <div markdown> box hold ordinary Markdown
   - toc:
       permalink: true
-  - pymdownx.highlight
+  - pymdownx.highlight:
+      line_spans: __span   # wraps each code line, so wrapped lines can be indented on phones
   - pymdownx.superfences
   - pymdownx.snippets:     # lets SET-ME-UP.md include setup/WALKTHROUGH.md as it is
       base_path: ["."]
