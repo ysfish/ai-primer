@@ -83,3 +83,5 @@ The tests use made-up words in place of real ones:
 ```sh
 cd .github/word-filter && python3 -m unittest -v
 ```
+
+<!-- Test pull request for the word filter's first run. Not for merging. -->
