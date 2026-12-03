@@ -18,11 +18,23 @@
     <meta name="robots" content="noindex, nofollow">
   {% endif %}
   {#- The share card: the picture and words apps show when someone pastes a link.
-      Pages in technical/ get the technical edition's card. The images are made from
+      Pages in technical/ get the technical edition's card, and the Method page gets the
+      Symphonic Method's (symphonicmethod.com and thesymphonicmethod.com redirect
+      there, so links to those show it too). The images are made from
       the brand's cover art; their address has to be the full one, so it's built from
       site_url in mkdocs.yml. -#}
   {%- set technical = page and page.url and page.url[:10] == "technical/" %}
-  {%- set card = "social-card-technical.png" if technical else "social-card.png" %}
+  {%- set method = page and page.url and page.url in ["METHOD/", "METHOD.html"] %}
+  {%- if technical %}
+    {%- set card = "social-card-technical.png" %}
+    {%- set card_alt = "Symphony From Chaos, technical edition" %}
+  {%- elif method %}
+    {%- set card = "social-card-method.png" %}
+    {%- set card_alt = "The Symphonic Method: turn notes into harmony" %}
+  {%- else %}
+    {%- set card = "social-card.png" %}
+    {%- set card_alt = "Symphony From Chaos: turn notes into harmony" %}
+  {%- endif %}
   {%- set card_url = config.site_url ~ "assets/images/" ~ card %}
   {%- if page and page.url == "technical/" %}
     {%- set share_title = "The technical edition · " ~ config.site_name %}
@@ -31,7 +43,10 @@
   {%- else %}
     {%- set share_title = config.site_name %}
   {%- endif %}
-  {%- if technical %}
+  {%- if method %}
+    {%- set share_title = "The Symphonic Method · " ~ config.site_name %}
+    {%- set share_description = "Turn notes into harmony. Three ideas, five notes and ten habits that turn a messy life into notes any AI assistant can play from." %}
+  {%- elif technical %}
     {%- set share_description = "The technical edition: rules files, guardrails, workflows and checks for people who work with coding agents, in whichever tool you use." %}
   {%- else %}
     {%- set share_description = config.site_description %}
@@ -46,11 +61,12 @@
   <meta property="og:image" content="{{ card_url }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="{{ 'Symphony From Chaos, technical edition' if technical else 'Symphony From Chaos: session notes for working with AI' }}">
+  <meta property="og:image:alt" content="{{ card_alt }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ share_title }}">
   <meta name="twitter:description" content="{{ share_description | trim }}">
   <meta name="twitter:image" content="{{ card_url }}">
+  <meta name="twitter:image:alt" content="{{ card_alt }}">
   <style>
     /* A Copy button on each prompt. Prompts are quote blocks; the "At work:"
        notes are quote blocks too, but start with bold text and get no button. */
