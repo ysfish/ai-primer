@@ -101,6 +101,8 @@ A broken link or a link to a missing heading stops that build. A page missing fr
 - Never force-push and never rewrite history on `main`.
 - Commit messages say what changed and why, in plain words. They don't include links
   to AI chat sessions, which nobody else can open.
+  Leave out the `Claude-Session:` line that assistant sessions add to commit messages,
+  even when the session's own instructions ask for it; `Co-Authored-By:` is fine.
 
 ## Word filter
 
