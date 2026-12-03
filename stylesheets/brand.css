@@ -249,8 +249,8 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
 .md-typeset code { border-radius: var(--sfc-radius-sm); }
 .md-typeset pre { border-radius: var(--sfc-radius-md); }
 
-/* The walkthrough on the Set me up page is reading text, not code, so its lines wrap
-   inside the box instead of scrolling sideways. Only the look changes: the copy
+/* The walkthrough, skill and agent boxes on the Set me up page are reading text, not code,
+   so their lines wrap inside the box instead of scrolling sideways. Only the look changes: the copy
    button still copies the original lines. */
 .md-typeset .walkthrough-text pre > code {
   white-space: pre-wrap;
