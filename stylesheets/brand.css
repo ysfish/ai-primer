@@ -320,32 +320,35 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
   border-radius: 999px;
 }
 
+/* Its dark "stage" card, at every width: in the sidebar on wide screens and in the
+   slide-out menu on laptops and phones. */
+.md-nav--primary .sfc-nav-technical {
+  margin: 1.4em 0 0;
+  padding: .55em .6em .7em;
+  background: var(--sfc-stage);
+  border-top: 3px solid var(--sfc-stage-brass);
+  border-radius: var(--sfc-radius-md);
+}
+.md-nav--primary .sfc-nav-technical > .md-nav__link {
+  font-size: .8rem;
+  color: var(--sfc-stage-brass);
+}
+/* Folded inside Backstage: a smaller gap above, and a light arrow on the dark card. */
+.md-nav--primary .md-nav .sfc-nav-technical { margin-top: .6em; }
+.md-nav--primary .sfc-nav-technical > .md-nav__link .md-nav__icon { color: var(--sfc-stage-ink); }
+.md-nav--primary .sfc-nav-technical .md-nav .md-nav__link {
+  color: var(--sfc-stage-ink);
+}
+.md-nav--primary .sfc-nav-technical .md-nav .md-nav__link:hover,
+.md-nav--primary .sfc-nav-technical .md-nav .md-nav__link:focus,
+.md-nav--primary .sfc-nav-technical .md-nav .md-nav__link--active {
+  color: var(--sfc-stage-brass);
+}
+.md-nav--primary .sfc-nav-technical .md-nav .md-nav__item--section > .md-nav__link {
+  color: var(--sfc-stage-muted);
+}
 @media screen and (min-width: 76.25em) {
-  .md-nav--primary .sfc-nav-technical {
-    margin: 1.4em -.6em 0;
-    padding: .55em .6em .7em;
-    background: var(--sfc-stage);
-    border-top: 3px solid var(--sfc-stage-brass);
-    border-radius: var(--sfc-radius-md);
-  }
-  .md-nav--primary .sfc-nav-technical > .md-nav__link {
-    font-size: .8rem;
-    color: var(--sfc-stage-brass);
-  }
-  /* Folded inside Backstage: a smaller gap above, and a light arrow on the dark card. */
-  .md-nav--primary .md-nav .sfc-nav-technical { margin-top: .6em; }
-  .md-nav--primary .sfc-nav-technical > .md-nav__link .md-nav__icon { color: var(--sfc-stage-ink); }
-  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__link {
-    color: var(--sfc-stage-ink);
-  }
-  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__link:hover,
-  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__link:focus,
-  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__link--active {
-    color: var(--sfc-stage-brass);
-  }
-  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__item--section > .md-nav__link {
-    color: var(--sfc-stage-muted);
-  }
+  .md-nav--primary .sfc-nav-technical { margin-left: -.6em; margin-right: -.6em; }
 }
 
 /* On its pages, a banner across the top says which edition you're in. */
