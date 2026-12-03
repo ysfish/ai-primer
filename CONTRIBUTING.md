@@ -20,6 +20,13 @@ people who don't exist.
 - Leave out other people's names and private details unless they've said yes. "My
   neighbor" or "my mom" is usually all a story needs.
 
+## Be kind
+
+Everyone here follows the
+[code of conduct](https://github.com/ysfish/ai-primer/blob/main/.github/CODE_OF_CONDUCT.md).
+In short: there shall be no hate here. A word filter checks new issues, comments and pull
+requests, and hides slurs and hate terms for the owner to review.
+
 ## Good things to send
 
 - **Fixes:** a typo, a broken link, a step that doesn't work any more.

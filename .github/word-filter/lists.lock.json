@@ -1,0 +1,24 @@
+{
+  "comment": "Public lists, pinned to an exact commit and checked against a SHA-256 fingerprint. A file that doesn't match is refused. To update a list, change the commit and the fingerprint together in a pull request.",
+  "lists": [
+    {
+      "name": "cuss",
+      "url": "https://raw.githubusercontent.com/wooorm/cuss/6bab3fef250481e34ba55bc400fac5c6d25f1429/index.js",
+      "version": "2.2.0",
+      "license": "MIT",
+      "format": "cuss-js",
+      "min_rating": 2,
+      "tier": "profanity",
+      "sha256": "1d18ada207c6551513c767492b9441619ceea0dfe0895552410040ee0c937223"
+    },
+    {
+      "name": "LDNOOBW",
+      "url": "https://raw.githubusercontent.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words/5faf2ba42d7b1c0977169ec3611df25a3c08eb13/en",
+      "version": "commit 5faf2ba (July 2020)",
+      "license": "CC BY 4.0",
+      "format": "lines",
+      "tier": "profanity",
+      "sha256": "af851ecef1d5f212caba17339b12ac39cc2fef7d78c74876f67237644fcee8bd"
+    }
+  ]
+}
