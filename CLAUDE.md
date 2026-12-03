@@ -44,7 +44,11 @@ every change made here.
   The exception is `setup/SKILL.md`, `setup/AGENTS.md` and `setup/WALKTHROUGH.md`: people
   read and copy them in boxes on the Set me up page, often on phones, so each paragraph
   and list item stays on one line and the box wraps it. Code blocks inside them are
-  unchanged.
+  unchanged. The same goes for the reading-text boxes in the technical edition (sample
+  rules files and skills): each sits in `<div class="reading-text" markdown>`, with one line
+  per paragraph and list item.
+- Code boxes wrap on phones by themselves (see `stylesheets/brand.css`), so code keeps its
+  normal line breaks.
 
 ## Checking a change
 
