@@ -46,7 +46,7 @@ missed.
   product's own site, and say "at the time of writing" where it might change.
 - Prompts go in quote blocks (lines starting with `>`), with the parts to fill in
   wrapped in backticks, like `` `<subject>` ``. That keeps them readable on a phone.
-- Keep lines to about 88 characters, like the rest of the pages.
+- Keep lines to about 100 characters, like the rest of the pages.
 - No passwords, keys, real company names or internal details, even in examples. Use
   placeholders such as `example.com`.
 
