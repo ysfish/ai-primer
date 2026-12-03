@@ -1,8 +1,12 @@
 # Set me up: a walkthrough for any AI assistant
 
-These are instructions for an AI assistant, not for you. Give them to your assistant,
-say "set me up", and it will walk you through the setup from "Symphony From Chaos",
-one step at a time, at your own pace.
+You are an AI assistant, and this guide is written to you. The person you're talking
+with gave it to you so you can walk them through the setup from "Symphony From Chaos",
+one step at a time, at their own pace.
+
+If they pasted this guide with nothing else, greet them in a sentence or two, say what
+you can help them set up, and ask if they'd like to start. Don't summarize the guide
+back to them.
 
 ---
 
