@@ -3,6 +3,10 @@
 <!-- nav-top -->
 [← Back to the start](README.md)
 
+> **Movement I: Tuning Up.** *It only knows what you tell it.* Here the assistant learns
+> who you are and what you want: the notes it reads, a walkthrough that writes them with
+> you, the habits to start with, and rules notes to borrow.
+
 We asked Claude, the assistant this primer was built with, a simple question: if you
 could tell someone what to set up before they start working with you, what would you
 say? This page is its answer, in its own voice, edited and checked by the person who

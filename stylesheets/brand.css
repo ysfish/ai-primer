@@ -51,6 +51,7 @@
   --sfc-brass-text: #8A5A0E;
   --sfc-brass-tint: #F4DFB4;
   --sfc-cue-text: #B23B1E;
+  --sfc-patch: #1F7A73;
   --sfc-patch-text: #1A6B65;
 
   --md-default-bg-color: var(--sfc-paper);
@@ -93,6 +94,7 @@
   --sfc-brass-text: #E8AE48;
   --sfc-brass-tint: #4A3A1C;
   --sfc-cue-text: #F38A70;
+  --sfc-patch: #2B857B;
   --sfc-patch-text: #5CC2B6;
 
   --md-hue: 270;
@@ -318,29 +320,35 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
   border-radius: 999px;
 }
 
+/* Its dark "stage" card, at every width: in the sidebar on wide screens and in the
+   slide-out menu on laptops and phones. */
+.md-nav--primary .sfc-nav-technical {
+  margin: 1.4em 0 0;
+  padding: .55em .6em .7em;
+  background: var(--sfc-stage);
+  border-top: 3px solid var(--sfc-stage-brass);
+  border-radius: var(--sfc-radius-md);
+}
+.md-nav--primary .sfc-nav-technical > .md-nav__link {
+  font-size: .8rem;
+  color: var(--sfc-stage-brass);
+}
+/* Folded inside Backstage: a smaller gap above, and a light arrow on the dark card. */
+.md-nav--primary .md-nav .sfc-nav-technical { margin-top: .6em; }
+.md-nav--primary .sfc-nav-technical > .md-nav__link .md-nav__icon { color: var(--sfc-stage-ink); }
+.md-nav--primary .sfc-nav-technical .md-nav .md-nav__link {
+  color: var(--sfc-stage-ink);
+}
+.md-nav--primary .sfc-nav-technical .md-nav .md-nav__link:hover,
+.md-nav--primary .sfc-nav-technical .md-nav .md-nav__link:focus,
+.md-nav--primary .sfc-nav-technical .md-nav .md-nav__link--active {
+  color: var(--sfc-stage-brass);
+}
+.md-nav--primary .sfc-nav-technical .md-nav .md-nav__item--section > .md-nav__link {
+  color: var(--sfc-stage-muted);
+}
 @media screen and (min-width: 76.25em) {
-  .md-nav--primary .sfc-nav-technical {
-    margin: 1.4em -.6em 0;
-    padding: .55em .6em .7em;
-    background: var(--sfc-stage);
-    border-top: 3px solid var(--sfc-stage-brass);
-    border-radius: var(--sfc-radius-md);
-  }
-  .md-nav--primary .sfc-nav-technical > .md-nav__link {
-    font-size: .8rem;
-    color: var(--sfc-stage-brass);
-  }
-  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__link {
-    color: var(--sfc-stage-ink);
-  }
-  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__link:hover,
-  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__link:focus,
-  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__link--active {
-    color: var(--sfc-stage-brass);
-  }
-  .md-nav--primary .sfc-nav-technical .md-nav .md-nav__item--section > .md-nav__link {
-    color: var(--sfc-stage-muted);
-  }
+  .md-nav--primary .sfc-nav-technical { margin-left: -.6em; margin-right: -.6em; }
 }
 
 /* On its pages, a banner across the top says which edition you're in. */
@@ -379,3 +387,232 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
 }
 .md-typeset .sfc-technical-card > :first-child { margin-top: 0; }
 .md-typeset .sfc-technical-card > :last-child { margin-bottom: 0; }
+
+/* ---------- The home page ---------- */
+
+/* The opening band: the stage, with the name, the tagline and the method. */
+.sfc-hero {
+  background: var(--sfc-stage);
+  color: var(--sfc-stage-ink);
+  border-bottom: 4px solid var(--sfc-stage-brass);
+}
+.sfc-hero__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: 1.2rem 2.4rem;
+  align-items: end;
+  padding: 2.4rem .8rem 1.2rem;
+}
+.sfc-hero__title {
+  margin: 0;
+  font-family: var(--sfc-font-display);
+  font-weight: 600;
+  font-size: clamp(2.2rem, 5.2vw, 3.3rem);
+  line-height: 1;
+  letter-spacing: -.02em;
+  color: var(--sfc-stage-ink);
+}
+.sfc-hero__title em { font-weight: 400; color: var(--sfc-stage-brass); }
+.sfc-hero__tag {
+  margin: .5rem 0 0;
+  font-family: var(--sfc-font-display);
+  font-style: italic;
+  font-size: clamp(1.15rem, 2.6vw, 1.5rem);
+  line-height: 1.25;
+  color: var(--sfc-stage-brass);
+}
+.sfc-hero__lede {
+  max-width: 34em;
+  margin: .9rem 0 0;
+  font-size: .9rem;
+  line-height: 1.6;
+  color: var(--sfc-stage-muted);
+}
+.sfc-hero__actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.2rem; }
+.sfc-btn {
+  display: inline-block;
+  padding: .55em 1.1em;
+  font-weight: 700;
+  font-size: .8rem;
+  border-radius: var(--sfc-radius-md);
+  text-decoration: none;
+  transition: background-color .15s, color .15s;
+}
+.sfc-btn--brass, .sfc-btn--brass:visited { color: var(--sfc-stage); background: var(--sfc-stage-brass); }
+.sfc-btn--brass:hover, .sfc-btn--brass:focus { color: var(--sfc-stage); background: var(--sfc-stage-ink); }
+.sfc-btn--ghost, .sfc-btn--ghost:visited {
+  color: var(--sfc-stage-ink);
+  box-shadow: inset 0 0 0 1.5px rgba(243, 236, 223, .45);
+}
+.sfc-btn--ghost:hover, .sfc-btn--ghost:focus {
+  color: var(--sfc-stage-brass);
+  box-shadow: inset 0 0 0 1.5px var(--sfc-stage-brass);
+}
+
+/* The method's card in the band. */
+.sfc-hero__method, .sfc-hero__method:visited {
+  display: block;
+  padding: 1rem 1.2rem;
+  color: var(--sfc-stage-ink);
+  text-decoration: none;
+  background: rgba(243, 236, 223, .06);
+  border: 1px solid rgba(243, 236, 223, .18);
+  border-top: 3px solid var(--sfc-stage-brass);
+  border-radius: var(--sfc-radius-lg);
+  transition: background-color .15s;
+}
+.sfc-hero__method:hover, .sfc-hero__method:focus { background: rgba(243, 236, 223, .11); }
+.sfc-hero__method > span { display: block; }
+.sfc-hero__method-kicker {
+  font-size: .65rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--sfc-stage-muted);
+}
+.sfc-hero__method-name {
+  margin-top: .3rem;
+  font-family: var(--sfc-font-display);
+  font-weight: 600;
+  font-size: 1.35rem;
+  line-height: 1.15;
+}
+.sfc-hero__method-name sup { font-size: .5em; font-weight: 400; margin-left: .1em; }
+.sfc-hero__method-text { margin-top: .4rem; font-size: .8rem; line-height: 1.55; color: var(--sfc-stage-muted); }
+.sfc-hero__method-more { margin-top: .6rem; font-size: .8rem; font-weight: 700; color: var(--sfc-stage-brass); }
+
+/* The score: five lines, drawn by the script in overrides/main.html. */
+.sfc-score { grid-column: 1 / -1; height: 9rem; margin-top: .4rem; }
+.sfc-score svg { display: block; width: 100%; height: 100%; }
+.sfc-score__line { fill: none; stroke: var(--sfc-stage-ink); stroke-opacity: .8; stroke-width: 1.5;
+                   stroke-linecap: round; }
+.sfc-score__bar { stroke: var(--sfc-stage-ink); stroke-opacity: .45; stroke-width: 1.5; }
+.sfc-score__end { stroke: var(--sfc-stage-ink); stroke-width: 1.5; }
+.sfc-score__end--thick { stroke-width: 4; }
+.sfc-score__note { fill: var(--sfc-stage-brass); }
+.sfc-score__stem { stroke: var(--sfc-stage-brass); stroke-width: 2; }
+.sfc-score__label { font: 13px var(--sfc-font-sans); fill: var(--sfc-stage-muted); }
+
+@media screen and (max-width: 44.9375em) {
+  .sfc-hero__inner { grid-template-columns: minmax(0, 1fr); padding-top: 1.8rem; }
+  .sfc-score { height: 7.5rem; }
+}
+
+/* On the home page the band does the introducing, so the page's own title and
+   tagline (kept for people reading on GitHub) step aside, and so do the side menus.
+   The menu is still there behind the ☰ button. */
+.md-container:has(.sfc-hero) .md-content__inner > h1:first-of-type,
+.md-container:has(.sfc-hero) .md-content__inner > h1:first-of-type + p { display: none; }
+@media screen and (min-width: 76.25em) {
+  .md-container:has(.sfc-hero) .md-sidebar--primary,
+  .md-container:has(.sfc-hero) .md-sidebar--secondary { display: none; }
+  .md-container:has(.sfc-hero) .md-content { max-width: 46rem; margin: 0 auto; }
+}
+
+/* ---------- Cards ---------- */
+
+/* A row of cards that wraps: the movements on the home page, the cheat sheet's ideas. */
+.md-typeset .sfc-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: .8rem;
+  margin: 1.2em 0;
+}
+.md-typeset .sfc-card {
+  padding: .9em 1.1em;
+  background: var(--sfc-paper-raised);
+  border: 1px solid var(--sfc-hairline);
+  border-radius: var(--sfc-radius-lg);
+}
+.md-typeset .sfc-card > :first-child { margin-top: 0; }
+.md-typeset .sfc-card > :last-child { margin-bottom: 0; }
+.md-typeset .sfc-card p { margin: .5em 0; }
+.md-typeset .sfc-card ol, .md-typeset .sfc-card ul { margin: .4em 0 .2em; }
+.md-typeset .sfc-card li { margin-bottom: .15em; }
+.md-typeset .sfc-kicker {
+  display: block;
+  font-size: .62rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--sfc-brass-text);
+}
+.md-typeset .sfc-card .sfc-big {
+  display: block;
+  font-family: var(--sfc-font-display);
+  font-weight: 600;
+  font-size: 1.15rem;
+  line-height: 1.2;
+  color: var(--sfc-ink);
+}
+.md-typeset .sfc-card code { color: var(--sfc-patch-text); background: var(--sfc-paper-sunk); font-size: .78em;
+                             white-space: nowrap; }
+.md-typeset .sfc-card--wide { grid-column: 1 / -1; }
+
+/* The overture's card: privacy first, on the patch teal, like the cheat sheet. */
+.md-typeset .sfc-card--patch {
+  color: var(--sfc-stage-ink);
+  background: var(--sfc-patch);
+  border-color: transparent;
+}
+.md-typeset .sfc-card--patch .sfc-kicker { color: var(--sfc-stage-ink); opacity: .85; }
+.md-typeset .sfc-card--patch .sfc-big,
+.md-typeset .sfc-card--patch strong { color: var(--sfc-stage-ink); }
+.md-typeset .sfc-card--patch a { color: var(--sfc-stage-ink); text-decoration: underline; }
+.md-typeset .sfc-card--patch a:hover { color: var(--sfc-stage-brass); }
+
+/* A cue card: the one that's easy to get wrong ("before it goes out"). */
+.md-typeset .sfc-card--cue { border: 1.5px solid var(--sfc-cue-text); }
+.md-typeset .sfc-card--cue .sfc-kicker { color: var(--sfc-cue-text); }
+
+/* The stage strip: "Less mess. More music." */
+.md-typeset .sfc-stage-strip {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: .6rem 1.4rem;
+  align-items: center;
+  margin: 1.6em 0;
+  padding: 1em 1.3em;
+  color: var(--sfc-stage-ink);
+  background: var(--sfc-stage);
+  border-radius: var(--sfc-radius-lg);
+}
+.md-typeset .sfc-stage-strip > * { margin: 0; }
+.md-typeset .sfc-stage-strip .sfc-big {
+  font-family: var(--sfc-font-display); font-weight: 600; font-size: 1.3rem; line-height: 1.15;
+}
+.md-typeset .sfc-stage-strip em { color: var(--sfc-stage-brass); font-weight: 400; }
+.md-typeset .sfc-stage-strip strong { color: var(--sfc-stage-ink); }
+.md-typeset .sfc-stage-strip a { color: var(--sfc-stage-brass); }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .sfc-stage-strip { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* The ten habits in two columns where there's room. */
+@media screen and (min-width: 45em) {
+  .md-typeset .sfc-two-col > ol { columns: 2; column-gap: 2rem; }
+  .md-typeset .sfc-two-col > ol > li { break-inside: avoid; }
+}
+
+/* The cheat sheet's download button and tagline. */
+.md-typeset .sfc-tagline {
+  margin-top: -.3em;
+  font-family: var(--sfc-font-display);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--sfc-brass-text);
+}
+
+/* ---------- Printing ---------- */
+
+/* Printed or saved as a PDF, a page keeps its words and cards and drops the site
+   around them. */
+@media print {
+  .md-header, .md-tabs, .md-sidebar, .md-footer, .md-banner, .sfc-hero,
+  .md-typeset .md-button, .md-typeset .prompt-copy, .md-source-file { display: none !important; }
+  .md-typeset .sfc-card, .md-typeset .sfc-stage-strip { break-inside: avoid; }
+  .md-typeset .sfc-stage-strip, .md-typeset .sfc-card--patch {
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+}
+
+/* Three cards side by side where there's room (the cheat sheet's three ideas). */
+@media screen and (min-width: 45em) {
+  .md-typeset .sfc-cards--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+/* Note file names stay on one line in the cheat sheet's five notes. */
+.md-typeset .sfc-notes td:first-child code { white-space: nowrap; }

@@ -1,0 +1,29 @@
+{#- The home page's opening band: the name, the tagline, the method and a way in.
+    Only the home page gets it (see the hero block in main.html). The five lines
+    under it are drawn by the script in main.html: they start tangled and straighten
+    into a staff, with the guide's parts marked along it. -#}
+<section class="sfc-hero" aria-labelledby="sfc-hero-title">
+  <div class="md-grid sfc-hero__inner">
+    <div class="sfc-hero__head">
+      <h1 class="sfc-hero__title" id="sfc-hero-title">Symphony <em>From</em> Chaos</h1>
+      <p class="sfc-hero__tag">Turn notes into harmony.</p>
+      <p class="sfc-hero__lede">Session notes for working with AI. A friendly guide to
+        keeping a few plain notes that any AI assistant can play from, in whichever app
+        you already have. Your notes stay yours.</p>
+      <div class="sfc-hero__actions">
+        <a class="sfc-btn sfc-btn--brass" href="{{ base_url }}/SET-ME-UP/">Set me up</a>
+        <a class="sfc-btn sfc-btn--ghost" href="{{ base_url }}/OVERTURE/">Start reading</a>
+        <a class="sfc-btn sfc-btn--ghost" href="{{ base_url }}/CHEATSHEET/">The cheat sheet</a>
+      </div>
+    </div>
+    <a class="sfc-hero__method" href="{{ base_url }}/METHOD/">
+      <span class="sfc-hero__method-kicker">What it teaches</span>
+      <span class="sfc-hero__method-name">The Symphonic Method<sup>™</sup></span>
+      <span class="sfc-hero__method-text">Three ideas, five notes and ten habits that turn a
+        messy life into notes any AI assistant can play from.</span>
+      <span class="sfc-hero__method-more">How it works →</span>
+    </a>
+    <div class="sfc-score" id="sfc-score" role="img"
+         aria-label="Five tangled lines straighten into a staff and run through the overture, three movements and the coda."></div>
+  </div>
+</section>

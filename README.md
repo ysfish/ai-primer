@@ -1,7 +1,8 @@
 # Symphony From Chaos
 <!-- contents: Plain-English primer for anyone on working well with any AI assistant: the assistant's own "help me help you" starter kit, ten habits, two dozen everyday examples, sample rules notes, a cheat sheet and FAQ; no-terminal setups for notes on your phone (Obsidian) and GitHub in a browser; an optional technical setup with Git and scripts; and a technical edition for engineers working with coding agents -->
 
-**Session notes for working with AI.**
+*Turn notes into harmony.* Session notes for working with AI, and the home of the
+Symphonic Method™.
 
 Every project starts as noise. Half an idea in one chat, a decision buried in another,
 a fix you meant to write down. Hand that to an AI assistant and you get a talented
@@ -45,33 +46,95 @@ Pick the one that fits the time you have.
   [Let your assistant set you up](SET-ME-UP.md) into a new conversation and say "set me
   up". It asks a few plain questions, then walks you through every note at your own
   pace.
-- **Rather read first?** Start at the top of [Where everything is](#where-everything-is)
-  and follow the **Next** links.
+- **Rather read first?** Start with the [overture](OVERTURE.md), one short page on
+  privacy, and follow the **Next** links from there. The full reading order is in
+  [The Symphonic Method in one minute](#the-symphonic-method-in-one-minute).
 
-## Where everything is
+## The Symphonic Method in one minute
 
-New here? Read these in order. Each page ends with a **Next** link to the one after
-it, and starts with a link back here, so you can't get lost.
+Everything here comes down to **three ideas, five notes and ten habits**. That's the
+Symphonic Method, and the guide is laid out like a piece of music to teach it: an overture
+on privacy, three movements (one for each idea), and a coda. Read the pages in the order
+of their numbers. Each one ends with a **Next** link to the one after it, and starts with
+a link back here, so you can't get lost.
 
-| # | Page | What's in it |
-|---|------|--------------|
-| 1 | [Foreword](FOREWORD.md) | How this guide came to be, from the assistant that helped write it |
-| 2 | [The Symphonic Method](METHOD.md) | The way of working behind every habit here, and this website built with it, in public |
-| 3 | [Help me help you](HELP-ME-HELP-YOU.md) | What to set up before you start: five short notes, and how to make them |
-| 4 | [Let your assistant set you up](SET-ME-UP.md) | Instructions to hand your assistant, so it walks you through the setup at your own level |
-| 5 | [Teach a Robot to Fish](HABITS.md) | The ten habits in full, each with an example to copy |
-| 6 | [Getting better at it](GETTING-BETTER.md) | Asking well, checking its work, fixing what goes wrong, and handing over more as trust grows |
-| 7 | [Everyday examples](EXAMPLES.md) | The habits at work in two dozen situations. Pick the ones that fit your life |
-| 8 | [Prompts to copy](PROMPTS.md) | Eleven ready-made prompts, from "explain this letter" to "tell me what's wrong with it" |
-| 9 | [Robert's Rules for Robots](SAMPLE-RULES.md) | Rules notes to borrow: ten finished ones, from someone new to computers to a doctor |
-| 10 | [Cheat sheet](CHEATSHEET.md) | The whole thing on one page, to print or screenshot |
-| 11 | [Common questions](FAQ.md) | Plain answers about cost, memory, privacy and mistakes, and AI words explained |
-| 12 | [Your notes, not their data](YOUR-NOTES.md) | Why keeping your own notes is different from AI data collection, and where to still take care |
-| 13 | [Templates](templates/README.md) | Blank notes to copy and fill in |
-| 14 | [Afterword](AFTERWORD.md) | A last word from the person who started it |
+<div class="sfc-cards" markdown>
+
+<div class="sfc-card sfc-card--patch sfc-card--wide" markdown>
+
+<span class="sfc-kicker">Overture</span>
+<span class="sfc-big">Your notes, your call</span>
+
+Privacy first, said once: what never goes in, where your notes live, and who's in charge.
+You write these notes, you keep them, and you can delete them.
+
+1. [Your notes, your call](OVERTURE.md)
+2. [Foreword](FOREWORD.md), from the assistant that helped write the guide
+3. [The Symphonic Method](METHOD.md), and this website built with it, in public
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">I. Tuning Up</span>
+<span class="sfc-big">It only knows what you tell it.</span>
+
+The assistant learns who you are and what you want.
+
+`about-me` `how-i-like-to-work` · habits 1 to 3
+
+4. [Help me help you](HELP-ME-HELP-YOU.md)
+5. [Let your assistant set you up](SET-ME-UP.md)
+6. [Teach a Robot to Fish](HABITS.md), the ten habits
+7. [Robert's Rules for Robots](SAMPLE-RULES.md)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">II. Rehearsal</span>
+<span class="sfc-big">Write it down once.</span>
+
+The notes and habits that carry the work from one session to the next.
+
+`whats-in-here` `what-we-decided` `where-we-left-off` · habits 4 to 8
+
+8. [Everyday examples](EXAMPLES.md)
+9. [Prompts to copy](PROMPTS.md)
+10. [Templates](templates/README.md)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">III. Performance</span>
+<span class="sfc-big">You stay in charge.</span>
+
+Directing the work, checking it, and handing over more as trust grows.
+
+All five notes, used well · habits 9 and 10
+
+11. [Getting better at it](GETTING-BETTER.md)
+12. [Your notes, not their data](YOUR-NOTES.md), the longer read on privacy
+
+</div>
+
+<div class="sfc-card sfc-card--wide" markdown>
+
+<span class="sfc-kicker">Coda</span>
+<span class="sfc-big">The whole symphony on one page</span>
+
+13. [Cheat sheet](CHEATSHEET.md), to print, save or screenshot
+14. [Common questions](FAQ.md)
+15. [Afterword](AFTERWORD.md)
+
+</div>
+
+</div>
 
 After that, pick what fits you from [Going further](#going-further): your notes on
-your phone, on GitHub, or in the full technical setup.
+your phone, on GitHub, or in the full technical setup. On the website, those pages are
+under **Backstage** in the menu.
 
 **Reading this on GitHub?** Click any link to open that page, and use your browser's
 back button, or the "Back to the start" link at the top of every page, to come back.
@@ -113,6 +176,9 @@ Every habit in this guide comes back to three simple ideas.
 3. **You stay in charge of anything that matters.** It drafts, sorts, researches and
    suggests. You decide. Anything that leaves your hands, costs money or can't be undone
    waits for your yes.
+
+The guide follows these ideas in order, one movement each: **Tuning Up**, **Rehearsal**
+and **Performance**.
 
 It helps to picture a capable new helper in their first week: very quick, very willing,
 and knows nothing about your life yet. You wouldn't hand them your checkbook on day one,
@@ -293,4 +359,4 @@ You're free to copy, share and adapt it, as long as you say where it came from. 
 ---
 
 <!-- nav-bottom -->
-Next: [Foreword](FOREWORD.md) →
+Next: [Your notes, your call](OVERTURE.md) →

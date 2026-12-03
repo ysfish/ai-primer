@@ -10,6 +10,9 @@ None of them needs any technical skill, and they work in any AI app. Start with 
 first three, and add the rest as they come up. If you haven't yet, read
 [Help me help you](HELP-ME-HELP-YOU.md) first: it sets up the notes these habits use.
 
+Habits 1 to 3 tune things up. Habits 4 to 8 come into their own in the second movement,
+Rehearsal, and 9 and 10 in the third, Performance.
+
 1. [Give each subject its own home](#1-give-each-subject-its-own-home)
 2. [Write your rules down once](#2-write-your-rules-down-once)
 3. [Could you please not? Agree on what it can do without asking](#3-could-you-please-not)
@@ -347,4 +350,4 @@ a new roof?"), plans, recipes, and letters with the account numbers covered up.
 ---
 
 <!-- nav-bottom -->
-← Back: [Let your assistant set you up](SET-ME-UP.md) · Next: [Getting better at it](GETTING-BETTER.md) → · [Back to the start](README.md)
+← Back: [Let your assistant set you up](SET-ME-UP.md) · Next: [Robert's Rules for Robots](SAMPLE-RULES.md) → · [Back to the start](README.md)

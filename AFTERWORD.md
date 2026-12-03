@@ -52,4 +52,4 @@ all down.
 ---
 
 <!-- nav-bottom -->
-← Back: [Templates](templates/README.md) · Next: [Your notes on your phone](NOTES-ON-YOUR-PHONE.md) → · [Back to the start](README.md)
+← Back: [Common questions](FAQ.md) · Next: [Your notes on your phone](NOTES-ON-YOUR-PHONE.md) → · [Back to the start](README.md)
