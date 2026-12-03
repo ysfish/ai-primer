@@ -1,4 +1,4 @@
-# The Symphonic Method™ skill set
+# The Symphonic Method skill set
 
 Skills any AI assistant can follow, one for each everyday move in the Symphonic Method.
 The website's [skill set page](https://symphonyfromchaos.com/SKILL-SET/) shows each one

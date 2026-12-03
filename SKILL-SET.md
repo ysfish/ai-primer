@@ -1,4 +1,4 @@
-# The Symphonic Method™ skill set
+# The Symphonic Method skill set
 
 <!-- nav-top -->
 [← Back to the start](README.md)
