@@ -10,6 +10,9 @@
     </div>
   {%- endif %}{% endblock %}
 
+{# The home page opens with a band of its own: name, tagline, the method and a way in. #}
+{% block hero %}{%- if page and (page.is_homepage or page.url in ["", "/", "index.html"]) %}{% include "partials/home-hero.html" %}{% endif %}{% endblock %}
+
 {% block extrahead %}
   {% if config.extra.noindex %}
     <meta name="robots" content="noindex, nofollow">
@@ -155,10 +158,74 @@
         });
     }
 
+
+    // The score under the home page's title: five tangled lines that straighten into a
+    // staff, with bar lines for the overture, the three movements and the coda. Two
+    // notes sit in movement I, three in II, and all five sound together in III. It's
+    // redrawn when the band changes width; the colors come from brand.css.
+    function drawScore() {
+      var el = document.getElementById("sfc-score");
+      if (!el) return;
+      var seed = 7;
+      function rnd() { seed = seed * 16807 % 2147483647; return seed / 2147483647; }
+      var phases = [];
+      for (var i = 0; i < 5; i++) phases.push([rnd() * 6.28, rnd() * 6.28, rnd() * 6.28, .6 + rnd() * .8]);
+      function draw() {
+        var W = el.clientWidth, H = el.clientHeight;
+        if (!W) return;
+        var narrow = W < 640, top = 18, gap = narrow ? 13 : 17, labelY = top + gap * 4 + 34;
+        var fr = narrow ? [0, .14, .25, .45, .67, .88, 1] : [0, .16, .27, .46, .66, .89, 1];
+        var X = fr.map(function (f) { return f * W; }), tEnd = X[1];
+        var names = narrow ? ["Ov.", "I", "II", "III", "Coda"]
+                           : ["Overture", "I. Tuning Up", "II. Rehearsal", "III. Performance", "Coda"];
+        var out = "";
+        for (var i = 0; i < 5; i++) {
+          var p = phases[i], base = top + i * gap, d = "";
+          for (var x = 0; x <= W; x += 3) {
+            var t = Math.max(0, 1 - x / tEnd), a = t * t * (narrow ? 22 : 34);
+            var y = base + a * (Math.sin(x * .045 * p[3] + p[0]) + .6 * Math.sin(x * .11 + p[1])
+                                + .4 * Math.sin(x * .023 + p[2]));
+            d += (x ? "L" : "M") + x.toFixed(1) + " " + y.toFixed(1);
+          }
+          out += '<path class="sfc-score__line" d="' + d + '"/>';
+        }
+        for (var k = 1; k < X.length - 1; k++) {
+          out += '<line class="sfc-score__bar" x1="' + X[k] + '" y1="' + top + '" x2="' + X[k] +
+                 '" y2="' + (top + gap * 4) + '"/>';
+        }
+        var xe = W - 2;
+        out += '<line class="sfc-score__end" x1="' + (xe - 7) + '" y1="' + top + '" x2="' + (xe - 7) +
+               '" y2="' + (top + gap * 4) + '"/><line class="sfc-score__end sfc-score__end--thick" x1="' + xe +
+               '" y1="' + top + '" x2="' + xe + '" y2="' + (top + gap * 4) + '"/>';
+        var r = narrow ? 5 : 6.5;
+        function note(x, step) {
+          var cy = top + step * gap / 2;
+          return '<ellipse class="sfc-score__note" cx="' + x + '" cy="' + cy + '" rx="' + (r * 1.25) +
+                 '" ry="' + r + '" transform="rotate(-20 ' + x + ' ' + cy + ')"/>';
+        }
+        function span(a, b, n) { var o = []; for (var j = 1; j <= n; j++) o.push(a + (b - a) * j / (n + 1)); return o; }
+        var m1 = span(X[2], X[3], 2), m2 = span(X[3], X[4], 3), cx = (X[4] + X[5]) / 2;
+        out += note(m1[0], 7) + note(m1[1], 5) + note(m2[0], 4) + note(m2[1], 3) + note(m2[2], 1);
+        [0, 2, 4, 6, 8].forEach(function (s) { out += note(cx, s); });
+        out += '<line class="sfc-score__stem" x1="' + (cx + r * 1.15) + '" y1="' + (top + 4 * gap) +
+               '" x2="' + (cx + r * 1.15) + '" y2="' + (top - gap * .9) + '"/>';
+        for (var k = 0; k < 5; k++) {
+          out += '<text class="sfc-score__label" x="' + (X[k + 1] + (narrow ? 3 : 8)) + '" y="' + labelY + '">' +
+                 names[k] + '</text>';
+        }
+        el.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" aria-hidden="true">' + out + '</svg>';
+      }
+      if (el.sfcObserver) el.sfcObserver.disconnect();
+      el.sfcObserver = new ResizeObserver(draw);
+      el.sfcObserver.observe(el);
+      draw();
+    }
+
     function addButtons() {
       addPromptButtons();
       addWalkthroughButtons();
       markTechnicalNav();
+      drawScore();
     }
 
     if (typeof document$ !== "undefined") {

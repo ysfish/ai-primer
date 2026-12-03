@@ -1,7 +1,8 @@
 # Symphony From Chaos
 <!-- contents: Plain-English primer for anyone on working well with any AI assistant: the assistant's own "help me help you" starter kit, ten habits, two dozen everyday examples, sample rules notes, a cheat sheet and FAQ; no-terminal setups for notes on your phone (Obsidian) and GitHub in a browser; an optional technical setup with Git and scripts; and a technical edition for engineers working with coding agents -->
 
-**Session notes for working with AI.**
+*Turn notes into harmony.* Session notes for working with AI, and the home of the
+Symphonic Method™.
 
 Every project starts as noise. Half an idea in one chat, a decision buried in another,
 a fix you meant to write down. Hand that to an AI assistant and you get a talented
@@ -47,55 +48,89 @@ Pick the one that fits the time you have.
   pace.
 - **Rather read first?** Start with the [overture](OVERTURE.md), one short page on
   privacy, and follow the **Next** links from there. The full reading order is in
-  [Where everything is](#where-everything-is).
+  [The Symphonic Method in one minute](#the-symphonic-method-in-one-minute).
 
-## Where everything is
+## The Symphonic Method in one minute
 
-New here? Read these in order. Each page ends with a **Next** link to the one after
-it, and starts with a link back here, so you can't get lost.
+Everything here comes down to **three ideas, five notes and ten habits**. That's the
+Symphonic Method, and the guide is laid out like a piece of music to teach it: an overture
+on privacy, three movements (one for each idea), and a coda. Read the pages in the order
+of their numbers. Each one ends with a **Next** link to the one after it, and starts with
+a link back here, so you can't get lost.
 
-The guide is laid out like a piece of music: an overture on privacy, three movements
-(one for each of the [three ideas](#three-ideas-behind-all-of-it)), and a coda.
+<div class="sfc-cards" markdown>
 
-**Overture**
+<div class="sfc-card sfc-card--patch sfc-card--wide" markdown>
 
-| # | Page | What's in it |
-|---|------|--------------|
-| 1 | [Your notes, your call](OVERTURE.md) | Privacy first, in one screen: what never goes in, where your notes live, and who's in charge |
-| 2 | [Foreword](FOREWORD.md) | How this guide came to be, from the assistant that helped write it |
-| 3 | [The Symphonic Method](METHOD.md) | The way of working behind every habit here, and this website built with it, in public |
+<span class="sfc-kicker">Overture</span>
+<span class="sfc-big">Your notes, your call</span>
 
-**Movement I: Tuning Up.** *It only knows what you tell it.*
+Privacy first, said once: what never goes in, where your notes live, and who's in charge.
+You write these notes, you keep them, and you can delete them.
 
-| # | Page | What's in it |
-|---|------|--------------|
-| 4 | [Help me help you](HELP-ME-HELP-YOU.md) | What to set up before you start: five short notes, and how to make them |
-| 5 | [Let your assistant set you up](SET-ME-UP.md) | Instructions to hand your assistant, so it walks you through the setup at your own level |
-| 6 | [Teach a Robot to Fish](HABITS.md) | The ten habits in full, each with an example to copy |
-| 7 | [Robert's Rules for Robots](SAMPLE-RULES.md) | Rules notes to borrow: ten finished ones, from someone new to computers to a doctor |
+1. [Your notes, your call](OVERTURE.md)
+2. [Foreword](FOREWORD.md), from the assistant that helped write the guide
+3. [The Symphonic Method](METHOD.md), and this website built with it, in public
 
-**Movement II: Rehearsal.** *Write it down once.*
+</div>
 
-| # | Page | What's in it |
-|---|------|--------------|
-| 8 | [Everyday examples](EXAMPLES.md) | The habits at work in two dozen situations. Pick the ones that fit your life |
-| 9 | [Prompts to copy](PROMPTS.md) | Eleven ready-made prompts, from "explain this letter" to "tell me what's wrong with it" |
-| 10 | [Templates](templates/README.md) | Blank notes to copy and fill in |
+<div class="sfc-card" markdown>
 
-**Movement III: Performance.** *You stay in charge.*
+<span class="sfc-kicker">I. Tuning Up</span>
+<span class="sfc-big">It only knows what you tell it.</span>
 
-| # | Page | What's in it |
-|---|------|--------------|
-| 11 | [Getting better at it](GETTING-BETTER.md) | Asking well, checking its work, fixing what goes wrong, and handing over more as trust grows |
-| 12 | [Your notes, not their data](YOUR-NOTES.md) | The longer read on privacy: why your own notes differ from AI data collection, and where to still take care |
+The assistant learns who you are and what you want.
 
-**Coda**
+`about-me` `how-i-like-to-work` · habits 1 to 3
 
-| # | Page | What's in it |
-|---|------|--------------|
-| 13 | [Cheat sheet](CHEATSHEET.md) | The whole thing on one page, to print or screenshot |
-| 14 | [Common questions](FAQ.md) | Plain answers about cost, memory, privacy and mistakes, and AI words explained |
-| 15 | [Afterword](AFTERWORD.md) | A last word from the person who started it |
+4. [Help me help you](HELP-ME-HELP-YOU.md)
+5. [Let your assistant set you up](SET-ME-UP.md)
+6. [Teach a Robot to Fish](HABITS.md), the ten habits
+7. [Robert's Rules for Robots](SAMPLE-RULES.md)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">II. Rehearsal</span>
+<span class="sfc-big">Write it down once.</span>
+
+The notes and habits that carry the work from one session to the next.
+
+`whats-in-here` `what-we-decided` `where-we-left-off` · habits 4 to 8
+
+8. [Everyday examples](EXAMPLES.md)
+9. [Prompts to copy](PROMPTS.md)
+10. [Templates](templates/README.md)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">III. Performance</span>
+<span class="sfc-big">You stay in charge.</span>
+
+Directing the work, checking it, and handing over more as trust grows.
+
+All five notes, used well · habits 9 and 10
+
+11. [Getting better at it](GETTING-BETTER.md)
+12. [Your notes, not their data](YOUR-NOTES.md), the longer read on privacy
+
+</div>
+
+<div class="sfc-card sfc-card--wide" markdown>
+
+<span class="sfc-kicker">Coda</span>
+<span class="sfc-big">The whole symphony on one page</span>
+
+13. [Cheat sheet](CHEATSHEET.md), to print, save or screenshot
+14. [Common questions](FAQ.md)
+15. [Afterword](AFTERWORD.md)
+
+</div>
+
+</div>
 
 After that, pick what fits you from [Going further](#going-further): your notes on
 your phone, on GitHub, or in the full technical setup. On the website, those pages are

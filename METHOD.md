@@ -1,7 +1,9 @@
-# The Symphonic Method
+# The Symphonic Method™
 
 <!-- nav-top -->
 [← Back to the start](README.md)
+
+<p class="sfc-tagline">Turn notes into harmony.</p>
 
 *How this guide was made, and how you can work the same way.*
 
@@ -88,7 +90,8 @@ who sees them.
 
 None of this needs GitHub or any technical skill. A notes app and the AI app you
 already use are enough. The quickest way in is to hand your assistant the walkthrough
-in [Let your assistant set you up](SET-ME-UP.md) and say "set me up". Or read on: the
+in [Let your assistant set you up](SET-ME-UP.md) and say "set me up". The whole method
+fits on [one page](CHEATSHEET.md), too. Or read on: the
 next page explains each note, in the assistant's own words.
 
 ---
