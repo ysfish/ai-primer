@@ -1,19 +1,18 @@
-# The Symphonic Method™ on one page
+# The Symphonic Method™ cheat sheet
 
 <!-- nav-top -->
 [← Back to the start](README.md)
 
 <p class="sfc-tagline">Turn notes into harmony.</p>
 
-> **Coda.** The whole symphony on one page, plain answers to common questions, and a last
-> word.
+> **Coda.** The cheat sheet, plain answers to common questions, and a last word.
 
 An AI assistant is a brilliant session player who has never heard your song. Hand it
 nothing and it hums a few bars and fakes it. Hand it the chart, **a few plain notes about
 you, your work and how you like things, kept in your own files**, and it plays like it
 rehearsed. Your mess goes in. Something that sounds right comes out.
 
-<a class="md-button" href="assets/downloads/symphony-from-chaos-cheat-sheet.pdf" download>Download the two-page PDF</a>
+<a class="md-button" href="assets/downloads/symphony-from-chaos-cheat-sheet.pdf" download>Download the PDF (two pages)</a>
 &nbsp; Or print this page, or screenshot it on your phone.
 
 <div class="sfc-cards" markdown>
