@@ -24,8 +24,8 @@ delete it.
    not ever.
 2. **Other people's private business stays out.** "Mom" or "my neighbor" is usually all
    the assistant needs.
-3. **Work secrets only go into a tool your workplace has approved.** When in doubt, use
-   stand-ins like "Client X".
+3. **At work, use only approved tools, and follow your company's AI policy.** When in
+   doubt, use stand-ins like "Client X".
 
 ## Where your notes live
 

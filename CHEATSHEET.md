@@ -31,7 +31,7 @@ needs. [More in the overture](OVERTURE.md).
 - **Check your app's privacy settings once,** including whether your chats can be used
   to improve the AI.
 - **Connect only the apps you need.** Each one is a door.
-- **Confidential work or client details** only go in a tool your workplace approved.
+- **At work, use only approved tools,** and follow your company's AI policy.
 - **When in doubt, leave it out.** You can add it later. You can't take it back.
 
 </div>
