@@ -122,7 +122,9 @@ it, and only the built pages are published, not the repo or its history.
    directory** to `site`.
    Optional: so the footer shows which commit is live, add an environment variable to
    the component named `COMMIT_HASH`, with the value `${primer.COMMIT_HASH}` (put your
-   component's name in place of `primer`) and the scope **Build time**.
+   component's name in place of `primer`) and the scope **Build time**. So it also
+   shows when the site was built, use this build command instead:
+   `BUILD_DATE="$(date -u '+%Y-%m-%d %H:%M UTC')" zensical build --strict`
 6. Check that the summary shows a static site at $0.00 a month, give the app a name,
    and create it.
 
@@ -144,7 +146,7 @@ static_sites:
       branch: main
       deploy_on_push: true           # rebuild the site after every change to main
     source_dir: /                    # or the folder that holds them, like /ai-primer
-    build_command: zensical build --strict
+    build_command: BUILD_DATE="$(date -u '+%Y-%m-%d %H:%M UTC')" zensical build --strict
     output_dir: site
     error_document: 404.html
     envs:
@@ -179,18 +181,20 @@ Change the pages the usual way, yourself or with your assistant. Once a change i
 
 ### Which version is live?
 
-The last line of the footer says which commit the site was built from, like
-"Built from `a517c2a`". After you merge a change, wait for the rebuild, then reload a
-page: when that code matches the newest commit on `main`, your change is live. If it
-doesn't, the build is still running or it failed, and the app's **Activity** tab says
-which.
+The right side of the footer says which commit the site was built from, and when, like
+"Built from `a517c2a` on 2026-12-03 06:17 UTC". After you merge a change, wait for the
+rebuild, then reload a page: when that code matches the newest commit on `main`, your
+change is live. If it doesn't, the build is still running or it failed, and the app's
+**Activity** tab says which.
 
 DigitalOcean hands the commit to the build in a setting called `COMMIT_HASH` (see the
-`envs:` lines in `.do/app.yaml`), and `mkdocs.yml` passes it to the footer. A build on
-your own computer doesn't have it, so the line is left out there. To see it anyway:
+`envs:` lines in `.do/app.yaml`). The build command sets `BUILD_DATE` to the time the
+build ran, in UTC, and `mkdocs.yml` passes both to the footer. A build on your own
+computer has neither, so the line is left out there. To see it anyway:
 
 ```sh
-COMMIT_HASH=$(git rev-parse HEAD) zensical build --strict
+COMMIT_HASH=$(git rev-parse HEAD) BUILD_DATE="$(date -u '+%Y-%m-%d %H:%M UTC')" \
+  zensical build --strict
 ```
 
 ## Previews for pull requests
