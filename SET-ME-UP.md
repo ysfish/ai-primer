@@ -97,6 +97,9 @@ so save a second copy under that name):
 
 Open the agent in that folder and say "set me up".
 
+Once you're set up, [the skill set](SKILL-SET.md) has four more skills for everyday use:
+starting a new subject, leaving a handoff, a sound check, and tidying your notes.
+
 ## The walkthrough
 
 <a class="md-button md-button--primary walkthrough-copy" href="https://raw.githubusercontent.com/ysfish/ai-primer/main/setup/WALKTHROUGH.md">Copy the walkthrough</a>
@@ -120,4 +123,4 @@ This is what you're copying, if you'd like to read it first:
 ---
 
 <!-- nav-bottom -->
-← Back: [Help me help you](HELP-ME-HELP-YOU.md) · Next: [The Rudiments](HABITS.md) → · [Back to the start](README.md)
+← Back: [Help me help you](HELP-ME-HELP-YOU.md) · Next: [The skill set](SKILL-SET.md) → · [Back to the start](README.md)

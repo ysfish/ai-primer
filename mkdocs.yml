@@ -34,6 +34,7 @@ exclude_docs: |
   /handoffs/
   /IDEAS.md
   /setup/
+  /skills/
 
 theme:
   name: material
@@ -118,6 +119,7 @@ nav:
   - "I. Tuning Up":
       - Help me help you: HELP-ME-HELP-YOU.md
       - Let your assistant set you up: SET-ME-UP.md
+      - The skill set: SKILL-SET.md
       - The Rudiments: HABITS.md
       - Cover Songs: SAMPLE-RULES.md
   - "II. Rehearsal":

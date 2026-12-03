@@ -54,9 +54,10 @@ missed.
 - Prompts go in quote blocks (lines starting with `>`), with the parts to fill in
   wrapped in backticks, like `` `<subject>` ``. That keeps them readable on a phone.
 - Keep lines to about 100 characters, like the rest of the pages. The setup files (`setup/SKILL.md`,
-  `setup/AGENTS.md`, `setup/WALKTHROUGH.md`) are the exception: one line per paragraph, so
-  they wrap nicely in the boxes on the Set me up page. So are the sample rules files and
-  skills in the technical edition, in `<div class="reading-text" markdown>` boxes.
+  `setup/AGENTS.md`, `setup/WALKTHROUGH.md`) and the skills (`skills/*/SKILL.md`) are the
+  exception: one line per paragraph, so they wrap nicely in the boxes on the Set me up
+  and skill set pages. So are the sample rules files and skills in the technical
+  edition, in `<div class="reading-text" markdown>` boxes.
 - No passwords, keys, real company names or internal details, even in examples. Use
   placeholders such as `example.com`.
 
@@ -86,8 +87,8 @@ A broken link stops that build, so it catches mistakes early.
 ## Files that aren't open to outside changes
 
 `CLAUDE.md` and the `.claude/` folder tell an AI assistant how to behave in this repo,
-the `setup/` folder holds instructions that readers hand to their own assistants, and
-the `.github/`, `.do/` and `overrides/` folders, `mkdocs.yml` and `requirements.txt`
+the `setup/` and `skills/` folders hold instructions that readers hand to their own
+assistants, and the `.github/`, `.do/` and `overrides/` folders, `mkdocs.yml` and `requirements.txt`
 build and publish the website. Pull requests that change them won't be merged. If you
 think one of them should change, open an issue and say why.
 
