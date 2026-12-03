@@ -332,6 +332,9 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
     font-size: .8rem;
     color: var(--sfc-stage-brass);
   }
+  /* Folded inside Backstage: a smaller gap above, and a light arrow on the dark card. */
+  .md-nav--primary .md-nav .sfc-nav-technical { margin-top: .6em; }
+  .md-nav--primary .sfc-nav-technical > .md-nav__link .md-nav__icon { color: var(--sfc-stage-ink); }
   .md-nav--primary .sfc-nav-technical .md-nav .md-nav__link {
     color: var(--sfc-stage-ink);
   }

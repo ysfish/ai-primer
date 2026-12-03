@@ -149,7 +149,9 @@
     // Marks the sidebar's "Technical edition" section, so brand.css can set it apart:
     // the top-level section whose first link is the technical edition's start page.
     function markTechnicalNav() {
-      document.querySelectorAll(".md-nav--primary > .md-nav__list > .md-nav__item--section")
+      // It sits inside Backstage as a folded section, so look at every section that has
+      // pages under it, not just the top-level ones.
+      document.querySelectorAll(".md-nav--primary .md-nav__item--nested")
         .forEach(function (item) {
           var first = item.querySelector("a.md-nav__link[href]");
           if (first && new URL(first.href).pathname.endsWith("/technical/")) {
