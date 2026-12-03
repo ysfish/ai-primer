@@ -99,9 +99,13 @@ select all of it, and copy it from there.
 
 This is what you're copying, if you'd like to read it first:
 
+<div class="walkthrough-text" markdown>
+
 ````markdown
 --8<-- "setup/WALKTHROUGH.md"
 ````
+
+</div>
 
 <a class="md-button md-button--primary walkthrough-copy" href="https://raw.githubusercontent.com/ysfish/ai-primer/main/setup/WALKTHROUGH.md">Copy the walkthrough</a>
 
