@@ -41,6 +41,10 @@ every change made here.
 - One exception, with his permission: the owner is "Fish" once in the Foreword, and
   signs the Afterword as *Fish*. Don't add his name anywhere else.
 - Keep lines to about 100 characters, like the rest of the pages.
+  The exception is `setup/SKILL.md`, `setup/AGENTS.md` and `setup/WALKTHROUGH.md`: people
+  read and copy them in boxes on the Set me up page, often on phones, so each paragraph
+  and list item stays on one line and the box wraps it. Code blocks inside them are
+  unchanged.
 
 ## Checking a change
 
