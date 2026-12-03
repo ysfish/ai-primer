@@ -248,4 +248,4 @@ assistant. Say "set me up", and it does the rest with you.
 ---
 
 <!-- nav-bottom -->
-← Back: [Foreword](FOREWORD.md) · Next: [Let your assistant set you up](SET-ME-UP.md) → · [Back to the start](README.md)
+← Back: [The Symphonic Method](METHOD.md) · Next: [Let your assistant set you up](SET-ME-UP.md) → · [Back to the start](README.md)

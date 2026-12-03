@@ -106,6 +106,7 @@ validation:
 nav:
   - Home: README.md
   - Foreword: FOREWORD.md
+  - The Symphonic Method: METHOD.md
   - Help me help you: HELP-ME-HELP-YOU.md
   - Let your assistant set you up: SET-ME-UP.md
   - Teach a Robot to Fish: HABITS.md
