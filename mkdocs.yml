@@ -109,7 +109,8 @@ validation:
 nav:
   - Home: README.md
   # The guide reads like a symphony: an overture on privacy, three movements (one for each
-  # of the three ideas in README.md) and a coda. Backstage holds the reference pages.
+  # of the three ideas in README.md) and a coda. Backstage holds the reference pages, and
+  # the technical edition comes last.
   - Overture:
       - "Your notes, your call": OVERTURE.md
       - Foreword: FOREWORD.md
@@ -147,25 +148,28 @@ nav:
           - Start here: GITHUB.md
           - Working with Git: WORKING-WITH-GIT.md
           - Scripts and automation: AUTOMATION.md
-      - Technical edition:
-          - Start here: technical/README.md
-          - Same Song, Different Band: technical/HARNESSES.md
-          - Guardrails: technical/GUARDRAILS.md
-          - Workflows: technical/WORKFLOWS.md
-          - Verifying the work: technical/VERIFYING.md
-          - Worked examples: technical/EXAMPLES.md
-          - Rules files: technical/RULES-FILES.md
-          - Cheat sheet: technical/CHEATSHEET.md
-          - Templates:
-              - How to use them: technical/templates/README.md
-              - A repo rules file: technical/templates/AGENTS.example.md
-              - A plan: technical/templates/PLAN.example.md
-              - A handoff note: technical/templates/HANDOFF.example.md
-              - A runbook: technical/templates/RUNBOOK.example.md
-              - An eval: technical/templates/EVAL.example.md
-              - A decision record: technical/templates/ADR.example.md
       - About this guide:
           - How this website is built: WEBSITE.md
           - How to contribute: CONTRIBUTING.md
           - License: LICENSE.md
           - Why the name: WHY-THE-NAME.md
+  # The technical edition gets its own section at the end, so the sidebar can show it on
+  # its dark "stage" card (markTechnicalNav in overrides/main.html looks at top-level
+  # sections only).
+  - Technical edition:
+      - Start here: technical/README.md
+      - Same Song, Different Band: technical/HARNESSES.md
+      - Guardrails: technical/GUARDRAILS.md
+      - Workflows: technical/WORKFLOWS.md
+      - Verifying the work: technical/VERIFYING.md
+      - Worked examples: technical/EXAMPLES.md
+      - Rules files: technical/RULES-FILES.md
+      - Cheat sheet: technical/CHEATSHEET.md
+      - Templates:
+          - How to use them: technical/templates/README.md
+          - A repo rules file: technical/templates/AGENTS.example.md
+          - A plan: technical/templates/PLAN.example.md
+          - A handoff note: technical/templates/HANDOFF.example.md
+          - A runbook: technical/templates/RUNBOOK.example.md
+          - An eval: technical/templates/EVAL.example.md
+          - A decision record: technical/templates/ADR.example.md
