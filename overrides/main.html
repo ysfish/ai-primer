@@ -239,7 +239,34 @@
       draw();
     }
 
+    // Code boxes wrap long lines on phones, and reading-text boxes wrap everywhere
+    // (brand.css). Each line gets a hanging indent as --hang, so the wrapped part of a
+    // line doesn't look like a new line: in code, two characters further in than the
+    // line's own indent; in reading text, lined up with the line's own indent, after any bullet or number.
+    function markCodeIndents() {
+      document.querySelectorAll('.md-content pre > code > span[id^="__span"]')
+        .forEach(function (line) {
+          var text = line.textContent.replace(/\t/g, "    ");
+          var reading = line.closest(".walkthrough-text, .reading-text");
+          var hang = reading
+            ? (text.match(/^ *(?:(?:[-*]|\d+\.) +)?/)[0].length)
+            : text.match(/^ */)[0].length + 2;
+          line.style.setProperty("--hang", hang);
+        });
+    }
+
+    // A code box's copy button copies the text as it's laid out on screen, and on phones,
+    // where each line is its own block, that doubles the blank lines. Just before the
+    // button does its work, give it the box's raw text instead, which is always the
+    // original lines.
+    document.addEventListener("click", function (event) {
+      var button = event.target.closest && event.target.closest('[data-md-type="copy"]');
+      var code = button && document.querySelector(button.getAttribute("data-clipboard-target"));
+      if (code) button.setAttribute("data-clipboard-text", code.textContent.replace(/\n$/, ""));
+    }, true);
+
     function addButtons() {
+      markCodeIndents();
       addPromptButtons();
       addWalkthroughButtons();
       markTechnicalNav();

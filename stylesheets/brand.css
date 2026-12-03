@@ -249,12 +249,36 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
 .md-typeset code { border-radius: var(--sfc-radius-sm); }
 .md-typeset pre { border-radius: var(--sfc-radius-md); }
 
-/* The walkthrough, skill and agent boxes on the Set me up page are reading text, not code,
-   so their lines wrap inside the box instead of scrolling sideways. Only the look changes: the copy
-   button still copies the original lines. */
-.md-typeset .walkthrough-text pre > code {
+/* Long lines in boxes wrap instead of scrolling sideways, since scrolling a box with a
+   thumb is hard to read. Each line is its own block (line_spans in mkdocs.yml) with a
+   hanging indent, --hang, set by a script in overrides/main.html: the wrapped part of a
+   code line sits two characters further in than the line, and in reading text it lines
+   up after a list item's bullet. The copy button still copies the original lines.
+
+   Reading text wraps at every width: the walkthrough, skill and agent boxes on the Set
+   me up page (walkthrough-text) and the sample rules files and skills in the technical
+   edition (reading-text). Code wraps on phones only. */
+.md-typeset .walkthrough-text pre > code,
+.md-typeset .reading-text pre > code {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
+}
+.md-typeset .walkthrough-text pre > code > span[id^="__span"],
+.md-typeset .reading-text pre > code > span[id^="__span"] {
+  display: block;
+  padding-left: calc(var(--hang, 0) * 1ch);
+  text-indent: calc(var(--hang, 0) * -1ch);
+}
+@media screen and (max-width: 44.9375em) {
+  .md-typeset pre > code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .md-typeset pre > code > span[id^="__span"] {
+    display: block;
+    padding-left: calc(var(--hang, 2) * 1ch);
+    text-indent: calc(var(--hang, 2) * -1ch);
+  }
 }
 
 .md-typeset table:not([class]) {
@@ -474,7 +498,6 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
   font-size: 1.35rem;
   line-height: 1.15;
 }
-.sfc-hero__method-name sup { font-size: .5em; font-weight: 400; margin-left: .1em; }
 .sfc-hero__method-text { margin-top: .4rem; font-size: .8rem; line-height: 1.55; color: var(--sfc-stage-muted); }
 .sfc-hero__method-more { margin-top: .6rem; font-size: .8rem; font-weight: 700; color: var(--sfc-stage-brass); }
 

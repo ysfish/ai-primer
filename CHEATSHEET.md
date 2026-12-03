@@ -1,4 +1,4 @@
-# The Symphonic Method™ cheat sheet
+# The Symphonic Method cheat sheet
 
 <!-- nav-top -->
 [← Back to the start](README.md)

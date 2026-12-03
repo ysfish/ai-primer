@@ -56,7 +56,8 @@ missed.
 - Keep lines to about 100 characters, like the rest of the pages. The setup files (`setup/SKILL.md`,
   `setup/AGENTS.md`, `setup/WALKTHROUGH.md`) and the skills (`skills/*/SKILL.md`) are the
   exception: one line per paragraph, so they wrap nicely in the boxes on the Set me up
-  and skill set pages.
+  and skill set pages. So are the sample rules files and skills in the technical
+  edition, in `<div class="reading-text" markdown>` boxes.
 - No passwords, keys, real company names or internal details, even in examples. Use
   placeholders such as `example.com`.
 

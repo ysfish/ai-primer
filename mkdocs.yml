@@ -13,7 +13,7 @@ site_url: https://symphonyfromchaos.com/
 # A line in the footer of every page: the method and its tagline, and where the name
 # comes from.
 copyright: >-
-  <a href="/METHOD/">The Symphonic Method™</a>: turn notes into harmony. ·
+  <a href="/METHOD/">The Symphonic Method</a>: turn notes into harmony. ·
   <a href="/WHY-THE-NAME/">The name has a backstory →</a>
 
 # The pages live next to this file, so the docs folder is this folder.
@@ -80,7 +80,8 @@ markdown_extensions:
   - md_in_html          # lets a <div markdown> box hold ordinary Markdown
   - toc:
       permalink: true
-  - pymdownx.highlight
+  - pymdownx.highlight:
+      line_spans: __span   # wraps each code line, so wrapped lines can be indented on phones
   - pymdownx.superfences
   - pymdownx.snippets:     # lets SET-ME-UP.md include setup/WALKTHROUGH.md as it is
       base_path: ["."]

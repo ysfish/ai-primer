@@ -2,7 +2,7 @@
 <!-- contents: Plain-English primer for anyone on working well with any AI assistant: the assistant's own "help me help you" starter kit, ten habits, two dozen everyday examples, sample rules notes, a cheat sheet and FAQ; no-terminal setups for notes on your phone (Obsidian) and GitHub in a browser; an optional technical setup with Git and scripts; and a technical edition for engineers working with coding agents -->
 
 *Turn notes into harmony.* Session notes for working with AI, and the home of the
-Symphonic Method™.
+Symphonic Method.
 
 Every project starts as noise. Half an idea in one chat, a decision buried in another,
 a fix you meant to write down. Hand that to an AI assistant and you get a talented
