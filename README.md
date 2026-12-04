@@ -54,9 +54,9 @@ Pick the one that fits the time you have.
 
 Everything here comes down to **three ideas, five notes and ten habits**. That's the
 Symphonic Method, and the guide is laid out like a piece of music to teach it: an overture
-on privacy, three movements (one for each idea), and a coda. Read the pages in the order
-of their numbers. Each one ends with a **Next** link to the one after it, so you can't
-get lost.
+on privacy, three movements (one for each idea), and a coda. The cards below are in
+reading order, top to bottom, and each page ends with a **Next** link to the one after
+it, so you can't get lost.
 
 <div class="sfc-cards" markdown>
 
@@ -68,9 +68,9 @@ get lost.
 Privacy first: what never goes in, where your notes live, and who's in charge.
 You write these notes, you keep them, and you can delete them.
 
-1. [Your notes, your call](OVERTURE.md)
-2. [Foreword](FOREWORD.md), from the assistant that helped write the guide
-3. [The Symphonic Method](METHOD.md), and this website built with it, in public
+- [Your notes, your call](OVERTURE.md)
+- [Foreword](FOREWORD.md), from the assistant that helped write the guide
+- [The Symphonic Method](METHOD.md), and this website built with it, in public
 
 </div>
 
@@ -86,11 +86,11 @@ The assistant learns who you are and what you want.
   <dt>Habits</dt><dd>1 to 3</dd>
 </dl>
 
-4. [Help me help you](HELP-ME-HELP-YOU.md)
-5. [Let your assistant set you up](SET-ME-UP.md)
-6. [The skill set](SKILL-SET.md), five skills for your assistant
-7. [The Rudiments](HABITS.md), the ten habits
-8. [Cover Songs](SAMPLE-RULES.md), rules notes to borrow
+- [Help me help you](HELP-ME-HELP-YOU.md)
+- [Let your assistant set you up](SET-ME-UP.md)
+- [The skill set](SKILL-SET.md), five skills for your assistant
+- [The Rudiments](HABITS.md), the ten habits
+- [Cover Songs](SAMPLE-RULES.md), rules notes to borrow
 
 </div>
 
@@ -106,9 +106,9 @@ The notes and habits that carry the work from one session to the next.
   <dt>Habits</dt><dd>4 to 8</dd>
 </dl>
 
-9. [Everyday examples](EXAMPLES.md)
-10. [Prompts to copy](PROMPTS.md)
-11. [Templates](templates/README.md)
+- [Everyday examples](EXAMPLES.md)
+- [Prompts to copy](PROMPTS.md)
+- [Templates](templates/README.md)
 
 </div>
 
@@ -124,8 +124,8 @@ Directing the work, checking it, and handing over more as trust grows.
   <dt>Habits</dt><dd>9 and 10</dd>
 </dl>
 
-12. [Getting better at it](GETTING-BETTER.md)
-13. [Your notes, not their data](YOUR-NOTES.md), the longer read on privacy
+- [Getting better at it](GETTING-BETTER.md)
+- [Your notes, not their data](YOUR-NOTES.md), the longer read on privacy
 
 </div>
 
@@ -134,9 +134,9 @@ Directing the work, checking it, and handing over more as trust grows.
 <span class="sfc-kicker">Coda</span>
 <span class="sfc-big">The whole method on one cheat sheet</span>
 
-14. [Cheat sheet](CHEATSHEET.md), to print, save or screenshot
-15. [Common questions](FAQ.md)
-16. [Afterword](AFTERWORD.md)
+- [Cheat sheet](CHEATSHEET.md), to print, save or screenshot
+- [Common questions](FAQ.md)
+- [Afterword](AFTERWORD.md)
 
 </div>
 
