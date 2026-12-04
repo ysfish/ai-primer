@@ -5,6 +5,10 @@ fill in the parts in angle brackets, and drop `.example` from the name. They end
 `.example.md` so an agent working in this folder doesn't mistake them for real
 instructions.
 
+These templates are under the MIT license, not CC BY like the pages, so a team can copy
+them into every repo without a credit line. The [license](../../LICENSE.md) has the
+details.
+
 For finished rules files, see [Rules files to borrow](../RULES-FILES.md). For the starter
 permission settings and the hook script, see [Guardrails](../GUARDRAILS.md).
 
