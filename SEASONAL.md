@@ -16,7 +16,7 @@ night of December 24 doesn't seem so daunting after all.
 
 Your holidays are probably a little like his: gifts, cards, cooking, travel and visitors,
 all in the same few weeks. It's the busiest stretch of the year, and the best time to try
-one note. (This page changes with the seasons.)
+one note.
 
 ## How Santa does it
 
