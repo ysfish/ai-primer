@@ -42,9 +42,9 @@ Start with one note for your own holidays. Copy this and send it to your AI app:
 > from last year. Then write it all up as one short note I can save and paste back in
 > next time, with a gift list, a running total, and one small next step for this week.
 
-Save the note it writes in your phone's notes app. Each time you come back, paste it in
-first and say where you've got to. When the season's over, ask for a short "next year"
-note: what worked and what didn't. Next December, you start ahead.
+Save the note it writes in the notes app on your phone or tablet. Each time you come
+back, paste it in first and say where you've got to. When the season's over, ask for a
+short "next year" note: what worked and what didn't. Next December, you start ahead.
 
 **Watch out for:** prices and stock change quickly this time of year. Check the store's
 own website before you buy.

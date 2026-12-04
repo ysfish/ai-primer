@@ -70,6 +70,7 @@ The assistant learns who you are and what you want.
   <dt>Habits</dt><dd>1 to 3</dd>
 </dl>
 
+- [Getting your first AI app](FIRST-APP.md), if you don't have one yet
 - [Help me help you](HELP-ME-HELP-YOU.md)
 - [The skill set](SKILL-SET.md), five skills for your assistant
 - [The ten habits](HABITS.md)
@@ -203,8 +204,8 @@ Start with the first three. Add the rest as they come up.
   [make me a plan](PROMPTS.md#2-make-me-a-plan) and
   [where we left off](PROMPTS.md#3-where-we-left-off).
 - **[Templates](templates/README.md):** a blank version of each note, ready to fill in.
-- **[Everyday examples](EXAMPLES.md):** two dozen situations, at home and at work, each
-  with its notes, rules and a first step.
+- **[Everyday examples](EXAMPLES.md):** two dozen situations, at home, at work and at
+  school, each with its notes, rules and a first step.
 
 </div>
 

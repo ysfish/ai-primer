@@ -52,7 +52,15 @@ Whenever something goes wrong, the fix becomes a rule in your notes, so the same
 doesn't come back. That's how the chaos turns into a symphony: not all at once, but one
 fixed note at a time.
 
-## See it in action
+## Try it yourself
+
+None of this needs GitHub or any technical skill. A notes app and the AI app you
+already use are enough. The quickest way in is to hand your assistant the walkthrough
+in [Let your assistant set you up](SET-ME-UP.md) and say "set me up". After that,
+[the skill set](SKILL-SET.md) puts the five moves into your assistant's hands, one
+skill at a time. The whole method fits on [one cheat sheet](CHEATSHEET.md), too.
+
+## For the curious: see it in action
 
 You don't have to take our word for any of this. This website is built with the
 Symphonic Method, in public, on GitHub. Its whole history is there to read. (GitHub is
@@ -83,11 +91,4 @@ where-we-left-off notes and the someday list. Those are kept in a private place,
 that's part of the method too. [Your notes are yours](YOUR-NOTES.md), and you decide
 who sees them.
 
-## Try it yourself
-
-None of this needs GitHub or any technical skill. A notes app and the AI app you
-already use are enough. The quickest way in is to hand your assistant the walkthrough
-in [Let your assistant set you up](SET-ME-UP.md) and say "set me up". After that,
-[the skill set](SKILL-SET.md) puts the five moves into your assistant's hands, one
-skill at a time. The whole method fits on [one cheat sheet](CHEATSHEET.md), too. Or read on: the
-next page explains each note, in the assistant's own words.
+Or read on: the next page explains each note, in the assistant's own words.

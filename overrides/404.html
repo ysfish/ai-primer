@@ -1,0 +1,19 @@
+{#- The page shown for an address that doesn't exist. Pages have moved as the guide
+    was tidied up, so it offers the main ways back in. The links start with "/",
+    because this page is shown at whatever address was asked for. -#}
+{% extends "main.html" %}
+{% block content %}
+  <h1>That page isn't here</h1>
+  <p>It may have moved when the guide was tidied up. Try one of these instead, or use
+    the search at the top of the page.</p>
+  <ul>
+    <li><a href="/">Home</a>: what the guide is, and a first note in ten minutes</li>
+    <li><a href="/SET-ME-UP/">Start here</a>: your assistant sets you up, one step at a
+      time</li>
+    <li><a href="/CHEATSHEET/">The cheat sheet</a>: the whole method on two pages</li>
+    <li><a href="/LONG-VERSION/">The long version</a>: every page, in reading order</li>
+  </ul>
+  <p>Followed a link here from somewhere else?
+    <a href="https://github.com/ysfish/ai-primer/issues">Let us know on GitHub</a>, and
+    we'll fix it.</p>
+{% endblock %}

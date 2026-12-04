@@ -2,8 +2,6 @@
 
 <p class="sfc-tagline">Turn notes into harmony.</p>
 
-> **Coda.** The cheat sheet, plain answers to common questions, and a last word.
-
 An AI assistant is a brilliant session player who has never heard your song. Hand it
 nothing and it hums a few bars and fakes it. Hand it the chart, **a few plain notes about
 you, your work and how you like things, kept in your own files**, and it plays like it
@@ -28,7 +26,8 @@ needs. [More in the overture](OVERTURE.md).
 - **Stay up to date on your app's privacy settings,** including whether your chats can
   be used to improve the AI.
 - **Connect only the apps you need.** Each one is a door.
-- **At work, use only approved tools,** and follow your company's AI policy.
+- **At work, use only approved tools,** and follow your company's AI policy. **At
+  school,** follow your school's rules on AI.
 - **When in doubt, leave it out.** You can add it later. You can't take it back.
 
 </div>

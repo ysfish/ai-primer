@@ -13,8 +13,9 @@ example has the same parts:
 - **Prompts to try.**
 - **Watch out for:** where to double-check.
 
-Nineteen are about everyday life, and [five are about work](#at-work). Copy whatever fits
-and change the rest. The people, places and prices are made up.
+Most are about everyday life, a few are [about work](#at-work), and two are [about
+school](#at-school). Copy whatever fits and change the rest. The people, places and
+prices are made up.
 
 Start with [a week with an assistant](#a-week-with-an-assistant) to see how it all fits
 together, or jump to the one closest to your own life. If nothing fits, there's a recipe
@@ -71,6 +72,15 @@ to [make your own](#make-your-own).
 - [Lesson plans](#22-lesson-plans-in-a-classroom)
 - [Meeting notes](#23-meeting-notes-and-follow-ups)
 - [A monthly report](#24-a-monthly-report)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">At school</span>
+
+- [Studying for a test](#25-studying-for-a-test)
+- [College applications](#26-college-applications)
 
 </div>
 
@@ -1046,6 +1056,82 @@ month, suggest what to highlight.
 
 **Watch out for:** numbers. Check every one against the original, and never paste in
 anything your workplace hasn't approved for the tool.
+
+## At school
+
+One rule first: follow your school's rules on AI, and your teacher's for each piece of
+work. Use it to understand and practice, and do the work yourself.
+
+## 25. Studying for a test
+
+**The situation:** a test is coming, the notes are a mess, and rereading them isn't
+sinking in.
+
+**Its home:** "`<Subject>` class" with the syllabus or topic list, your notes, test
+dates, and a list of what you keep getting wrong.
+
+**Rules worth adding:**
+
+- Follow my school's rules on AI. Help me learn it; don't do my work for me.
+- Quiz me one question at a time, and wait for my answer before you explain.
+- When I get something wrong, explain it a different way, then ask a similar question.
+- Keep a list of what I need to go over again.
+
+**Go ahead:** make practice questions, explain ideas, keep the "go over again" list.
+**Ask me first:** anything that would be handed in.
+
+**A plan in small steps:**
+
+1. **Tonight:** paste in the topic list and your notes, and ask what's missing. Check: a
+   short list of gaps to fill.
+2. **Each day until the test:** fifteen minutes of questions. Check: the "go over again"
+   list gets shorter.
+3. **The night before:** a short practice test on everything. Check: you can explain
+   each wrong answer in your own words.
+
+**Prompts to try:**
+
+> I have a `<subject>` test on `<date>` covering `<topics>`. Here are my notes:
+> `<paste>`. Don't give me a summary to memorize. Quiz me one question at a time, explain
+> what I get wrong in plain words, and keep a list of what I need to go over again.
+
+**Watch out for:** it can get facts wrong with confidence. Check anything surprising
+against your textbook or your teacher.
+
+## 26. College applications
+
+**The situation:** deadlines, forms, recommendation letters, and essays that have to
+sound like you.
+
+**Its home:** "College applications" with your list of colleges, each one's deadlines
+and requirements, who's writing your letters, and your essay drafts.
+
+**Rules worth adding:**
+
+- The essays are mine. Ask me questions and give feedback, but don't write them.
+- Check every deadline and requirement against the college's own website.
+- Use first names only, and keep my test scores and family money out of this chat.
+
+**Go ahead:** keep the deadline list, draft checklists, ask me questions for my essays.
+**Ask me first:** anything sent to a college, a teacher or a counselor.
+
+**A plan in small steps:**
+
+1. **Tonight:** list the colleges you're thinking about. Check: one list, in one note.
+2. **This week:** a deadline list, soonest first, with what each needs. Check: every
+   date checked on the college's own website.
+3. **Each essay:** brainstorm by answering its questions, write a draft yourself, then
+   ask for feedback. Check: the draft still sounds like you.
+
+**Prompts to try:**
+
+> I'm applying to college. Here's my list and what I know about each: `<paste>`. Make me
+> a list of every deadline and what each one needs, starting with the soonest. Then help
+> me brainstorm my essay by asking me questions. Give feedback on my drafts, but don't
+> write any of it for me.
+
+**Watch out for:** deadlines and requirements change every year, and it may know an old
+one. The college's own website has the final word.
 
 ## Make your own
 
