@@ -20,23 +20,48 @@ The services, hosts and numbers are made up. Copy what fits and change the rest.
 > Where production is involved, the agent reads exports, plans and dry runs, and a
 > person or the pipeline makes the change.
 
-**Contents:** [a week with an agent](#a-week-with-an-agent) ·
-**Sysadmin:** [1. On-call triage](#1-on-call-triage-and-the-write-up) ·
-[2. Runbook to playbook](#2-a-runbook-turned-into-a-playbook) ·
-[3. Terraform changes](#3-terraform-changes-and-drift) ·
-[4. A cluster upgrade](#4-getting-ready-for-a-cluster-upgrade) ·
-[5. Fleet hygiene](#5-fleet-hygiene-scripts) ·
-**Developer:** [6. A bug](#6-fixing-a-bug-from-an-issue) ·
-[7. A feature](#7-a-feature-in-small-pull-requests) ·
-[8. A new codebase](#8-finding-your-way-around-a-new-codebase) ·
-[9. A dependency upgrade](#9-a-major-dependency-upgrade) ·
-[10. A big migration](#10-a-large-mechanical-migration) ·
-**ML:** [11. A new dataset](#11-a-new-dataset) ·
-[12. Experiments](#12-running-and-comparing-experiments) ·
-[13. Notebook to pipeline](#13-a-notebook-turned-into-a-pipeline) ·
-[14. An LLM feature](#14-evaluating-an-llm-feature) ·
-[15. A run that goes wrong](#15-a-training-run-that-goes-wrong) ·
-[make your own](#make-your-own)
+New to coding agents? [A week with an agent](#a-week-with-an-agent) shows how it fits
+together. Nothing here fits your job? [Make your own](#make-your-own).
+
+<div class="sfc-cards" markdown>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Sysadmin</span>
+
+- [On-call triage](#1-on-call-triage-and-the-write-up)
+- [Runbook to playbook](#2-a-runbook-turned-into-a-playbook)
+- [Terraform changes](#3-terraform-changes-and-drift)
+- [A cluster upgrade](#4-getting-ready-for-a-cluster-upgrade)
+- [Fleet hygiene](#5-fleet-hygiene-scripts)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Developer</span>
+
+- [A bug](#6-fixing-a-bug-from-an-issue)
+- [A feature](#7-a-feature-in-small-pull-requests)
+- [A new codebase](#8-finding-your-way-around-a-new-codebase)
+- [A dependency upgrade](#9-a-major-dependency-upgrade)
+- [A big migration](#10-a-large-mechanical-migration)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">ML engineer</span>
+
+- [A new dataset](#11-a-new-dataset)
+- [Experiments](#12-running-and-comparing-experiments)
+- [Notebook to pipeline](#13-a-notebook-turned-into-a-pipeline)
+- [An LLM feature](#14-evaluating-an-llm-feature)
+- [A run that goes wrong](#15-a-training-run-that-goes-wrong)
+
+</div>
+
+</div>
 
 ## A week with an agent
 

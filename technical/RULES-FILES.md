@@ -11,16 +11,40 @@ how to scope rules to part of a repo, and what to leave out. Each one is short o
 purpose. Claude Code's own guidance is to keep each file under 200 lines, Codex CLI
 stops reading at 32 KiB by default, and the best ones are much shorter.
 
-**Contents:** [what goes in one](#what-goes-in-one) ·
-[1. You](#1-your-personal-file) ·
-[2. An infra repo](#2-an-infrastructure-repo) ·
-[3. A service](#3-a-service-or-app-repo) ·
-[4. An ML repo](#4-an-ml-repo) ·
-[5. A data pipeline](#5-a-data-pipeline-repo) ·
-[one file for several tools](#one-file-for-several-tools) ·
-[rules for part of a repo](#rules-for-part-of-a-repo) ·
-[what to leave out](#what-to-leave-out) ·
-[keeping it true](#keeping-it-true)
+<div class="sfc-cards" markdown>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Before you write one</span>
+
+- [What goes in one](#what-goes-in-one)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Five to borrow</span>
+
+- [Your personal file](#1-your-personal-file)
+- [An infrastructure repo](#2-an-infrastructure-repo)
+- [A service or app repo](#3-a-service-or-app-repo)
+- [An ML repo](#4-an-ml-repo)
+- [A data pipeline repo](#5-a-data-pipeline-repo)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Making it work</span>
+
+- [One file for several tools](#one-file-for-several-tools)
+- [Rules for part of a repo](#rules-for-part-of-a-repo)
+- [What to leave out](#what-to-leave-out)
+- [Keeping it true](#keeping-it-true)
+
+</div>
+
+</div>
 
 ## What goes in one
 

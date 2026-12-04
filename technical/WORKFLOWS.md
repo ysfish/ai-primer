@@ -9,17 +9,48 @@ Claude Code's (see [Last checked](README.md#last-checked) for when, and with whi
 version), and [Same Song, Different Band](HARNESSES.md) has the equivalents
 in Codex CLI, Copilot CLI, Cursor CLI and Antigravity CLI.
 
-**Contents:** [the loop](#the-loop) ·
-[plans that survive](#plans-that-survive) ·
-[keeping the context clean](#keeping-the-context-clean) ·
-[parallel work in worktrees](#parallel-work-in-worktrees) ·
-[subagents](#subagents) ·
-[skills for procedures you repeat](#skills-for-procedures-you-repeat) ·
-[headless runs](#headless-runs) ·
-[scheduled jobs](#scheduled-jobs) ·
-[infrastructure changes](#infrastructure-changes) ·
-[data and ML work](#data-and-ml-work) ·
-[dry-run scripts](#dry-run-scripts)
+<div class="sfc-cards" markdown>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Every session</span>
+
+- [The loop](#the-loop)
+- [Plans that survive](#plans-that-survive)
+- [Keeping the context clean](#keeping-the-context-clean)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Scaling up</span>
+
+- [Parallel work in worktrees](#parallel-work-in-worktrees)
+- [Subagents](#subagents)
+- [Skills for procedures you repeat](#skills-for-procedures-you-repeat)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Without you watching</span>
+
+- [Headless runs](#headless-runs)
+- [Scheduled jobs](#scheduled-jobs)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">By kind of work</span>
+
+- [Infrastructure changes](#infrastructure-changes)
+- [Data and ML work](#data-and-ml-work)
+- [Dry-run scripts](#dry-run-scripts)
+
+</div>
+
+</div>
 
 ## The loop
 

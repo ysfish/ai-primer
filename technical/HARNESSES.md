@@ -19,16 +19,47 @@ Copilot CLI**, **Cursor CLI** (the `agent` command) and **Antigravity CLI** (Goo
 `agy`, which replaced Gemini CLI for most users in 2026; [notes on Gemini
 CLI](#gemini-cli) are below). Another tool? Look for the same seven things in its docs.
 
-**Contents:** [rules files](#rules-files) ·
-[permissions](#permissions) ·
-[modes and the off switch](#modes-and-the-off-switch) ·
-[the sandbox](#the-sandbox) ·
-[hooks](#hooks) ·
-[headless runs and resuming](#headless-runs-and-resuming) ·
-[subagents, skills and MCP](#subagents-skills-and-mcp) ·
-[one repo, several tools](#one-repo-several-tools) ·
-[Gemini CLI](#gemini-cli) ·
-[where to check](#where-to-check)
+<div class="sfc-cards" markdown>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Setting up</span>
+
+- [Rules files](#rules-files)
+- [Permissions](#permissions)
+- [Modes and the off switch](#modes-and-the-off-switch)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Hard limits</span>
+
+- [The sandbox](#the-sandbox)
+- [Hooks](#hooks)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Going further</span>
+
+- [Headless runs and resuming](#headless-runs-and-resuming)
+- [Subagents, skills and MCP](#subagents-skills-and-mcp)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Mixing tools</span>
+
+- [One repo, several tools](#one-repo-several-tools)
+- [Gemini CLI](#gemini-cli)
+- [Where to check](#where-to-check)
+
+</div>
+
+</div>
 
 ## Rules files
 
