@@ -155,7 +155,12 @@ nav:
           - Start here: GITHUB.md
           - Working with Git: WORKING-WITH-GIT.md
           - Scripts and automation: AUTOMATION.md
-          - For robots and nerds: ROBOTS-AND-NERDS.md
+          - For robots and nerds:
+              - Start here: ROBOTS-AND-NERDS.md
+              - Addresses for assistants: nerds/ADDRESSES.md
+              - Install the skill set: nerds/SKILLS.md
+              - Terminal one-liners: nerds/TERMINAL.md
+              - Set me up by hand: nerds/BY-HAND.md
       - Technical edition:
           - Start here: technical/README.md
           - Same Song, Different Band: technical/HARNESSES.md
