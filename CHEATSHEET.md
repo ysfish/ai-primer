@@ -80,17 +80,17 @@ have to write them yourself: [Help me help you](HELP-ME-HELP-YOU.md) shows how.
 
 | Note | What's in it |
 |------|--------------|
-| `about-me.md` | **About me.** Who you are, your people, your limits on money and time. One note for every subject. |
-| `how-i-like-to-work.md` | **How I like to work.** Your rules for one subject: what it may do on its own, and what waits for you. |
-| `whats-in-here.md` | **What's in here.** One line per document in that subject's home. |
-| `what-we-decided.md` | **What we decided.** Each decision, with the date and the reason. |
-| `where-we-left-off.md` | **Where we left off.** What you're doing, where it stands, one next step. Ask for it every time you stop. |
+| **About me** | Who you are, your people, your limits on money and time. One note for every subject. |
+| **How I like to work** | Your rules for one subject: what it may do on its own, and what waits for you. |
+| **What's in here** | One line per document in that subject's home. |
+| **What we decided** | Each decision, with the date and the reason. |
+| **Where we left off** | What you're doing, where it stands, one next step. Ask for it every time you stop. |
 
 </div>
 
 ## The ten habits
 
-From [The Rudiments](HABITS.md), where each one has an example to copy.
+From [the ten habits](HABITS.md), where each one has an example to copy.
 
 <div class="sfc-two-col" markdown>
 

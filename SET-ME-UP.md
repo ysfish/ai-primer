@@ -60,12 +60,15 @@ setting for code execution and file creation needs to be on. In other apps, look
 Once you're set up, [the skill set](SKILL-SET.md) has four more skills for everyday use:
 starting a new subject, leaving a handoff, a sound check, and tidying your notes.
 
-**Using a coding agent, or want to build the skill yourself?**
-[Set me up, the technical way](SET-ME-UP-TECHNICAL.md) has the files and steps.
+*Using a coding agent? [Set me up, the technical way](SET-ME-UP-TECHNICAL.md) has the files
+and steps.*
 
 ## The walkthrough
 
-This is what the button copies, if you'd like to read it first. You don't need to.
+This is what the button copies. You don't need to read it, but it's here if you'd like to.
+
+<details class="walkthrough-details" markdown>
+<summary>Show me what I'm pasting</summary>
 
 <div class="walkthrough-text" markdown>
 
@@ -76,3 +79,5 @@ This is what the button copies, if you'd like to read it first. You don't need t
 </div>
 
 <a class="md-button md-button--primary walkthrough-copy" href="https://raw.githubusercontent.com/ysfish/ai-primer/main/setup/WALKTHROUGH.md">Copy the walkthrough</a>
+
+</details>
