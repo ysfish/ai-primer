@@ -9,10 +9,10 @@ Symphonic Method. Think of the assistant as a gifted session player. It can play
 anything, but it has never heard your song, and it forgets every rehearsal as soon as it
 ends. The method is how you write the song down, so it can play its part anyway.
 
-There are five moves, and you repeat them as you work. Each pass tightens the music a
-little more.
+It's an easy loop: write it down, take a small step, check it, decide, and leave a note
+for next time. You repeat it as you work, and each pass tightens the music a little more.
 
-## The five moves
+## How it goes
 
 ### 1. Write the chart
 

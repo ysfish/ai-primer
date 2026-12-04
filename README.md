@@ -9,7 +9,9 @@ write them, you keep them on your phone, and you paste one in when you want help
 the whole idea, and it's an easy method: [the Symphonic Method](METHOD.md).
 
 **One rule first:** never type in passwords, ID numbers, or card or bank numbers.
-[Your notes, your call](OVERTURE.md) has the rest of the privacy basics.
+[Your notes, your call](OVERTURE.md) has the rest of the privacy basics, and
+[is what I type private?](FAQ.md#is-what-i-type-private) answers the first question most
+people ask.
 
 ## Try it in ten minutes
 

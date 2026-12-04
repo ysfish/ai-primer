@@ -6,7 +6,7 @@ working in this folder doesn't mistake them for real instructions. Drop the `.ex
 when you copy them.
 
 For the habits in action, see [Everyday examples](../EXAMPLES.md). For finished rules notes to
-borrow, see [Cover Songs](../SAMPLE-RULES.md).
+borrow, see [rules notes to borrow](../SAMPLE-RULES.md).
 
 ## For everyone
 

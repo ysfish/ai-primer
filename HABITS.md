@@ -115,7 +115,7 @@ is a pretty good description of how you like to work. Keep it to about a page, a
 few months read it through and cross out anything that no longer matters. There's a
 blank starting point in [templates/INSTRUCTIONS.example.md](templates/INSTRUCTIONS.example.md),
 and ten finished ones to borrow, from a student to a doctor, in
-[Cover Songs](SAMPLE-RULES.md).
+[rules notes to borrow](SAMPLE-RULES.md).
 
 **One note about you, too.** A rules note covers one subject. Some things are true in
 every subject: who you are, the people you'll mention, your budget, how much time you
