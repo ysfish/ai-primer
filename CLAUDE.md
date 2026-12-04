@@ -17,7 +17,7 @@ every change made here.
   `setup/WALKTHROUGH.md`), rebuild the downloads with `python3 skills/make_zips.py`;
   a check on each pull request fails if they're out of date.
 - The site is simple up front: the menu shows Home, Start here (`SET-ME-UP.md`), the
-  cheat sheet and In season (`SEASONAL.md`), and everything else sits behind **The long
+  cheat sheet and the seasonal page (`SEASONAL.md`, now "Holiday special"), and everything else sits behind **The long
   version** (`LONG-VERSION.md`), like the technical edition sits backstage. Keep the home
   page short; new material goes behind the door unless a beginner needs it on day one.
 - The reading order is `nav:` and the cards on `LONG-VERSION.md`. When a page

@@ -30,14 +30,19 @@
   {#- The share card: the picture and words apps show when someone pastes a link.
       Pages in technical/ get the technical edition's card, and the Method page gets the
       Symphonic Method's (symphonicmethod.com and thesymphonicmethod.com redirect
-      there, so links to those show it too). The images are made from
+      there, so links to those show it too). The seasonal page (SEASONAL.md) gets this
+      season's card: right now, the holiday special's. The images are made from
       the brand's cover art; their address has to be the full one, so it's built from
       site_url in mkdocs.yml. -#}
   {%- set technical = page and page.url and page.url[:10] == "technical/" %}
   {%- set method = page and page.url and page.url in ["METHOD/", "METHOD.html"] %}
+  {%- set seasonal = page and page.url and page.url in ["SEASONAL/", "SEASONAL.html"] %}
   {%- if technical %}
     {%- set card = "social-card-technical.png" %}
     {%- set card_alt = "Symphony From Chaos, technical edition" %}
+  {%- elif seasonal %}
+    {%- set card = "social-card-holiday.png" %}
+    {%- set card_alt = "The holiday special: Santa's newest helper. A tree hung with notes for lights, under a brass star" %}
   {%- elif method %}
     {%- set card = "social-card-method.png" %}
     {%- set card_alt = "The Symphonic Method: turn notes into harmony" %}
@@ -56,6 +61,8 @@
   {%- if method %}
     {%- set share_title = "The Symphonic Method · " ~ config.site_name %}
     {%- set share_description = "Turn notes into harmony. An easy method for turning a messy life into notes any AI assistant can work from." %}
+  {%- elif seasonal %}
+    {%- set share_description = "Santa's newest helper: how a few plain notes and any AI assistant get Santa through December, and a prompt to start your own holidays." %}
   {%- elif technical %}
     {%- set share_description = "The technical edition: rules files, guardrails, workflows and checks for people who work with coding agents, in whichever tool you use." %}
   {%- else %}

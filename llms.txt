@@ -41,7 +41,7 @@ If a person asks you to set them up with these notes, the walkthrough is written
 - [Templates](https://symphonyfromchaos.com/templates/README.md): how to use the fill-in-the-blank notes
 - [Getting better at it](https://symphonyfromchaos.com/GETTING-BETTER.md): asking well, checking its work, and what to do when things go sideways
 - [Your notes, not their data](https://symphonyfromchaos.com/YOUR-NOTES.md): the longer read on privacy
-- [In season](https://symphonyfromchaos.com/SEASONAL.md): this season's example, with a prompt to copy (right now, the holidays, with Santa's notes)
+- [The holiday special](https://symphonyfromchaos.com/SEASONAL.md): this season's example, with a prompt to copy (right now, the holidays, with Santa's notes)
 - [Common questions](https://symphonyfromchaos.com/FAQ.md)
 - [Afterword](https://symphonyfromchaos.com/AFTERWORD.md)
 

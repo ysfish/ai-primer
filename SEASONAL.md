@@ -1,4 +1,4 @@
-# In season: the holidays
+# The holiday special
 
 *Santa's newest helper.*
 
