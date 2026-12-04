@@ -1,9 +1,14 @@
 # For robots and nerds
 
+<p class="github-only"><strong>Reading this on GitHub?</strong> The boxes on this page
+are filled in when the website is built, so here they look empty. The files are in
+<a href="https://github.com/ysfish/ai-primer/tree/main/setup">the setup folder</a>.</p>
+
 Every way into this guide that doesn't involve a mouse: addresses to hand an AI
-assistant, commands to install the skill set, files to download, and one-liners for a
-terminal (the text window where you type commands). If you'd rather click, the
-[Start here](SET-ME-UP.md) page does the same job with buttons.
+assistant, commands to install the skill set, files to download, one-liners for a
+terminal (the text window where you type commands), and the set-me-up walkthrough built
+by hand. If you'd rather click, the [Start here](SET-ME-UP.md) page does the same job
+with buttons.
 
 ## Hand an assistant an address
 
@@ -90,16 +95,53 @@ The whole guide, every page and its history:
 git clone https://github.com/ysfish/ai-primer.git
 ```
 
-## Set up a coding agent by hand
+## Set me up, the hand-built way
 
-The short version of [Set me up, the technical way](SET-ME-UP-TECHNICAL.md#with-a-coding-agent):
+Two more ways to run the [set-me-up walkthrough](SET-ME-UP.md): build the skill folder
+yourself, or open a coding agent in a folder that holds it. Both start the same way:
+copy the walkthrough from [the bottom of that page](SET-ME-UP.md#the-walkthrough), or
+fetch it with the `curl` line above, and save it as `WALKTHROUGH.md`.
+
+### Build the skill yourself
+
+A skill is a folder of instructions an assistant follows when a job comes up. The
+[ready-made zip](assets/downloads/skills/set-me-up.zip) is this folder, already zipped.
+To build it by hand:
+
+1. Make a folder called `set-me-up`.
+2. Save the walkthrough in it as `WALKTHROUGH.md`.
+3. Save the text below in it as `SKILL.md`.
+4. Zip the folder itself, so `set-me-up/` is at the top of the zip, and upload it where
+   your app keeps skills.
+
+<div class="walkthrough-text" markdown>
+
+```markdown
+--8<-- "setup/SKILL.md"
+```
+
+</div>
+
+### With a coding agent
+
+Coding agents such as Claude Code, Codex and Cursor read an instructions file in the
+folder they open.
 
 1. Make an empty folder.
 2. Save the walkthrough in it as `WALKTHROUGH.md`.
-3. Save [setup/AGENTS.md](https://github.com/ysfish/ai-primer/blob/main/setup/AGENTS.md)
-   in it as `AGENTS.md`. Claude Code reads `CLAUDE.md` instead, so save a second copy
-   under that name.
+3. Save the text below in it as `AGENTS.md`. Claude Code reads `CLAUDE.md` instead, so
+   save a second copy under that name.
 4. Open the agent in that folder and say "set me up".
+
+<div class="walkthrough-text" markdown>
+
+```markdown
+--8<-- "setup/AGENTS.md"
+```
+
+</div>
+
+In Claude Code, the plugin above installs set me up along with the rest of the set.
 
 ## What to say once they're in
 
