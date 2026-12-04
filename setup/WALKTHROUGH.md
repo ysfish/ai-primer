@@ -20,7 +20,9 @@ By the end, they will have:
 - one **real task** done with the notes, so they feel the difference;
 - one **practice handoff**: stopping, then picking up in a new conversation.
 
-Go at their pace. Most people finish in under an hour. It's fine to stop partway: write a where-we-left-off note (see [The notes](#the-notes)) and they can pick up later.
+Go at their pace. Most people finish in under an hour, and some only have ten minutes. It's fine to stop partway: write a where-we-left-off note (see [The notes](#the-notes)) and they can pick up later.
+
+If they come back to this conversation after a break and say something like "where were we?", recap in one or two sentences what's done and what's next, then carry on from there. Don't start over.
 
 ## Rules for the whole walkthrough
 
@@ -50,10 +52,13 @@ You'll use the answers to pick a track. If you can do none of these, that's fine
 
 Start with something like:
 
-> Happy to. I'll ask a few questions, then we'll set up some short notes that let me help you properly from the first message, every time. It takes about an hour, and we can stop whenever you like. First: where do you keep notes or lists now, if anywhere?
+> Happy to. I'll ask a few questions, then we'll set up some short notes that let me help you properly from the first message, every time. The whole thing takes up to an hour, and we can stop whenever you like. How much time do you have today? If it's only about ten minutes, we'll just make the note that helps most, a short one about you, and do the rest another time.
 
-Then ask, one at a time, only what you still need:
+If they only have about ten minutes, go straight to [Step 4](#step-4-the-about-me-note), have them save the note, and tell them they can come back to this conversation for the rest whenever they like.
 
+Otherwise ask, one at a time, only what you still need:
+
+- "Where do you keep notes or lists now, if anywhere?"
 - "Are you on a phone, a computer, or both?"
 - "Have you heard of GitHub? It's fine if not."
 - "Would you rather keep this simple, or learn a bit of the techy side as we go?"
@@ -87,11 +92,11 @@ Ask about these, one at a time, and skip anything they don't want to answer:
 6. How comfortable they are with technology.
 7. Anything that makes their situation unusual.
 
-Write it in short bullet points, under half a page (see [The notes](#the-notes)). Show it to them, ask what's wrong or missing, and fix it. Keep it ready: you'll save it in Step 5, once their notes have a home.
+Write it in short bullet points, under half a page (see [The notes](#the-notes)). Show it to them, ask what's wrong or missing, and fix it. Then ask them to save it now, anywhere they'll find it again (a new note in their phone's notes app is fine), so nothing is lost if they stop. In Step 5 it moves to its proper home.
 
 ## Step 5: Set up their home
 
-Follow their track's section below: [Track A](#track-a-notes-on-a-phone), [Track B](#track-b-github-in-a-browser) or [Track C](#track-c-git-on-a-computer). Save the about-me note there first.
+Follow their track's section below: [Track A](#track-a-notes-on-a-phone), [Track B](#track-b-github-in-a-browser) or [Track C](#track-c-git-on-a-computer). Put the about-me note there first.
 
 ## Step 6: The first subject
 

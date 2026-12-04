@@ -10,7 +10,7 @@ the [guide](README.md).
 - [Do I have to pay for it?](#do-i-have-to-pay-for-it)
 - [Is there an age limit?](#is-there-an-age-limit)
 - [I'm not technical. Can I break something?](#im-not-technical-can-i-break-something)
-- [Can I talk to it instead of typing?](#can-i-talk-to-it-instead-of-typing)
+- [Can I talk to it, or use it hands-free?](#can-i-talk-to-it-or-use-it-hands-free)
 - [Can it read a photo of a letter or a form?](#can-it-read-a-photo-of-a-letter-or-a-form)
 - [Does this work with free, smaller or offline assistants?](#does-this-work-with-free-smaller-or-offline-assistants)
 - [What if I switch apps?](#what-if-i-switch-apps)
@@ -62,11 +62,23 @@ accounts. The only time to be careful is if you connect it to other apps that ca
 like your email or a payment app. That's what the "ask me first" list in
 [habit 3](HABITS.md#3-could-you-please-not) is for.
 
-### Can I talk to it instead of typing?
+### Can I talk to it, or use it hands-free?
 
-Yes. Most AI apps on a phone have a microphone button, and many can talk back. It's a
-good way to think out loud ("I need to plan my mother's birthday dinner, help me think
-it through") and then ask for a tidy written version at the end.
+Yes. Most AI apps on a phone have a microphone button, and many have a voice mode that
+talks back. It's a good way to think out loud ("I need to plan my mother's birthday
+dinner, help me think it through") and then ask for a tidy written version at the end.
+
+You can even write your first note by voice. Start the voice mode and say:
+
+> Interview me, one question at a time, for a short "about me" note. First names only,
+> and don't ask for passwords, account numbers or ID numbers. When we're done, write the
+> note out so I can save it.
+
+**If you drive:** set things up while you're parked. Open the app, start the chat and
+paste in your notes before you set off. On the road, use voice only, the way you'd take
+a phone call, and never type, read or look at the screen while you're moving. Follow the
+phone rules you already drive by, including your employer's if you drive for work.
+Anything that needs a look can wait for the next stop.
 
 ### Can it read a photo of a letter or a form?
 

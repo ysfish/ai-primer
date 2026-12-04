@@ -204,8 +204,8 @@ Start with the first three. Add the rest as they come up.
   [make me a plan](PROMPTS.md#2-make-me-a-plan) and
   [where we left off](PROMPTS.md#3-where-we-left-off).
 - **[Templates](templates/README.md):** a blank version of each note, ready to fill in.
-- **[Everyday examples](EXAMPLES.md):** two dozen situations, at home, at work and at
-  school, each with its notes, rules and a first step.
+- **[Everyday examples](EXAMPLES.md):** two dozen situations, at home, at work, at
+  school and on the move, each with its notes, rules and a first step.
 
 </div>
 

@@ -66,7 +66,7 @@ Copy one, fill in the parts in angle brackets, and paste it into your AI app.
 > do, the people I'll mention most, what I'm working on now, my limits on money, time
 > and energy, and how I like information given to me. Don't ask for passwords, account
 > numbers or ID numbers. Use first names only, leave out my last name, my home address
-> and my school's name, and tell me if I share something else that doesn't need to be
+> and any school's name, and tell me if I share something else that doesn't need to be
 > in it. Then write it in short bullet points, under half a page.
 
 ## 11. Tell me what's wrong with it

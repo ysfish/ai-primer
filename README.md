@@ -23,7 +23,7 @@ about you.
 > do, the people I'll mention most, what I'm working on now, my limits on money, time
 > and energy, and how I like information given to me. Don't ask for passwords, account
 > numbers or ID numbers. Use first names only, leave out my last name, my home address
-> and my school's name, and tell me if I share something else that doesn't need to be
+> and any school's name, and tell me if I share something else that doesn't need to be
 > in it. Then write it in short bullet points, under half a page.
 
 Save the note it writes in the notes app on your phone or tablet. Next time you ask for
@@ -33,6 +33,9 @@ optional.
 
 **Don't have an AI app yet?** [Getting your first AI app](FIRST-APP.md) helps you pick
 one, for free.
+
+**Driving, or hands full?** You can do this by talking instead of typing.
+[Here's how, and how to stay safe at the wheel](FAQ.md#can-i-talk-to-it-or-use-it-hands-free).
 
 ## Three ways in
 
