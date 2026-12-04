@@ -5,15 +5,39 @@ it is or not. This page is how to tell: evidence over claims, tests first, what 
 for in an agent's diff, checking what it says about libraries, infra and data, and a
 small eval harness for the prompts and workflows you rely on.
 
-**Contents:** [evidence, not claims](#evidence-not-claims) ·
-[one command for every check](#one-command-for-every-check) ·
-[tests first](#tests-first) ·
-[reviewing an agent's diff](#reviewing-an-agents-diff) ·
-[libraries and APIs](#libraries-and-apis) ·
-[infrastructure](#infrastructure) ·
-[data and ML](#data-and-ml) ·
-[evals](#evals) ·
-[a small eval harness](#a-small-eval-harness)
+<div class="sfc-cards" markdown>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">The habit</span>
+
+- [Evidence, not claims](#evidence-not-claims)
+- [One command for every check](#one-command-for-every-check)
+- [Tests first](#tests-first)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Checking the work</span>
+
+- [Reviewing an agent's diff](#reviewing-an-agents-diff)
+- [Libraries and APIs](#libraries-and-apis)
+- [Infrastructure](#infrastructure)
+- [Data and ML](#data-and-ml)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Evals</span>
+
+- [Evals](#evals)
+- [A small eval harness](#a-small-eval-harness)
+
+</div>
+
+</div>
 
 ## Evidence, not claims
 

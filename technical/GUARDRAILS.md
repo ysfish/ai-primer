@@ -9,17 +9,48 @@ because a real file teaches more than a description of one; each section says so
 CLI, Cursor CLI and Antigravity CLI. When the Claude Code facts were checked, and with
 which version, is in the [Last checked](README.md#last-checked) table.
 
-**Contents:** [the layers](#the-layers) ·
-[permission rules](#permission-rules) ·
-[a starter settings file](#a-starter-settings-file) ·
-[permission modes](#permission-modes) ·
-[the sandbox](#the-sandbox) ·
-[hooks](#hooks) ·
-[credentials](#credentials) ·
-[MCP servers and other tools](#mcp-servers-and-other-tools) ·
-[prompt injection](#prompt-injection) ·
-[the server side](#the-server-side) ·
-[in other tools](#in-other-tools)
+<div class="sfc-cards" markdown>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Permissions</span>
+
+- [The layers](#the-layers)
+- [Permission rules](#permission-rules)
+- [A starter settings file](#a-starter-settings-file)
+- [Permission modes](#permission-modes)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Hard limits</span>
+
+- [The sandbox](#the-sandbox)
+- [Hooks](#hooks)
+- [Credentials](#credentials)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">What comes in</span>
+
+- [MCP servers and other tools](#mcp-servers-and-other-tools)
+- [Prompt injection](#prompt-injection)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Beyond your laptop</span>
+
+- [The server side](#the-server-side)
+- [In other tools](#in-other-tools)
+
+</div>
+
+</div>
 
 ## The layers
 

@@ -37,12 +37,29 @@ Anything we couldn't confirm says so.
 | [Cheat sheet](CHEATSHEET.md) | The whole thing on one page |
 | [Templates](templates/README.md) | A rules file, plan, runbook, eval, handoff note and decision record to copy |
 
-**Contents:** [last checked](#last-checked) ·
-[the mental model](#the-mental-model) ·
-[ten practices](#ten-practices) ·
-[your first week](#your-first-week) ·
-[prompts to copy](#prompts-to-copy) ·
-[where to go next](#where-to-go-next)
+<div class="sfc-cards" markdown>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Before you start</span>
+
+- [Last checked](#last-checked)
+- [The mental model](#the-mental-model)
+- [Ten practices](#ten-practices)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Getting going</span>
+
+- [Your first week](#your-first-week)
+- [Prompts to copy](#prompts-to-copy)
+- [Where to go next](#where-to-go-next)
+
+</div>
+
+</div>
 
 ## Last checked
 
