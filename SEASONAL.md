@@ -29,12 +29,12 @@ it's a busy month.
 **How I like to work.** You can keep the lists, draft the schedule and write thank-you
 notes for the cookies. Ask me first before you order anything or change the route.
 
-**What we decided.** November 2: Rudolph leads again, because fog is forecast.
-November 20: carrots for the reindeer, not apples, because apples slowed them down last
+**What we decided.** December 3: Rudolph leads again, because fog is forecast.
+December 5: carrots for the reindeer, not apples, because apples slowed them down last
 year.
 
 **Where we left off.** Toys: almost all wrapped. Sleigh: new runners on, not tested yet.
-Next step: a test flight on the 20th.
+Next step: a test flight on December 20.
 
 **And one list that never goes in:** naughty or nice. That's other people's private
 business, so it stays with Santa. Even Santa follows
