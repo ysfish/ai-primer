@@ -16,6 +16,9 @@ copy, and it's the part that helps most. Come back here when you'd like the rest
 **Don't have an AI app yet?** [Getting your first AI app](FIRST-APP.md) helps you pick
 one and get started.
 
+**Rather talk than type?** Most of it works by voice.
+[Here's how, and what to do if you're driving](FAQ.md#can-i-talk-to-it-or-use-it-hands-free).
+
 <a class="md-button md-button--primary walkthrough-copy" href="https://raw.githubusercontent.com/ysfish/ai-primer/main/setup/WALKTHROUGH.md">Copy the walkthrough</a>
 
 ## Three steps
@@ -44,6 +47,9 @@ shows you how to pick up where you left off next time.
 You can do it all in one sitting or a bit at a time, and stop whenever you like. It
 asks before it makes or changes anything, and it never asks for a password. Making
 accounts and typing passwords always stay with you.
+
+**Interrupted?** Open the same chat later and say "Where were we?" It picks up from
+there. You save each note as soon as it's written, so nothing is lost if you stop.
 
 ## If something doesn't work
 

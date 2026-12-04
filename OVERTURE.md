@@ -23,6 +23,10 @@ delete it.
 3. **At work, use only approved tools, and follow your company's AI policy.** When in
    doubt, use stand-ins like "Client X".
 
+**Kids get the same care, and a bit more.** First names or ages are enough. Leave out
+school and team names, and don't share photos of their faces. A health detail like an
+allergy goes in only when the job needs it, such as the snack list for the team.
+
 ## Where your notes live
 
 On your phone, in a notes app, or in your own folder: somewhere you own, not inside one

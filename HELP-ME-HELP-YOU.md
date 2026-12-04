@@ -245,7 +245,7 @@ with your own words, and leave out the brackets.)
 > and what I do, the people I'll mention most, what I'm working on or toward right now,
 > my limits on money, time and energy, how I like information given to me, and anything
 > that makes my situation unusual. Don't ask for passwords, account numbers or ID
-> numbers. Use first names only, leave out my last name, my home address and my
+> numbers. Use first names only, leave out my last name, my home address and any
 > school's name, and tell me if I share something else that doesn't need to be in it.
 > When we're done, write the note in short bullet points, under half a page.
 

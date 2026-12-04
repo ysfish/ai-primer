@@ -75,6 +75,15 @@ shows how it fits together.
 
 </div>
 
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">On the move</span>
+
+- [Kids' activities](#27-kids-activities-and-carpools)
+- [Life on the road](#28-life-on-the-road)
+
+</div>
+
 </div>
 
 ## 1. Life admin: bills, renewals and paperwork
@@ -374,6 +383,35 @@ Deadlines, forms, recommendation letters, and essays that have to sound like you
 > write any of it for me.
 
 [See the full version](EXAMPLES-FULL.md#26-college-applications)
+
+## On the move
+
+For weeks spent in the car or the cab: kids' practices and games, or long days on the
+road. Set things up while you're parked, never while you drive.
+
+## 27. Kids' activities and carpools
+
+Practices, games, a carpool, the snack list and a group chat that never stops, for every
+kid, every season.
+
+> Here are this season's schedules: `<paste each team's or club's schedule>`. Put them in
+> one list by day, flag any clashes with each other or with `<our regular commitments>`,
+> and suggest a fair carpool rotation for `<the families, by first name>`. Then draft a
+> short message to the group chat with the rotation.
+
+[See the full version](EXAMPLES-FULL.md#27-kids-activities-and-carpools)
+
+## 28. Life on the road
+
+Long days in the cab, receipts in the door pocket, a truck to keep serviced, and home time
+to plan around the work.
+
+> I drive for a living. Here are this week's receipts and notes: `<paste, or attach
+> photos with card numbers covered>`. Sort them into a simple log by date: fuel, meals,
+> repairs, tolls, parking and other. Flag anything that looks missing or doubled. Don't
+> tell me what I can deduct; list my questions for my tax preparer instead.
+
+[See the full version](EXAMPLES-FULL.md#28-life-on-the-road)
 
 ## Make your own
 

@@ -84,6 +84,15 @@ to [make your own](#make-your-own).
 
 </div>
 
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">On the move</span>
+
+- [Kids' activities](#27-kids-activities-and-carpools)
+- [Life on the road](#28-life-on-the-road)
+
+</div>
+
 </div>
 
 ## A week with an assistant
@@ -1132,6 +1141,93 @@ and requirements, who's writing your letters, and your essay drafts.
 
 **Watch out for:** deadlines and requirements change every year, and it may know an old
 one. The college's own website has the final word.
+
+## On the move
+
+For weeks spent in the car or the cab. One rule first: set things up while you're parked.
+On the road, talk to it hands-free or not at all, and follow the phone rules you already
+drive by.
+
+## 27. Kids' activities and carpools
+
+**The situation:** two or three kids, each with practices, games and a group chat, plus a
+carpool to keep fair and a snack list nobody remembers.
+
+**Its home:** one note per season, with each kid's schedule, the carpool rotation, the
+families in it by first name, and the messages you send every week.
+
+**Rules worth adding:**
+
+- Kids by first name or age. No school or team names, no addresses, and no photos of
+  their faces.
+- A health detail, like an allergy, only where the job needs it, such as the snack list.
+- Show me the clashes before you show me a plan.
+
+**Go ahead:** merge the schedules, spot clashes, draft the rotation and reminders.
+**Ask me first:** sending anything to the group, changing who drives.
+
+**A plan in small steps:**
+
+1. **Tonight:** paste in each schedule as you have it, even photos of the paper ones.
+   Check: one list, by day.
+2. **Before the first game:** ask for a carpool rotation and a message to the other
+   families. Check: sent by you, after you've read it.
+3. **Each Sunday:** paste in anything that changed and ask what the week looks like.
+   Check: no surprises on Thursday.
+
+**Prompts to try:**
+
+> Here are this season's schedules: `<paste each team's or club's schedule>`. Put them in
+> one list by day, flag any clashes with each other or with `<our regular commitments>`,
+> and suggest a fair carpool rotation for `<the families, by first name>`. Then draft a
+> short message to the group chat with the rotation.
+
+> Here's what changed this week: `<paste>`. Update the list, tell me who drives each day,
+> and draft a two-line reminder for the group chat.
+
+**Watch out for:** other families' details. Use first names, keep phone numbers and
+addresses out, and ask before you name anyone else's kid in a shared message.
+
+## 28. Life on the road
+
+**The situation:** you spend the week on the road. Receipts pile up, the truck needs its
+service on time, and home time has to be planned around the work.
+
+**Its home:** one note for the truck and one for the paperwork: the service schedule and
+what was done, a running receipts log by week, and the dates you want to be home.
+
+**Rules worth adding:**
+
+- When I'm talking to you by voice, keep answers short, and never give me anything I'd
+  need to look at the screen for.
+- Card numbers, account numbers and license numbers stay out. I cover them on photos.
+- No tax or legal advice. Turn my questions into a list for my tax preparer.
+- If I drive for a company, its rules on AI and phones come first.
+
+**Go ahead:** sort receipts, keep the logs, remind me what's due, draft messages home.
+**Ask me first:** sending anything to a customer, a broker or my company.
+
+**A plan in small steps:**
+
+1. **Next time you're parked:** photograph this week's receipts, card numbers covered,
+   and ask for a log. Check: one table, by date and type.
+2. **At the end of each week:** paste the week in and ask what looks missing. Check: a
+   log your tax preparer can read.
+3. **Before each service:** ask what's due, from the maintenance note. Check: nothing
+   late.
+
+**Prompts to try:**
+
+> I drive for a living. Here are this week's receipts and notes: `<paste, or attach
+> photos with card numbers covered>`. Sort them into a simple log by date: fuel, meals,
+> repairs, tolls, parking and other. Flag anything that looks missing or doubled. Don't
+> tell me what I can deduct; list my questions for my tax preparer instead.
+
+> Here's my maintenance note: `<paste>`. The truck has `<miles>` miles on it today.
+> What's due in the next `<number>` miles, and what should I ask the shop?
+
+**Watch out for:** the numbers. A misread receipt is easy to miss, so check the totals
+against the paper before they go to anyone.
 
 ## Make your own
 
