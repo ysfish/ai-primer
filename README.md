@@ -26,6 +26,9 @@ about you.
 > and any school's name, and tell me if I share something else that doesn't need to be
 > in it. Then write it in short bullet points, under half a page.
 
+**New to copy and paste?** On a phone, press and hold in the message box, then tap
+Paste. On a computer, click in the message box and press Ctrl+V (Cmd+V on a Mac).
+
 Save the note it writes in the notes app on your phone or tablet. Next time you ask for
 help, paste the note in first. That stops you explaining your family, your budget and
 your week all over again. That one note is the whole trick. Everything else here is

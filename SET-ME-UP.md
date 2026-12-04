@@ -19,7 +19,10 @@ one and get started.
 **Rather talk than type?** Most of it works by voice.
 [Here's how, and what to do if you're driving](FAQ.md#can-i-talk-to-it-or-use-it-hands-free).
 
-<a class="md-button md-button--primary walkthrough-copy" href="https://raw.githubusercontent.com/ysfish/ai-primer/main/setup/WALKTHROUGH.md">Copy the walkthrough</a>
+<a class="md-button md-button--primary walkthrough-copy" href="#the-walkthrough">Copy the walkthrough</a>
+
+**New to copy and paste?** On a phone, press and hold in the message box, then tap
+Paste. On a computer, click in the message box and press Ctrl+V (Cmd+V on a Mac).
 
 ## Three steps
 
@@ -53,16 +56,15 @@ there. You save each note as soon as it's written, so nothing is lost if you sto
 
 ## If something doesn't work
 
-- **The button does nothing on your phone.**
-  [Open the walkthrough as plain text](https://raw.githubusercontent.com/ysfish/ai-primer/main/setup/WALKTHROUGH.md),
-  select all of it, and copy it from there.
-- **Your app says the message is too long.** Try another app: most take long messages.
-  Or save the text as a file called `set-me-up.md` and attach the file instead. (If
-  you're not sure how, someone who set up your phone or computer can do it in a minute.)
+- **The button does nothing, or says it couldn't copy.**
+  <a class="walkthrough-select" href="#the-walkthrough">Show the walkthrough in a box</a>,
+  press **Select all**, and copy it from there.
+- **Your app says the message is too long.** Try another app: most take long
+  messages.
 
 ## Later, if you like
 
-Once you're set up, [the skill set](SKILL-SET.md) has set me up and four more helpers
+Once you're set up, [the skill set](SKILL-SET.md) has "set me up" and four more helpers
 you can add to some apps once, so you never have to paste them again. You can skip it.
 
 ## The walkthrough
@@ -80,6 +82,6 @@ This is what the button copies. You don't need to read it, but it's here if you'
 
 </div>
 
-<a class="md-button md-button--primary walkthrough-copy" href="https://raw.githubusercontent.com/ysfish/ai-primer/main/setup/WALKTHROUGH.md">Copy the walkthrough</a>
+<a class="md-button md-button--primary walkthrough-copy" href="#the-walkthrough">Copy the walkthrough</a>
 
 </details>

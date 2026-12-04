@@ -109,6 +109,14 @@
                    clip: rect(0 0 0 0); white-space: nowrap; }
     /* The "Copy the walkthrough" buttons on SET-ME-UP.md. */
     .md-typeset .walkthrough-copy { cursor: pointer; margin: 0.4em 0 0.8em; }
+    /* Where the browser can't copy: the walkthrough in a box, to select and copy by hand. */
+    .md-typeset .walkthrough-box { margin: 0.4em 0 1em; }
+    .md-typeset .walkthrough-box textarea {
+      display: block; box-sizing: border-box; width: 100%; height: 12em;
+      margin: 0.4em 0; padding: 0.5em; font: inherit; font-size: 0.75rem;
+      color: var(--md-default-fg-color); background: var(--md-default-bg-color);
+      border: 1px solid var(--md-default-fg-color--lighter); border-radius: 0.2em;
+    }
   </style>
 {% endblock %}
 
@@ -198,16 +206,15 @@
         el = el.nextElementSibling;
       }
       if (!code) return;
+      // textContent, because innerText is empty while the box is folded away.
+      var text = code.textContent;
       document.querySelectorAll(".walkthrough-copy").forEach(function (button) {
-        // On GitHub the button is a plain link to the walkthrough as text. On the
-        // website it copies instead. Where the browser can't copy, the click goes
-        // ahead as a plain link, so the reader still gets the text to copy by hand.
+        // On the website the button copies. Where the browser can't copy, it opens
+        // the walkthrough in a box under the button instead, to copy by hand.
         button.addEventListener("click", function (event) {
-          if (!canCopy()) return;
           event.preventDefault();
-          // textContent, because innerText is empty while the box is folded away.
-          copyText(code.textContent, function (ok) {
-            if (!ok) { window.location.href = button.href; return; }
+          copyText(text, function (ok) {
+            if (!ok) { showWalkthroughBox(button, text); return; }
             button.textContent = "Copied. Now paste it into a new conversation";
             setTimeout(function () {
               button.textContent = "Copy the walkthrough";
@@ -215,6 +222,48 @@
           });
         });
       });
+      // The help line's "show it in a box" link opens the same box under itself.
+      document.querySelectorAll(".walkthrough-select").forEach(function (link) {
+        link.addEventListener("click", function (event) {
+          event.preventDefault();
+          showWalkthroughBox(link, text);
+        });
+      });
+    }
+
+    // A box holding the walkthrough, with a "Select all" button, placed after the
+    // paragraph or list item that holds the given button. Works where copying from a
+    // script doesn't: the reader selects it and copies it the usual way.
+    function showWalkthroughBox(after, text) {
+      var holder = after.closest("p, li") || after;
+      var box = holder.nextElementSibling;
+      if (!box || !box.classList.contains("walkthrough-box")) {
+        box = document.createElement("div");
+        box.className = "walkthrough-box";
+        var note = document.createElement("p");
+        note.textContent = "Your browser didn't let this page copy it, so here it is. " +
+          "Press Select all, then copy it: on a phone, tap Copy in the menu that " +
+          "appears; on a computer, press Ctrl+C (Cmd+C on a Mac).";
+        var area = document.createElement("textarea");
+        area.readOnly = true;
+        area.value = text;
+        area.setAttribute("aria-label", "The walkthrough, to select and copy");
+        var select = document.createElement("button");
+        select.type = "button";
+        select.className = "md-button";
+        select.textContent = "Select all";
+        select.addEventListener("click", function () {
+          area.focus();
+          area.select();
+          area.setSelectionRange(0, area.value.length);  // phones need this one
+        });
+        box.appendChild(note);
+        box.appendChild(area);
+        box.appendChild(select);
+        holder.parentNode.insertBefore(box, holder.nextSibling);
+      }
+      box.scrollIntoView({ block: "nearest" });
+      box.querySelector("button").focus();
     }
 
     // Marks the sidebar's "Technical edition" section, so brand.css can set it apart:
