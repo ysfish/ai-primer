@@ -4,7 +4,7 @@
 > work from one session to the next, practiced on everyday jobs, with prompts and
 > templates to copy.
 
-These are the habits from the [primer](README.md) in action, at home and at work. Each
+These are the habits from the [guide](README.md) in action, at home and at work. Each
 example has the same parts:
 
 - **Its home:** what goes in it.

@@ -6,7 +6,7 @@
     <div class="sfc-edition-banner">
       <span class="sfc-edition-tag">Technical edition</span>
       <span>For people who work with coding agents, in whichever tool you use.
-        New here? <a href="{{ base_url }}/">The friendly primer starts here.</a></span>
+        New here? <a href="{{ base_url }}/">The friendly guide starts here.</a></span>
     </div>
   {%- endif %}{% endblock %}
 
@@ -275,7 +275,27 @@
       if (code) button.setAttribute("data-clipboard-text", code.textContent.replace(/\n$/, ""));
     }, true);
 
+    // Tables with three or more columns are too wide for a phone, so brand.css stacks
+    // each row into a small card there. Each cell gets its column's heading as a label
+    // (data-label), so a stacked cell still says what it is.
+    function labelTableCells() {
+      document.querySelectorAll(".md-content .md-typeset__table > table:not([class])")
+        .forEach(function (table) {
+          var heads = Array.from(table.querySelectorAll("thead th")).map(function (th) {
+            return th.innerText.replace(/\s+/g, " ").trim();
+          });
+          if (heads.length < 3) return;
+          table.setAttribute("data-stack", "");
+          table.querySelectorAll("tbody tr").forEach(function (row) {
+            Array.from(row.children).forEach(function (cell, i) {
+              if (heads[i]) cell.setAttribute("data-label", heads[i]);
+            });
+          });
+        });
+    }
+
     function addButtons() {
+      labelTableCells();
       markCodeIndents();
       addPromptButtons();
       addWalkthroughButtons();

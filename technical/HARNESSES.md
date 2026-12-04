@@ -8,7 +8,7 @@ tool spells those differently. This page is the translation table.
 A **harness** is the program around the model: the part that reads your files, asks
 your permission and runs the commands. The model only proposes. The harness decides.
 
-**Checked** against each tool's own documentation on 2 December 2026. These tools
+**Checked** against each tool's own documentation on December 2, 2026. These tools
 change every few weeks, and a file name or flag here may have moved by the time you
 read it. Where the docs didn't say, the table says "see its docs" rather than guess.
 Links to each tool's pages are at the [end](#where-to-check).
@@ -33,7 +33,7 @@ CLI](#gemini-cli) are below). Another tool? Look for the same seven things in it
 
 The Markdown file the harness loads at the start of every session.
 [Practice 2](README.md#2-a-rules-file-per-repo-and-one-for-you) says what goes in one,
-and [RULES-FILES.md](RULES-FILES.md) has five to borrow.
+and [Rules files to borrow](RULES-FILES.md) has five to borrow.
 
 | Tool | In the repo | Yours, everywhere | For part of a repo |
 |------|-------------|-------------------|--------------------|
@@ -91,7 +91,7 @@ still the one boundary around everything.
 ## Hooks
 
 Your own script, called before or after the agent acts, that can block what the
-permission rules can't express. [GUARDRAILS.md](GUARDRAILS.md#hooks) has a complete
+permission rules can't express. [Guardrails](GUARDRAILS.md#hooks) has a complete
 hook that refuses risky commands, written for Claude Code. The logic carries over; the
 file it lives in, the event name and the way it says "no" change.
 
@@ -111,7 +111,7 @@ is the answer to count on.
 ## Headless runs and resuming
 
 One task, no interface, the result on stdout: for scripts, CI and scheduled jobs.
-[WORKFLOWS.md](WORKFLOWS.md#headless-runs) has the rules that keep these safe, and
+[Workflows](WORKFLOWS.md#headless-runs) has the rules that keep these safe, and
 [practice 6](README.md#6-leave-a-handoff-note) is why a handoff file beats resuming.
 
 | Tool | One-shot run | Structured output | Pick a session back up |
@@ -138,7 +138,7 @@ CI step can hide work it didn't do. Check stderr, or grant what the job needs in
 | Cursor CLI | See its docs | `.agents/skills/`, `.cursor/skills/`, `~/.agents/skills/`; also reads `.claude/skills/` and `.codex/skills/` | `.cursor/mcp.json`, `~/.cursor/mcp.json`; `agent mcp list` |
 | Antigravity CLI | `.agents/agents/<name>.md`, `~/.gemini/config/agents/` | `.agents/skills/`, `~/.gemini/config/skills/` | `.agents/mcp_config.json`, `~/.gemini/config/mcp_config.json` |
 
-The advice in [GUARDRAILS.md](GUARDRAILS.md#mcp-servers-and-other-tools) holds for all
+The advice in [Guardrails](GUARDRAILS.md#mcp-servers-and-other-tools) holds for all
 of them: add servers you'd trust as a dependency, give each its own least-privilege
 token, prefer read-only, and prune them often.
 
@@ -150,7 +150,7 @@ at it.
 - **Rules:** put the shared rules in `AGENTS.md`. Codex, Copilot, Cursor and
   Antigravity read it as it is. Claude Code reads it only when there's no `CLAUDE.md`,
   so make `CLAUDE.md` one line, `@AGENTS.md`, plus anything only Claude needs.
-  [RULES-FILES.md](RULES-FILES.md#one-file-for-several-tools) has the details.
+  [Rules files to borrow](RULES-FILES.md#one-file-for-several-tools) has the details.
 - **Skills:** `.agents/skills/` is read by Copilot, Cursor and Antigravity;
   `.claude/skills/` by Claude Code, Copilot and Cursor. Pick one and check the others
   find it before you count on it.
@@ -180,7 +180,7 @@ paid Gemini API key. If you're on it:
 
 ## Where to check
 
-The pages these tables were checked against, on 2 December 2026:
+The pages these tables were checked against, on December 2, 2026:
 
 - **Claude Code:** the [settings](https://code.claude.com/docs/en/settings),
   [permissions](https://code.claude.com/docs/en/permissions) and

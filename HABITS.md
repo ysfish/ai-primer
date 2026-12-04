@@ -4,7 +4,7 @@
 
 Drummers practice a handful of basic patterns, the rudiments, until they're automatic,
 and build everything else on them. These ten habits are the rudiments behind the
-[primer](README.md), each with an example you can copy.
+[guide](README.md), each with an example you can copy.
 None of them needs any technical skill, and they work in any AI app. Start with the
 first three, and add the rest as they come up. If you haven't yet, read
 [Help me help you](HELP-ME-HELP-YOU.md) first: it sets up the notes these habits use.
@@ -115,7 +115,7 @@ is a pretty good description of how you like to work. Keep it to about a page, a
 few months read it through and cross out anything that no longer matters. There's a
 blank starting point in [templates/INSTRUCTIONS.example.md](templates/INSTRUCTIONS.example.md),
 and ten finished ones to borrow, from a student to a doctor, in
-[SAMPLE-RULES.md](SAMPLE-RULES.md).
+[Cover Songs](SAMPLE-RULES.md).
 
 **One note about you, too.** A rules note covers one subject. Some things are true in
 every subject: who you are, the people you'll mention, your budget, how much time you

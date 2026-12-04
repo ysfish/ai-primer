@@ -30,7 +30,7 @@ have to ask what's next on the list. Projects don't sit in limbo; they get finis
 I also regularly ask Claude whether there's a better way for us to do something,
 including how we work together. That's how we got to the handoff. I used to ask for a
 write-up at the end of a session, then copy and paste it into a note for next time. That
-works fine, and the notes really are the heart of this primer. But now I say "prep a
+works fine, and the notes really are the heart of this guide. But now I say "prep a
 handoff for a new session", it lands in that project's repo on GitHub, and I get one
 line to paste into the next session: "read the handoff and let's go".
 

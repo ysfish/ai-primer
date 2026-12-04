@@ -2,7 +2,7 @@
 
 Short answers to the questions that come up most, followed by
 [AI words in plain English](#ai-words-in-plain-english). For the habits themselves, see
-the [primer](README.md).
+the [guide](README.md).
 
 **Getting started**
 

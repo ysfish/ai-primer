@@ -1,6 +1,6 @@
 # Code of conduct
 
-This primer is for anyone, technical or not, and everyone who takes part here should be
+This guide is for anyone, technical or not, and everyone who takes part here should be
 able to do it without being put down. That covers issues, comments, reviews, pull requests
 and anything else on this repo.
 

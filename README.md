@@ -258,7 +258,7 @@ Start with the first three. Add the rest as they come up.
 
 ## Everyday examples
 
-[EXAMPLES.md](EXAMPLES.md) walks through two dozen situations. Each one has its home, a
+[Everyday examples](EXAMPLES.md) walks through two dozen situations. Each one has its home, a
 few rules, what the assistant may do alone, a small plan that starts tonight, and
 prompts to try.
 
@@ -339,7 +339,7 @@ without starting over.
 
 ### The technical setup
 
-If you're comfortable with a terminal, or curious, [GITHUB.md](GITHUB.md) turns the
+If you're comfortable with a terminal, or curious, [the technical setup](GITHUB.md) turns the
 same habits into something sturdier. Each subject becomes a folder on GitHub with a
 full history of every change, the rules note becomes a file the assistant reads every
 time it opens that folder, and a small settings file lets it save its work without
@@ -348,9 +348,9 @@ works without it.
 
 Three more pages go further for anyone who wants them:
 
-- [WORKING-WITH-GIT.md](WORKING-WITH-GIT.md) covers the everyday Git commands and how to
+- [Working with Git](WORKING-WITH-GIT.md) covers the everyday Git commands and how to
   put things back.
-- [AUTOMATION.md](AUTOMATION.md) has the scripts, ready to copy: checks on every change,
+- [Scripts and automation](AUTOMATION.md) has the scripts, ready to copy: checks on every change,
   a ping on your phone when the assistant needs you, and a copy of every repo at home
   among them.
 - [Set me up, the technical way](SET-ME-UP-TECHNICAL.md) runs the setup walkthrough as a
@@ -363,7 +363,7 @@ sysadmins, developers and ML engineers.
 
 ## Help make it better
 
-This primer lives on GitHub so anyone can help it grow. If something's wrong, unclear
+This guide lives on GitHub so anyone can help it grow. If something's wrong, unclear
 or missing, or the habits worked for you in a way worth sharing, see
 [how to contribute](CONTRIBUTING.md). The one firm rule: real stories only.
 

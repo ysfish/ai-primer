@@ -305,7 +305,7 @@ files and path-scoped rules entirely, and load only the root files and unscoped
 - **One source for rules shared across repos, and a check on the copies.** An
   `@path` import from another repo only works where that repo is on disk, and a cloud
   session usually has only the one it's working in. So keep a copy in each repo, keep the
-  master in one template, and check the copies: the first primer's
+  master in one template, and check the copies: the friendly guide's
   [check-rules.sh](../AUTOMATION.md#keeping-shared-rules-the-same) compares named
   sections heading by heading and names the repos that drifted. Run it after every
   change to the template, or in CI.

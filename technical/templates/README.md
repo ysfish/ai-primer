@@ -5,8 +5,8 @@ fill in the parts in angle brackets, and drop `.example` from the name. They end
 `.example.md` so an agent working in this folder doesn't mistake them for real
 instructions.
 
-For finished rules files, see [RULES-FILES.md](../RULES-FILES.md). For the starter
-permission settings and the hook script, see [GUARDRAILS.md](../GUARDRAILS.md).
+For finished rules files, see [Rules files to borrow](../RULES-FILES.md). For the starter
+permission settings and the hook script, see [Guardrails](../GUARDRAILS.md).
 
 | File | What it is | Where it goes |
 |------|------------|---------------|

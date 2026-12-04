@@ -1,12 +1,12 @@
 # Templates
 
-Fill-in-the-blank starting points for the [primer](../README.md). Copy one, fill in the
+Fill-in-the-blank starting points for the [guide](../README.md). Copy one, fill in the
 parts in angle brackets, and make it yours. They end in `.example.md` so an assistant
 working in this folder doesn't mistake them for real instructions. Drop the `.example`
 when you copy them.
 
-For the habits in action, see [EXAMPLES.md](../EXAMPLES.md). For finished rules notes to
-borrow, see [SAMPLE-RULES.md](../SAMPLE-RULES.md).
+For the habits in action, see [Everyday examples](../EXAMPLES.md). For finished rules notes to
+borrow, see [Cover Songs](../SAMPLE-RULES.md).
 
 ## For everyone
 
