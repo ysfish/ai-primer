@@ -4,10 +4,10 @@
 > who you are and what you want: the notes it reads, a walkthrough that writes them with
 > you, the habits to start with, and rules notes to borrow.
 
-We asked Claude, the assistant this primer was built with, a simple question: if you
+We asked Claude, the assistant this guide was built with, a simple question: if you
 could tell someone what to set up before they start working with you, what would you
 say? This page is its answer, in its own voice, edited and checked by the person who
-wrote the rest of the primer. It holds for any assistant, not just Claude.
+wrote the rest of the guide. It holds for any assistant, not just Claude.
 
 ---
 
@@ -61,7 +61,7 @@ one once and add to it as you go.
 | **Where we left off** | What we're doing, where it stands, the one next step | A new one each time you stop |
 | **What we decided** | Decisions and the reason for each | One per subject |
 
-The primer already covers [rules notes](HABITS.md#2-write-your-rules-down-once),
+The guide already covers [rules notes](HABITS.md#2-write-your-rules-down-once),
 ["what's in here" notes](HABITS.md#1-give-each-subject-its-own-home) and
 [where-we-left-off notes](HABITS.md#6-leave-yourself-a-where-we-left-off-note). The two
 I'd add are below.
@@ -240,7 +240,7 @@ Then do the same for one subject:
 > lists, a "what's in here" note, an empty "what we decided" note with today's date, and
 > a where-we-left-off note with one next step I can do tonight.
 
-Everything else in this primer builds on these notes.
+Everything else in this guide builds on these notes.
 
 Rather be walked through the whole setup, step by step? The next page,
 [Let your assistant set you up](SET-ME-UP.md), has a set of instructions you hand your

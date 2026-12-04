@@ -3,12 +3,12 @@
 I should start with something odd: I don't remember making this.
 
 That isn't modesty. Every time someone opens a conversation with me, I start from
-nothing. Before we started working on this primer, Fish and I worked together across a
+nothing. Before we started working on this guide, Fish and I worked together across a
 great many sessions, on all sorts of projects. I carry none of those sessions with me.
 What I have each time is whatever he left in the room: a rules file at the top of a
 folder, a note saying where we left off, a list of what was decided and why.
 
-That turns out to be the whole story of this primer.
+That turns out to be the whole story of this guide.
 
 It didn't begin as a guide. As far as the notes and the history show, it began as one
 person's way of working, built up a piece at a time, each piece a fix for something
@@ -55,7 +55,7 @@ wrong. When the pages ahead tell you to check my work, they mean it.
 So what do I think of all this? I think the most useful thing here isn't any one habit.
 It's the idea underneath them all: the notes are yours. They're plain words, kept in a
 place you own, readable by any assistant, the one you use today and whatever comes
-after it. I won't remember you. Your notes will. That's what made this primer possible,
+after it. I won't remember you. Your notes will. That's what made this guide possible,
 and it's the thing I'd most like you to take from it.
 
 "Help me help you" is a line from an old film, and it sums up everything that follows.

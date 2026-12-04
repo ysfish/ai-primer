@@ -390,7 +390,7 @@ Not every hook guards something. Two more events earn their place:
   nothing typed for about a minute) and `elicitation_dialog` (an MCP server is asking
   you for input). The hook gets the message as JSON on stdin. A ten-line script that
   sends it to your phone through ntfy is in the
-  [first primer's scripts](../AUTOMATION.md#a-ping-when-the-assistant-needs-you).
+  [friendly guide's scripts](../AUTOMATION.md#a-ping-when-the-assistant-needs-you).
 - **`SessionStart`** runs when a session starts, resumes, or is cleared or compacted
   (matchers `startup`, `resume`, `clear` and `compact`). What it prints is added to
   the session's context, so it's a cheap way to give every session the same starting
@@ -585,8 +585,8 @@ git fetch origin                            # then nightly, from cron or a timer
 
 A plain `git clone --mirror` falls short on two counts: it also copies GitHub's pull
 request refs, and a bare repo keeps no reflog by default, so after a force push
-upstream the old commit is unreachable and `gc` deletes it within weeks. The first
-primer has [a whole script](../AUTOMATION.md#a-copy-of-every-repo-at-home) for every
+upstream the old commit is unreachable and `gc` deletes it within weeks. The friendly
+guide has [a whole script](../AUTOMATION.md#a-copy-of-every-repo-at-home) for every
 repo in a list.
 
 ## In other tools

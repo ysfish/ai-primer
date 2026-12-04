@@ -1,6 +1,6 @@
 # License
 
-You're welcome to copy, share and change this primer, including for work, as long as
+You're welcome to copy, share and change this guide, including for work, as long as
 you say where it came from.
 
 ## The writing: CC BY 4.0

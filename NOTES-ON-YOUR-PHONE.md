@@ -1,6 +1,6 @@
 # Your notes on your phone
 
-The habits in this primer run on a handful of short notes. This page sets up a home for
+The habits in this guide run on a handful of short notes. This page sets up a home for
 them on your phone, with no computer and nothing technical. Your notes stay with you,
 they work with any AI app, and you can paste them in whenever a conversation needs
 them.
@@ -139,7 +139,7 @@ They take more fiddling, so ask your assistant to walk you through one if you're
 
 ## When you want more
 
-This setup covers every habit in the primer. Two things it can't do: your assistant can't
+This setup covers every habit in the guide. Two things it can't do: your assistant can't
 read or update the notes on its own, and there's no history of every change. If you
 want those, the next step is [GitHub without the terminal](GITHUB-ON-THE-WEB.md). It
 works in a web browser, and an assistant connected to it can read your notes and save

@@ -1,6 +1,6 @@
 # This website
 
-The primer is a folder of plain Markdown pages, and the same pages build this website.
+The guide is a folder of plain Markdown pages, and the same pages build this website.
 You can read them on GitHub, print them, or publish your own copy as a website. On
 DigitalOcean's App Platform that's free for a small site like this, and it takes about
 half an hour the first time.

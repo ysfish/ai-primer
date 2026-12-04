@@ -8,7 +8,7 @@ the same parts:
 - **Rules worth adding** to that repo's rules file.
 - **Go ahead** and **ask me first:** what the agent may do alone, and what waits for
   you. The second list is the one to turn into `ask` and `deny` rules
-  ([GUARDRAILS.md](GUARDRAILS.md#permission-rules)).
+  ([Guardrails](GUARDRAILS.md#permission-rules)).
 - **A plan in small steps,** each with a check.
 - **Prompts to try.**
 - **Watch out for:** where it's most likely to go wrong.

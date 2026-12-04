@@ -1,13 +1,13 @@
 # How to contribute
 
-This primer lives on GitHub so anyone can help it grow:
+This guide lives on GitHub so anyone can help it grow:
 [github.com/ysfish/ai-primer](https://github.com/ysfish/ai-primer). If you've found
 something that's wrong, unclear or missing, or you have a real example of these habits
 working in your own life, you're welcome here.
 
 ## Real stories only
 
-This is the one rule that matters most. Every example, quote and story in the primer
+This is the one rule that matters most. Every example, quote and story in the guide
 is either real or clearly marked as a made-up sample, like the "about me" notes for
 people who don't exist.
 
@@ -60,7 +60,7 @@ missed.
 
 ## Using an AI to help
 
-That's fine, and it's rather the point of the primer. But you're the author. Read
+That's fine, and it's rather the point of the guide. But you're the author. Read
 every line before you send it, check its facts, and make sure any story in it is yours.
 Say in your pull request if an assistant helped write it.
 
@@ -91,4 +91,4 @@ and the `.github/`, `.do/`, `overrides/` and `tools/` folders, `mkdocs.yml` and
 be merged. If you think one of them should change, open an issue and say why.
 
 By sending a change, you agree it can be shared under the same licenses as the rest of
-the primer. See the [license](LICENSE.md).
+the guide. See the [license](LICENSE.md).

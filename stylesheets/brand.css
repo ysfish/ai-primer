@@ -266,8 +266,8 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
 .md-typeset .walkthrough-text pre > code > span[id^="__span"],
 .md-typeset .reading-text pre > code > span[id^="__span"] {
   display: block;
-  padding-left: calc(var(--hang, 0) * 1ch);
-  text-indent: calc(var(--hang, 0) * -1ch);
+  padding-left: min(calc(var(--hang, 0) * 1ch), 40%);
+  text-indent: calc(-1 * min(calc(var(--hang, 0) * 1ch), 40%));
 }
 @media screen and (max-width: 44.9375em) {
   .md-typeset pre > code {
@@ -276,8 +276,9 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
   }
   .md-typeset pre > code > span[id^="__span"] {
     display: block;
-    padding-left: calc(var(--hang, 2) * 1ch);
-    text-indent: calc(var(--hang, 2) * -1ch);
+    /* A deeply indented line would hang wider than the screen, so the hang stops at 40%. */
+    padding-left: min(calc(var(--hang, 2) * 1ch), 40%);
+    text-indent: calc(-1 * min(calc(var(--hang, 2) * 1ch), 40%));
   }
 }
 
@@ -289,6 +290,61 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
 .md-typeset table:not([class]) th {
   background: var(--sfc-paper-sunk);
   color: var(--sfc-ink);
+}
+
+/* On phones, a table with three or more columns (marked data-stack by a script in
+   overrides/main.html) becomes a stack of small cards, one per row, each cell under its
+   column's heading. Two-column tables stay tables, with tighter padding. Long file names
+   and paths in any table break where they must instead of pushing the table wide. */
+.md-typeset table:not([class]) td code,
+.md-typeset table:not([class]) td a { overflow-wrap: anywhere; }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset table:not([class]) th,
+  .md-typeset table:not([class]) td { padding: .75em .9em; }
+  .md-typeset .md-typeset__scrollwrap:has(> .md-typeset__table > table[data-stack]) {
+    margin: 1em 0;
+    overflow: visible;
+  }
+  .md-typeset .md-typeset__table:has(> table[data-stack]) { display: block; padding: 0; }
+  .md-typeset table[data-stack]:not([class]) {
+    display: block;
+    border: 0;
+    font-size: .8rem;
+    overflow: visible;
+  }
+  .md-typeset table[data-stack] thead { display: none; }
+  .md-typeset table[data-stack] tbody,
+  .md-typeset table[data-stack] tr,
+  .md-typeset table[data-stack] td { display: block; }
+  .md-typeset table[data-stack] tr {
+    border: 1px solid var(--sfc-hairline);
+    border-radius: var(--sfc-radius-md);
+    background: var(--md-default-bg-color);
+    margin-bottom: .75em;
+    padding: .35em 0;
+  }
+  .md-typeset table[data-stack] td { border: 0; padding: .35em 1em; }
+  .md-typeset table[data-stack] td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: .68rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--md-default-fg-color--light);
+    margin-bottom: .1em;
+  }
+  /* The first cell names the row, so it reads as the card's title. */
+  .md-typeset table[data-stack] td:first-child { font-weight: 700; }
+  .md-typeset table[data-stack] td:first-child::before { display: none; }
+  .md-typeset table[data-stack] tr:nth-child(2n) { background: var(--md-default-bg-color); }
+}
+
+/* Each heading's permalink mark is invisible until you hover over it, so on phones it does
+   nothing but take space, and on a heading that just fills the line it wraps onto an empty
+   line of its own. */
+@media (hover: none) {
+  .md-typeset .headerlink { display: none; }
 }
 
 .md-typeset .md-button,

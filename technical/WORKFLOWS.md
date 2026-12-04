@@ -5,7 +5,7 @@ running work in parallel, handing pieces to subagents and scripts, and dry-run
 skeletons to copy.
 
 The workflow is the same in any harness. Where a section shows commands, they're
-Claude Code's (checked against its docs and its own `--help` on 28 November 2026, with
+Claude Code's (checked against its docs and its own `--help` on November 28, 2026, with
 version 2.1.332), and [Same Song, Different Band](HARNESSES.md) has the equivalents
 in Codex CLI, Copilot CLI, Cursor CLI and Antigravity CLI.
 
@@ -31,7 +31,7 @@ Almost every task goes the same way. Skipping a step is where the time goes.
    and a way back. You approve the plan, or change it, before any code.
 3. **Build one phase.** On a branch. The agent writes the code and the tests.
 4. **Verify.** The agent runs the checks and shows the output. You read the diff.
-   [VERIFYING.md](VERIFYING.md) has what to look for.
+   [Verifying the work](VERIFYING.md) has what to look for.
 5. **Commit,** with a message that says what changed and why.
 6. **Repeat,** or stop and write the handoff note.
 
@@ -274,7 +274,7 @@ watching and may not load your repo's settings at all, so your local deny rules 
 protect anything there. Claude Code's cloud ones, for example, push to `claude/`
 branches unless told otherwise, and Anthropic's scheduled-tasks page advises controlling which branches an automated run can push to
 with branch protection or rulesets. Protect `main` on the server
-([GUARDRAILS.md](GUARDRAILS.md#the-server-side)) before you rely on one.
+([Guardrails](GUARDRAILS.md#the-server-side)) before you rely on one.
 
 ## Infrastructure changes
 
@@ -287,7 +287,7 @@ The pattern for Terraform, Kubernetes, Ansible and anything else with a preview:
    surprising. Ask it to quote every destroy or replace line exactly.
 3. You read the preview itself, not just the summary.
 4. A person, or the pipeline after review, runs the apply. Deny the apply commands for
-   the agent ([GUARDRAILS.md](GUARDRAILS.md#a-starter-settings-file)) and give it
+   the agent ([Guardrails](GUARDRAILS.md#a-starter-settings-file)) and give it
    credentials that can plan but not apply.
 
 Point it at a dev or sandbox environment by default, and make production something

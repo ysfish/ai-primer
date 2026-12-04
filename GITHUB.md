@@ -1,6 +1,6 @@
 # The technical setup
 
-This is the optional extra from the [primer](README.md). It takes the same habits and
+This is the optional extra from the [guide](README.md). It takes the same habits and
 builds them on GitHub, so every subject has a full history of every change and the
 assistant can read and save files directly. You'll want to be comfortable typing a few
 commands, but you don't need to be a programmer. If you'd rather not type any,
@@ -77,7 +77,7 @@ covers the everyday commands and how to undo things.
 
 ## One repo per subject, plus an index
 
-This is habit 1 from the primer, done with Git. Each subject gets its own private repo,
+This is habit 1 from the guide, done with Git. Each subject gets its own private repo,
 and one small "index" repo keeps the list of all of them:
 
 ```
@@ -211,7 +211,7 @@ has fallen behind. A ready-to-edit version is in
 
 ## Letting it save without asking
 
-This is habit 3 from the primer, done with a settings file.
+This is habit 3 from the guide, done with a settings file.
 
 Even with good rules, the assistant had to stop and ask before every `git push`. So
 "put the plan in the repo" really meant "put the plan in the repo, then wait for me to
@@ -406,7 +406,7 @@ A short checklist. Most of it takes a minute, once.
 
 **2. Let it save without asking**
 
-> In `<repo>`, add .claude/settings.json with the push gate from the primer's GITHUB.md:
+> In `<repo>`, add .claude/settings.json with the push gate from the guide's GITHUB.md:
 > ordinary pushes run without a prompt (including git -C `<folder>` push and git -c
 > push.negotiate=true push), and force pushes, mirror pushes and branch deletes are
 > denied. Don't allow git -c with any other setting. Put it on a branch for me to look
@@ -420,7 +420,7 @@ A short checklist. Most of it takes a minute, once.
 > session.
 
 The starter files for this setup (`CLAUDE.md`, `.claude/settings.json`, `.gitignore` and
-`repos.txt`) are in [templates/README.md](templates/README.md).
+`repos.txt`) are in [Templates](templates/README.md).
 
 ## Going deeper
 

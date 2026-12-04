@@ -1,6 +1,6 @@
 # Symphony From Chaos: the technical edition
 
-This is the [friendly primer](../README.md) rewritten for people who live in a
+This is the [friendly guide](../README.md) rewritten for people who live in a
 terminal: system administrators, software developers and machine learning engineers.
 The habits are the same. Here they're about repos, rules files, permission configs,
 dry runs, CI and evals instead of notes and folders.
@@ -14,7 +14,7 @@ idea, it uses one tool's and says which, and
 [Same Song, Different Band](HARNESSES.md) has the same thing in each of the others.
 
 **Tool facts were checked** against each tool's own documentation: Claude Code on 28
-November 2026 with version 2.1.332, and the others on 2 December 2026. These tools
+November 2026 with version 2.1.332, and the others on December 2, 2026. These tools
 change every few weeks, so check your version's docs before you rely on a detail.
 Anything we couldn't confirm says so.
 
@@ -28,14 +28,14 @@ Anything we couldn't confirm says so.
 
 | Page | What's in it |
 |------|--------------|
-| [HARNESSES.md](HARNESSES.md) | Same Song, Different Band: where each practice lives in Claude Code, Codex CLI, Copilot CLI, Cursor CLI and Antigravity CLI |
-| [GUARDRAILS.md](GUARDRAILS.md) | Permission rules, modes, the sandbox, hooks, secrets, MCP servers and prompt injection |
-| [WORKFLOWS.md](WORKFLOWS.md) | Explore, plan, build, verify; context, worktrees, subagents, headless runs, dry-run scripts |
-| [VERIFYING.md](VERIFYING.md) | Tests first, reviewing agent diffs, checking claims, and a small eval harness |
-| [EXAMPLES.md](EXAMPLES.md) | Fifteen worked examples: five each for sysadmins, developers and ML engineers |
-| [RULES-FILES.md](RULES-FILES.md) | Sample rules files for an infra repo, a service, an ML repo, a data pipeline and you |
-| [CHEATSHEET.md](CHEATSHEET.md) | The whole thing on one page |
-| [templates/](templates/README.md) | A rules file, plan, runbook, eval, handoff note and decision record to copy |
+| [Same Song, Different Band](HARNESSES.md) | Where each practice lives in Claude Code, Codex CLI, Copilot CLI, Cursor CLI and Antigravity CLI |
+| [Guardrails](GUARDRAILS.md) | Permission rules, modes, the sandbox, hooks, secrets, MCP servers and prompt injection |
+| [Workflows](WORKFLOWS.md) | Explore, plan, build, verify; context, worktrees, subagents, headless runs, dry-run scripts |
+| [Verifying the work](VERIFYING.md) | Tests first, reviewing agent diffs, checking claims, and a small eval harness |
+| [Worked examples](EXAMPLES.md) | Fifteen worked examples: five each for sysadmins, developers and ML engineers |
+| [Rules files](RULES-FILES.md) | Sample rules files for an infra repo, a service, an ML repo, a data pipeline and you |
+| [Cheat sheet](CHEATSHEET.md) | The whole thing on one page |
+| [Templates](templates/README.md) | A rules file, plan, runbook, eval, handoff note and decision record to copy |
 
 **Contents:** [the mental model](#the-mental-model) ·
 [ten practices](#ten-practices) ·
@@ -118,7 +118,7 @@ What makes a good one:
 
 Most tools can write a starter from the repo (`/init` in Claude Code and Copilot CLI,
 for example). Trim it hard: it tends to
-describe what the agent could have found by reading. [RULES-FILES.md](RULES-FILES.md)
+describe what the agent could have found by reading. [Rules files to borrow](RULES-FILES.md)
 has five complete examples.
 
 ### 3. Permissions in config, not prose
@@ -136,7 +136,7 @@ In every tool covered here, a deny beats an allow. Not every tool has an "ask" l
 and each writes its rules differently: `Bash(git push *)` in Claude Code,
 `prefix_rule(...)` in Codex CLI, `command(git push)` in Antigravity CLI.
 [Same Song, Different Band](HARNESSES.md#permissions) has the same rule in each.
-[GUARDRAILS.md](GUARDRAILS.md) has a complete settings file (Claude Code's), the
+[Guardrails](GUARDRAILS.md) has a complete settings file (Claude Code's), the
 matching rules that catch people out, and when you need a hook or a container
 instead.
 
@@ -160,7 +160,7 @@ first real run is yours, not the agent's.
 
 | Tool | The preview |
 |------|-------------|
-| Your own scripts | `--dry-run` (skeletons in [WORKFLOWS.md](WORKFLOWS.md#dry-run-scripts)) |
+| Your own scripts | `--dry-run` (skeletons in [Workflows](WORKFLOWS.md#dry-run-scripts)) |
 | Terraform / OpenTofu | `plan`, saved with `-out` so `apply` runs exactly that plan |
 | Kubernetes | `kubectl diff -f`, or `kubectl apply --dry-run=server` |
 | Helm | `helm upgrade --install --dry-run`, or `helm template` and a diff |
@@ -191,7 +191,7 @@ The agent can't leak what it can't read.
 - Give the agent its own credentials with the least access the task needs: a
   read-only cloud role for exploring, a token scoped to one repo, never your admin
   login or a production kubeconfig.
-- Scan before every commit. The first primer has a
+- Scan before every commit. The friendly guide has a
   [pre-commit hook](../AUTOMATION.md) that catches the common shapes.
 - Never paste a token into a chat to "just test something". If one leaks into a
   session or a commit, rotate it. Deleting the message doesn't undo it.
@@ -210,7 +210,7 @@ inside your agent's loop.
 - Prune them every month or two, starting with the ones that can send, spend or
   deploy.
 
-More in [GUARDRAILS.md](GUARDRAILS.md#mcp-servers-and-other-tools).
+More in [Guardrails](GUARDRAILS.md#mcp-servers-and-other-tools).
 
 ### 9. Verify like you mean it
 
@@ -223,7 +223,7 @@ More in [GUARDRAILS.md](GUARDRAILS.md#mcp-servers-and-other-tools).
 - Run the same checks in CI on every pull request, so they don't depend on anyone
   remembering, and make green part of done.
 - For prompts and agent workflows you rely on, keep a small eval set and run it before
-  and after changes. [VERIFYING.md](VERIFYING.md) has a harness in under 200
+  and after changes. [Verifying the work](VERIFYING.md) has a harness in under 200
   lines of Python.
 
 ### 10. Delegate on purpose
@@ -239,7 +239,7 @@ Once the basics hold, hand off more, each piece with its own limits:
 
 The rule that makes this safe: the less you'll watch it, the less it may do. A nightly
 job gets read-only tools and writes a report. It doesn't open pull requests until it's
-earned it. Details in [WORKFLOWS.md](WORKFLOWS.md).
+earned it. Details in [Workflows](WORKFLOWS.md).
 
 ## Your first week
 
@@ -249,7 +249,7 @@ One repo you know well, one small step a day:
    the commands, the layout and the gotchas. Check: a new teammate could build and
    test from it.
 2. **Day 2:** add allow, ask and deny rules in your tool's permission config, starting
-   from the [starter in GUARDRAILS.md](GUARDRAILS.md#a-starter-settings-file) and
+   from the [starter in Guardrails](GUARDRAILS.md#a-starter-settings-file) and
    [translated](HARNESSES.md#permissions) if you don't use Claude Code. Check: ask for
    a force push and watch it get refused.
 3. **Day 3:** a small real task on a branch, start to finish: plan, one phase, tests,
@@ -316,8 +316,8 @@ Replace the parts in angle brackets.
 ## Where to go next
 
 - [Same Song, Different Band](HARNESSES.md) to find each practice in your own tool.
-- [GUARDRAILS.md](GUARDRAILS.md) if you're about to let an agent near anything that
+- [Guardrails](GUARDRAILS.md) if you're about to let an agent near anything that
   matters.
-- [EXAMPLES.md](EXAMPLES.md) to find the situation closest to yours.
-- The friendly primer's [technical setup](../GITHUB.md), [Git guide](../WORKING-WITH-GIT.md)
+- [Worked examples](EXAMPLES.md) to find the situation closest to yours.
+- The friendly guide's [technical setup](../GITHUB.md), [Git guide](../WORKING-WITH-GIT.md)
   and [scripts](../AUTOMATION.md), which this edition builds on.

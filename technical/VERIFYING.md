@@ -50,7 +50,7 @@ The agent can run the first five. The sixth is yours and your pipeline's.
 
 Then run the same command in CI on every pull request, whoever or whatever opened it,
 so the check doesn't depend on the agent remembering. The
-[first primer's workflow](../AUTOMATION.md#checks-on-every-change) runs every test,
+[friendly guide's workflow](../AUTOMATION.md#checks-on-every-change) runs every test,
 shellcheck and a secret scan. Make green part of done in the rules file: "Before you
 hand a pull request over, wait for its checks, and read the log of any that fail
 (`gh run view --log-failed`)."
