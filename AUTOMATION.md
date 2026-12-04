@@ -197,9 +197,16 @@ if any of them look like a password, key or token.
 # Save as .git/hooks/pre-commit in a repo and make it executable.
 # A false alarm? Commit with: git commit --no-verify
 
-pattern='(password|passwd|secret|api[_-]?key|token)[[:space:]]*[:=][[:space:]]*[^[:space:]]{8,}|BEGIN [A-Z ]*PRIVATE KEY'
+# A named value: password = "...", "token": "...", API_KEY=..., aws_secret_access_key: ...
+named="(password|passwd|secret|api[_-]?key|token)([_-][[:alnum:]]+)*[\"']?[[:space:]]*[:=][[:space:]]*[\"']?[^[:space:]\"']{8,}"
+# Well-known key shapes, even with no name next to them (these are case-sensitive)
+shapes='AKIA[0-9A-Z]{16}|gh[pousr]_[[:alnum:]]{36,}|github_pat_[[:alnum:]_]{22,}'
+shapes="$shapes|(^|[^[:alnum:]_-])sk-[[:alnum:]_-]{20,}|xox[abprs]-[[:alnum:]-]{10,}"
+shapes="$shapes|BEGIN [A-Z ]*PRIVATE KEY"
 
-if git diff --cached -U0 --no-color | grep '^+' | grep -Ei "$pattern" >/dev/null; then
+added=$(git diff --cached -U0 --no-color | grep '^+' | grep -v '^+++')
+if printf '%s\n' "$added" | grep -Eiq "$named" ||
+   printf '%s\n' "$added" | grep -Eq "$shapes"; then
   echo "Stopped: this change looks like it contains a password, key or token." >&2
   echo "Move it into an ignored settings file, then commit again." >&2
   echo "If it's a false alarm, commit with --no-verify." >&2
@@ -212,11 +219,21 @@ To use it, save it as `.git/hooks/pre-commit` in a repo and make it executable w
 don't travel with it, so add it on each computer. Your assistant can add a line to
 `sync.sh` that copies it into each repo it downloads.
 
-It's a safety net, not a guarantee. It looks for common patterns, so leave the values
-empty in `config.example` files rather than writing a pretend password, and keep the
-habit of having the assistant check old files before they go into Git for the first
-time. If something does slip through, change that password or key straight away,
-since the old one stays in the history.
+It's a safety net, not a guarantee. It looks for a handful of shapes: a value next to a
+word like password, secret, token or API key (in settings files and in JSON), and a few
+well-known key formats (Amazon Web Services, GitHub, Slack, keys that start `sk-`, and
+private key files). Plenty of other secrets look like none of these and will get
+through. For real coverage, use a dedicated scanner such as
+[gitleaks](https://github.com/gitleaks/gitleaks) or
+[TruffleHog](https://github.com/trufflesecurity/trufflehog). At the time of writing
+both are free and open source, know many more key formats, can run as a pre-commit
+hook, and can scan a repo's past commits for anything that's already slipped in. Ask
+your assistant to set one up.
+
+Either way, leave the values empty in `config.example` files rather than writing a
+pretend password, and keep the habit of having the assistant check old files before
+they go into Git for the first time. If something does slip through, change that
+password or key straight away, since the old one stays in the history.
 
 ## A contents table that keeps itself up to date
 

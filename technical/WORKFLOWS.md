@@ -5,8 +5,8 @@ running work in parallel, handing pieces to subagents and scripts, and dry-run
 skeletons to copy.
 
 The workflow is the same in any harness. Where a section shows commands, they're
-Claude Code's (checked against its docs and its own `--help` on November 28, 2026, with
-version 2.1.332), and [Same Song, Different Band](HARNESSES.md) has the equivalents
+Claude Code's (see [Last checked](README.md#last-checked) for when, and with which
+version), and [Same Song, Different Band](HARNESSES.md) has the equivalents
 in Codex CLI, Copilot CLI, Cursor CLI and Antigravity CLI.
 
 **Contents:** [the loop](#the-loop) ·
@@ -316,7 +316,9 @@ you can. These three show the shape. Copy one and ask the agent to adapt it.
 ### Bash
 
 Remove old files from a log folder. Dry run unless you pass `--apply`, and it refuses
-folders that are obviously too broad:
+folders that are obviously too broad: anything less than three levels deep (so
+`/var/log/myapp` is fine, but `/var/log`, `/tmp`, `/srv/data` and `/Users/you` are not)
+and your home folder:
 
 ```bash
 #!/usr/bin/env bash
@@ -344,10 +346,14 @@ done
 [[ -n "$dir" && -d "$dir" ]] || { echo "--dir must be an existing folder" >&2; exit 2; }
 [[ "$days" =~ ^[0-9]+$ && "$days" -ge 1 ]] || { echo "--days must be 1 or more" >&2; exit 2; }
 real=$(cd "$dir" && pwd -P)
-case "$real" in
-  /|/bin|/boot|/etc|/home|/lib|/opt|/root|/sbin|/usr|/var|"$HOME")
-    echo "Refusing to prune $real: too broad" >&2; exit 2 ;;
-esac
+check=$real
+[[ "$check" == /private/* ]] && check=${check#/private}   # macOS: /tmp is /private/tmp
+slashes=${check//[^\/]/}                                  # one / per level
+if (( ${#slashes} < 3 )) || [[ "$real" == "$(cd ~ && pwd -P)" ]]; then
+  echo "Refusing to prune $real: too broad. Pick a folder at least three levels" >&2
+  echo "deep, like /var/log/myapp, and not your home folder." >&2
+  exit 2
+fi
 
 (( apply )) || echo "Dry run: nothing will be removed. Add --apply to remove."
 count=0
@@ -361,12 +367,14 @@ else echo "Done: $count file(s) would be removed."; fi
 ```
 
 We tested it on a folder of old and new files, with spaces in names, and with bad
-arguments: no or zero `--days`, a missing folder, `/` and the home folder.
+arguments: no or zero `--days`, a missing folder, `/`, folders one and two levels deep,
+a symlink to a shallow folder, and the home folder.
 
 ### Python
 
 Keep the best few model checkpoints and delete the rest. It never deletes a checkpoint
-it can't score:
+it can't score, and it leaves symlinked checkpoint folders alone, because `rmtree`
+refuses a symlink and would stop halfway through the list:
 
 ```python
 #!/usr/bin/env python3
@@ -374,7 +382,8 @@ it can't score:
 
 Each checkpoint is a subfolder with a metrics.json that holds the metric you name.
 Dry run by default: it prints what it would delete and deletes nothing.
-Checkpoints without a usable metric are skipped, never deleted.
+Checkpoints without a usable metric are skipped, never deleted, and so are
+symlinks to checkpoint folders (delete those by hand).
 
   prune_checkpoints.py runs/exp42 --metric val_loss --keep 3
   prune_checkpoints.py runs/exp42 --metric val_acc --higher-is-better --keep 3 --apply
@@ -416,6 +425,9 @@ def main() -> int:
 
     scored, skipped = [], []
     for ckpt in sorted(p for p in args.folder.iterdir() if p.is_dir()):
+        if ckpt.is_symlink():
+            skipped.append((ckpt, "a symlink, left alone"))
+            continue
         try:
             scored.append((score(ckpt, args.metric), ckpt))
         except (OSError, ValueError, KeyError, TypeError) as err:
@@ -445,8 +457,8 @@ if __name__ == "__main__":
     sys.exit(main())
 ```
 
-Tested with missing, broken, `NaN` and incomplete `metrics.json` files, both sort
-directions, and `--apply`.
+Tested with missing, broken, `NaN` and incomplete `metrics.json` files, a symlinked
+checkpoint folder, both sort directions, and `--apply`.
 
 ### PowerShell
 

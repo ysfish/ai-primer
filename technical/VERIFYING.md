@@ -187,7 +187,9 @@ think of it as unit tests for a prompt.
 
 `run_evals.py` runs each case through any command-line tool, applies the checks and
 reports a pass rate. It needs only Python 3, has a dry run, never uses a shell, and
-exits 1 when the pass rate is below the bar you set, so it can gate CI.
+exits 1 when the pass rate is below the bar you set, so it can gate CI. It exits 2
+when the harness itself breaks (a bad cases file, a command that won't start, or a bug
+in the script), so CI can tell "the model got worse" from "the eval didn't run".
 
 ```python
 #!/usr/bin/env python3
@@ -204,8 +206,12 @@ Checks (all must pass):
   {"json_keys": ["a", "b"]}   output is a JSON object with these keys
 The command must also exit 0.
 
-Exit status: 0 if the pass rate reaches --min-pass, 1 if it doesn't, 2 for a bad
-cases file or a command that can't start.
+Exit status: 0 if the pass rate reaches --min-pass, 1 if it doesn't, 2 if the
+harness itself couldn't do its job (a bad cases file, a command that can't start, or a
+crash in this script), so a broken run never looks like a low score.
+
+The tool's output is read as UTF-8; any bytes that aren't valid UTF-8 become U+FFFD
+instead of stopping the run.
 
 --cmd is split like a shell would split it, but no shell runs it. An argument that
 is exactly {input} is replaced by the case's input; with no {input}, the input goes
@@ -345,7 +351,7 @@ def main():
             start = time.monotonic()
             try:
                 r = subprocess.run(argv, input=stdin, capture_output=True, text=True,
-                                   timeout=a.timeout)
+                                   encoding="utf-8", errors="replace", timeout=a.timeout)
                 output, code = r.stdout.strip(), r.returncode
             except subprocess.TimeoutExpired:
                 output, code = "", "timeout"
@@ -371,7 +377,12 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except KeyboardInterrupt:
+        die("Stopped.")
+    except Exception as err:  # a crash here must not look like a failing score
+        die(f"run_evals.py crashed: {type(err).__name__}: {err}")
 ```
 
 A cases file, `cases.jsonl`, one JSON object per line:

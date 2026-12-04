@@ -5,6 +5,10 @@ parts in angle brackets, and make it yours. They end in `.example.md` so an assi
 working in this folder doesn't mistake them for real instructions. Drop the `.example`
 when you copy them.
 
+These templates are under the MIT license, not CC BY like the pages, so you can copy
+them into your own repos, or a whole team's, without a credit line. The
+[license](../LICENSE.md) has the details.
+
 For the habits in action, see [Everyday examples](../EXAMPLES.md). For finished rules notes to
 borrow, see [rules notes to borrow](../SAMPLE-RULES.md).
 

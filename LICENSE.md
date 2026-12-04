@@ -1,11 +1,12 @@
 # License
 
 You're welcome to copy, share and change this guide, including for work, as long as
-you say where it came from.
+you say where it came from. The templates and the scripts are under a looser license,
+so you can copy them into your own repos and setups without a credit line on each one.
 
 ## The writing: CC BY 4.0
 
-The pages, the templates and the images are licensed under the
+The pages and the images are licensed under the
 [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/)
 (CC BY 4.0). You can copy them, share them and build on them for any purpose, if you
 give credit, link to the license, and say if you changed anything. A line like this is
@@ -13,11 +14,15 @@ enough:
 
 > Based on "Symphony From Chaos" (link to this repo), CC BY 4.0.
 
-## The scripts: MIT
+## The templates and scripts: MIT
 
-The scripts and code examples on these pages, and the files that build the website,
-are under the MIT license, so you can paste them into your own setup without adding a
-credit line to each one:
+These are under the MIT license, so you can paste them into your own setup, or a whole
+team's repos, without adding a credit line to each one:
+
+- The templates: everything in the `templates/` and `technical/templates/` folders,
+  including the fill-in-the-blank `*.example.md` files, like `AGENTS.example.md`.
+- The scripts and code examples on these pages.
+- The files that build the website.
 
 ```text
 MIT License
