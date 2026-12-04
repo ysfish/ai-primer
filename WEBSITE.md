@@ -265,6 +265,9 @@ A few files welcome robots and AI assistants:
 - **For search engines,** the home page carries a short description of the site in
   their own format: its name, address, what it is and its license.
 
+[For robots and nerds](ROBOTS-AND-NERDS.md) lists all of these on one page, with the skill
+set's install commands.
+
 If you publish your own copy, change the address in `robots.txt` and `llms.txt` to
 yours.
 

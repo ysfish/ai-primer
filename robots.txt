@@ -23,6 +23,8 @@
 #   Any page as plain text         add .md to its name, like
 #                                  https://symphonyfromchaos.com/METHOD.md
 #
+# Every way in, on one page        https://symphonyfromchaos.com/ROBOTS-AND-NERDS/
+#
 # Every word is on GitHub, with its whole history: https://github.com/ysfish/ai-primer
 
 User-agent: *

@@ -218,6 +218,8 @@ When you want more, it's all under **Backstage** in the menu, and all of it is o
 - **Keeping your notes:** [on your phone](NOTES-ON-YOUR-PHONE.md), or
   [on GitHub, with no terminal](GITHUB-ON-THE-WEB.md).
 - **[The technical setup](GITHUB.md):** Git on your computer, rules files and scripts.
+- **[For robots and nerds](ROBOTS-AND-NERDS.md):** every way in from a terminal or an AI
+  assistant, on one page.
 - **[The technical edition](technical/README.md):** the habits for engineers who work
   with coding agents.
 - **[About this guide](WEBSITE.md):** how the website is built, how to help, and where
