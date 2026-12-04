@@ -12,3 +12,5 @@ localhost
 # Pages that need a sign-in.
 ^https://claude\.ai/
 ^https://chatgpt\.com/
+# Turns link checkers away (an HTTP/2 error on every try), though it opens fine in a browser.
+^https://gemini\.google\.com/
