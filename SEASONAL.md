@@ -2,16 +2,25 @@
 
 *Santa's newest helper.*
 
-This page changes with the seasons. Right now it's the holidays: gifts, cards, cooking,
-travel and visitors, all in the same few weeks. It's the busiest stretch of the year, and
-the best time to try one note.
+It's the merriest time of the year, and at the North Pole it's also the busiest. Behind the
+workshop doors, the elves are wrapping as fast as they can, the reindeer are getting
+restless, and Santa's to-do list has grown longer than his beard. Toys to finish. A sleigh
+to fix. Every rooftop in the world, in one night. And somewhere under all of it, a stack of
+thank-you notes for the cookies.
 
-## How Santa would do it
+Then, one snowy evening in early December, Santa found [the Symphonic Method](METHOD.md).
+Instead of keeping everything in his head, he wrote a few short notes for his assistant:
+who he is, how he likes to work, what he's decided and where he left off. Now, every time
+he asks for help, it already knows the story. The list stops feeling endless, and the
+night of December 24 doesn't seem so daunting after all.
 
-Picture the North Pole in December. Santa has a sleigh to load, a workshop to run and a
-whole world of rooftops to visit in one night. Even he can't keep all that in his head.
-So he keeps a few short notes, and pastes them in whenever he asks his assistant for help.
-Here they are.
+Your holidays are probably a little like his: gifts, cards, cooking, travel and visitors,
+all in the same few weeks. It's the busiest stretch of the year, and the best time to try
+one note.
+
+## How Santa does it
+
+Here are Santa's notes. He pastes them in whenever he asks his assistant for help.
 
 **About me.** I'm Santa. I live at the North Pole with Mrs. Claus, the reindeer and a
 workshop full of elves. One delivery night a year, December 24. Keep your answers short;
@@ -20,12 +29,12 @@ it's a busy month.
 **How I like to work.** You can keep the lists, draft the schedule and write thank-you
 notes for the cookies. Ask me first before you order anything or change the route.
 
-**What we decided.** November 2: Rudolph leads again, because fog is forecast.
-November 20: carrots for the reindeer, not apples, because apples slowed them down last
+**What we decided.** December 3: Rudolph leads again, because fog is forecast.
+December 5: carrots for the reindeer, not apples, because apples slowed them down last
 year.
 
 **Where we left off.** Toys: almost all wrapped. Sleigh: new runners on, not tested yet.
-Next step: a test flight on the 20th.
+Next step: a test flight on December 20.
 
 **And one list that never goes in:** naughty or nice. That's other people's private
 business, so it stays with Santa. Even Santa follows
