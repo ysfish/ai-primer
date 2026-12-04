@@ -708,6 +708,10 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
   }
 }
 
+/* Two cards side by side where there's room (the home page's "At a glance"). */
+@media screen and (min-width: 45em) {
+  .md-typeset .sfc-cards--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 /* Three cards side by side where there's room (the cheat sheet's three ideas). */
 @media screen and (min-width: 45em) {
   .md-typeset .sfc-cards--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
