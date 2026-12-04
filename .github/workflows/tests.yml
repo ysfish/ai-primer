@@ -1,0 +1,26 @@
+# Runs the repo's own unit tests on every pull request: the agent copies builder in
+# tools/ and the word filter. They need nothing but Python, and change nothing.
+name: Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Get the files
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Agent copies builder
+        run: python3 -m unittest discover -s tools -v
+      - name: Word filter
+        working-directory: .github/word-filter
+        run: python3 -m unittest -v

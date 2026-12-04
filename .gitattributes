@@ -1,0 +1,7 @@
+# The skill files go into the downloadable zips byte for byte, so they keep Unix line
+# endings on every computer; otherwise a copy made on Windows changes every zip.
+setup/SKILL.md text eol=lf
+setup/WALKTHROUGH.md text eol=lf
+skills/**/*.md text eol=lf
+skills/**/*.py text eol=lf
+*.zip binary

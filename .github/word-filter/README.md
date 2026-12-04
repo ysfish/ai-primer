@@ -48,18 +48,30 @@ checked: logs on a public repo are public.
 
 The two public lists are downloaded at run time from the exact commit in `lists.lock.json`
 and checked against a SHA-256 fingerprint. A file that doesn't match is refused, not used.
+If a public list can't be downloaded or doesn't match, the run goes on with the private
+lists and holds everything it checked for the owner's review, so nothing slips through
+unread.
 
 ## How it avoids false alarms
 
 - Whole words only, ignoring case. A listed word inside a longer word doesn't count.
-- Text is normalized first: accents folded, look-alike letters from other alphabets mapped
-  back, number and symbol swaps for letters undone, and invisible characters removed.
+- Text is normalized first: accents folded, look-alike letters from other alphabets and
+  small capitals mapped back, number and symbol swaps for letters undone, HTML entities
+  turned into their letters, and invisible characters, HTML comments and tags removed.
+- Text is also read with marks inside a word taken out (bold markers, hyphens, emoji),
+  with spaced or dotted single letters joined, and with a letter typed three or more times
+  squeezed to one. A phrase on a list is also caught written as one word. Numbers are
+  never joined, so scores and step numbers stay as they are.
+- Hate terms of four letters or more are also caught with -s or -'s after them. Swear
+  words aren't, because several of them with an -s are ordinary words.
 - The allow list overrides every other list.
 - The owner's own posts and bots are skipped.
 
 ## Limits
 
 - It reads text only. Images, hand signs, usernames and profile pictures need a person.
+  A changed file that GitHub won't show as text (too large, or not text at all) is labeled
+  for the owner's review instead of passing unread.
 - Ordinary words used to hurt someone aren't on any list. GitHub's own tools cover those:
   hide, lock, block and report.
 - GitHub sends watchers the full text of a new issue or comment by email before the filter

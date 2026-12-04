@@ -38,6 +38,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import html
 import json
 import os
 import re
@@ -82,19 +83,47 @@ LOOKALIKES = str.maketrans({
     "ν": "v", "ο": "o", "ρ": "p", "τ": "t", "υ": "u", "χ": "x", "ω": "w", "ς": "s",
     # Other look-alikes
     "ı": "i", "ł": "l", "ø": "o", "đ": "d", "ß": "ss", "æ": "ae", "œ": "oe",
+    # Small capitals, which have no plain-letter form of their own
+    "ᴀ": "a", "ʙ": "b", "ᴄ": "c", "ᴅ": "d", "ᴇ": "e", "ꜰ": "f", "ɢ": "g", "ʜ": "h",
+    "ɪ": "i", "ᴊ": "j", "ᴋ": "k", "ʟ": "l", "ᴍ": "m", "ɴ": "n", "ᴏ": "o", "ᴘ": "p",
+    "ʀ": "r", "ꜱ": "s", "ᴛ": "t", "ᴜ": "u", "ᴠ": "v", "ᴡ": "w", "ʏ": "y", "ᴢ": "z",
 })
 
 # Symbols swapped in for letters. Applied only in the second ("swapped") reading.
 SYMBOL_SWAPS = str.maketrans({"@": "a", "$": "s", "!": "i", "|": "l", "€": "e", "£": "l"})
 # Digits swapped in for letters. Applied only inside tokens that also hold a letter,
 # so a bare number stays a number.
-DIGIT_SWAPS = str.maketrans({"0": "o", "1": "i", "3": "e", "4": "a", "5": "s", "7": "t"})
+DIGIT_SWAPS = str.maketrans(
+    {"0": "o", "1": "i", "3": "e", "4": "a", "5": "s", "7": "t", "8": "b"}
+)
 
 TOKEN = re.compile(r"[a-z0-9]+")
 
+# Markup that GitHub hides when it shows the text, so it can split a word on screen without
+# splitting it for the eye: HTML comments and tags. Tags that start a new line or block
+# become a space; the rest (like <b></b>) vanish, as they do on screen.
+HTML_COMMENT = re.compile(r"<!--.*?(?:-->|\Z)", re.S)
+BLOCK_TAG = re.compile(r"</?(?:br|p|div|li|ul|ol|hr|tr|td|th|h[1-6]|blockquote|pre)\b[^<>]*>", re.I)
+INLINE_TAG = re.compile(r"</?[a-z][a-z0-9-]*(?:\s[^<>]*)?/?>", re.I)
+
+# For the "joined" reading: anything that isn't a letter, digit or space, sitting between
+# two letters, like zor**bl**ax, zor-blax, z.o.r or an emoji inside a word.
+INSIDE_WORD = re.compile(r"(?<=[a-z])[^a-z0-9\s]{1,4}(?=[a-z])")
+# Three or more single letters or digits, at least one a letter, set apart by spaces or
+# marks: "z o r b" or "z . o . r". Joined into one word in that reading.
+SPACED = re.compile(r"(?<![a-z0-9])[a-z0-9](?:[^a-z0-9]{1,3}[a-z0-9](?![a-z0-9])){2,}")
+# A letter typed three or more times in a row, to stretch a word: zorrrblax.
+STRETCH = re.compile(r"([a-z])\1{2,}")
+SQUEEZE = re.compile(r"([a-z])\1+")
+
 
 def _base(text: str) -> str:
-    """Fold width, case, accents and look-alikes; drop invisible characters."""
+    """Fold width, case, accents and look-alikes; drop invisible characters and the
+    markup that doesn't show on screen; turn HTML entities into their characters."""
+    text = HTML_COMMENT.sub("", text)
+    text = BLOCK_TAG.sub(" ", text)
+    text = INLINE_TAG.sub("", text)
+    text = html.unescape(text)
     text = unicodedata.normalize("NFKC", text).translate(INVISIBLE).casefold()
     text = text.translate(LOOKALIKES)
     text = unicodedata.normalize("NFKD", text)
@@ -103,16 +132,48 @@ def _base(text: str) -> str:
     return re.sub(r"(?<=\w)['’](?=\w)", "", text)
 
 
-def readings(text: str) -> list[list[str]]:
-    """Return two token lists for the text: as written, and with swaps undone."""
+def _swap_digits(tokens: list[str]) -> list[str]:
+    return [
+        tok.translate(DIGIT_SWAPS)
+        if not tok.isdigit() and any(ch.isdigit() for ch in tok) else tok
+        for tok in tokens
+    ]
+
+
+def _join_spaced(match: re.Match) -> str:
+    run = match.group(0)
+    letters = re.sub(r"[^a-z0-9]", "", run)
+    return letters if any(ch.isalpha() for ch in letters) else run
+
+
+@dataclass
+class Reading:
+    tokens: list[str]
+    squeezed: bool = False  # tokens have repeated letters squeezed to one
+    stretched: frozenset[int] = frozenset()  # with squeezed: tokens that were stretched
+
+
+def readings(text: str) -> list[Reading]:
+    """Return the ways the text is read:
+
+    plain    as written
+    swapped  with symbols and digits put back as letters (z0rb3l, flimfl@m)
+    joined   swapped, and with marks inside a word and gaps between single letters
+             taken out (zor**bel**, zor-bel, z o r b e l, zor🙂bel)
+    squeezed joined, with letters typed three or more times in a row squeezed to one
+             (zorrrbel); only given when the text has such a stretch
+    """
     base = _base(text)
     plain = TOKEN.findall(base)
-    swapped = []
-    for tok in TOKEN.findall(base.translate(SYMBOL_SWAPS)):
-        if not tok.isdigit() and any(ch.isdigit() for ch in tok):
-            tok = tok.translate(DIGIT_SWAPS)
-        swapped.append(tok)
-    return [plain, swapped]
+    swapped_text = base.translate(SYMBOL_SWAPS)
+    swapped = _swap_digits(TOKEN.findall(swapped_text))
+    joined_text = SPACED.sub(_join_spaced, INSIDE_WORD.sub("", swapped_text))
+    joined = _swap_digits(TOKEN.findall(joined_text))
+    found = [Reading(plain), Reading(swapped), Reading(joined)]
+    stretched = frozenset(i for i, tok in enumerate(joined) if STRETCH.search(tok))
+    if stretched:
+        found.append(Reading([SQUEEZE.sub(r"\1", t) for t in joined], True, stretched))
+    return found
 
 
 def entry_tokens(term: str) -> tuple[str, ...]:
@@ -235,38 +296,99 @@ class Result:
         self.escalated += other.escalated
 
 
+def _squeeze(entry: tuple[str, ...]) -> tuple[str, ...]:
+    return tuple(SQUEEZE.sub(r"\1", t) for t in entry)
+
+
+def _same_word(tok: str, word: str, plural: bool) -> bool:
+    """The token is the word, or, where plurals are allowed, the word with an -s after it
+    (a possessive -'s reads the same once the apostrophe is gone)."""
+    return tok == word or (plural and tok == word + "s")
+
+
+def _stems(tok: str):
+    yield tok
+    if tok.endswith("s"):
+        yield tok[:-1]
+
+
 class Matcher:
     def __init__(self, lists: Lists):
         self.lists = lists
-        self.by_first: dict[str, list[tuple[str, ...]]] = {}
+        # Each form searched for points back at the list entries it stands for. A phrase
+        # is also searched for written as one word (grim quaxit -> grimquaxit).
+        self.forms: dict[tuple[str, ...], list[tuple[str, ...]]] = {}
+        self.squeezed: dict[tuple[str, ...], list[tuple[str, ...]]] = {}
         for toks in lists.terms:
             if toks in lists.allow:
                 continue
-            self.by_first.setdefault(toks[0], []).append(toks)
-        self.allow_first: dict[str, list[tuple[str, ...]]] = {}
-        for toks in lists.allow:
-            self.allow_first.setdefault(toks[0], []).append(toks)
+            for form in {toks, ("".join(toks),)}:
+                self.forms.setdefault(form, []).append(toks)
+                self.squeezed.setdefault(_squeeze(form), []).append(toks)
+        allow = set(lists.allow) | {("".join(t),) for t in lists.allow}
+        # A plural (-s) is read as the word only for hate terms (block and review), where
+        # a plural is a common dodge. Swear words are left as written, because several of
+        # them with an -s are ordinary words.
+        self.plural_ok = {
+            form
+            for table in (self.forms, self.squeezed)
+            for form, entries in table.items()
+            if any(lists.terms[e] in ("block", "review") for e in entries)
+        }
+        self.by_first = self._index(self.forms)
+        self.allow_first = self._index(allow)
+        # For the squeezed reading, the same forms with repeated letters squeezed to one.
+        self.by_first_sq = self._index(self.squeezed)
+        self.allow_first_sq = self._index(_squeeze(t) for t in allow)
 
     @staticmethod
-    def _find(tokens: list[str], index: dict[str, list[tuple[str, ...]]]):
+    def _index(entries) -> dict[str, list[tuple[str, ...]]]:
+        index: dict[str, list[tuple[str, ...]]] = {}
+        for toks in entries:
+            index.setdefault(toks[0], []).append(toks)
+        return index
+
+    def _find(self, tokens: list[str], index: dict[str, list[tuple[str, ...]]], allow=False):
         for i, tok in enumerate(tokens):
-            for entry in index.get(tok, ()):
-                if tuple(tokens[i:i + len(entry)]) == entry:
-                    yield i, entry
+            seen = set()
+            for stem in _stems(tok):
+                for entry in index.get(stem, ()):
+                    if entry in seen or i + len(entry) > len(tokens):
+                        continue
+                    n = len(entry)
+                    plural = (
+                        (allow or entry in self.plural_ok)
+                        and len(entry[-1]) >= 4 and entry[-1].isalpha()
+                    )
+                    if all(_same_word(tokens[i + k], entry[k], plural and k == n - 1)
+                           for k in range(n)):
+                        seen.add(entry)
+                        yield i, entry
 
     def check(self, text: str) -> Result:
         """Count matches by tier. Each distinct entry counts once per text."""
         found: dict[tuple[str, ...], str] = {}
-        for tokens in readings(text or ""):
+        for reading in readings(text or ""):
+            tokens = reading.tokens
+            allow = self.allow_first_sq if reading.squeezed else self.allow_first
+            index = self.by_first_sq if reading.squeezed else self.by_first
             covered: set[int] = set()
-            for i, entry in self._find(tokens, self.allow_first):
+            for i, entry in self._find(tokens, allow, allow=True):
                 covered.update(range(i, i + len(entry)))
             hits = []
-            for i, entry in self._find(tokens, self.by_first):
-                span = range(i, i + len(entry))
+            for i, found_entry in self._find(tokens, index):
+                span = range(i, i + len(found_entry))
                 if all(j in covered for j in span):
                     continue
-                hits.append((i, entry, self.lists.terms[entry]))
+                if reading.squeezed:
+                    # Only a stretched word counts here; the rest was read already.
+                    if not any(j in reading.stretched for j in span):
+                        continue
+                    entries = self.squeezed[found_entry]
+                else:
+                    entries = self.forms[found_entry]
+                for entry in set(entries):
+                    hits.append((i, entry, self.lists.terms[entry]))
             for i, entry, tier in hits:
                 if tier in ("review", "context") and any(
                     other != entry and o_tier in ("block", "review", "context")
@@ -441,7 +563,11 @@ def check_pull_request(gh: GitHub, matcher: Matcher, pr: dict) -> Finding:
     elif total.tier:
         finding.actions = ["label"]
     if unchecked:
+        # GitHub sends no text for a file that's too big or isn't text, so nothing in it
+        # was read. Those wait for the owner's look rather than passing unseen.
         finding.what += f" ({unchecked} changed file(s) too large or binary to check)"
+        if not finding.actions:
+            finding.actions = ["label"]
     return finding
 
 
@@ -544,11 +670,11 @@ def summarize(mode: str, lists: Lists, findings: list[Finding], outcomes) -> str
     for w in lists.warnings:
         lines.append(f"- ⚠️ {w}")
     lines.append("")
-    hits = [f for f in findings if f.result.tier]
+    hits = [f for f in findings if f.result.tier or f.actions]
     if not hits:
         lines.append("Nothing caught.")
     for f, outcome in zip(findings, outcomes):
-        if not f.result.tier:
+        if not (f.result.tier or f.actions):
             continue
         lines.append(f"- {f.what}: {f.link}")
         lines.append(f"  - Matches by tier: {tier_line(f.result)}")
@@ -570,15 +696,26 @@ def run_event(args) -> int:
     event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
     repo = os.environ["GITHUB_REPOSITORY"]
     lists = Lists()
+    partial = False
     try:
         load_public(lists)
     except ListError as err:
-        print(f"::error::{err}")
-        return 2
+        # Carry on with the private lists, and hold whatever comes in for the owner's look,
+        # because a missing list would otherwise let anything through unseen.
+        print(f"::warning::{err}")
+        lists.warnings.append(
+            f"{str(err)[:1].upper()}{str(err)[1:]}. The public lists weren't used, so everything "
+            "checked in this run waits for the owner's review."
+        )
+        partial = True
     load_private(lists, Path(args.private_lists) if args.private_lists else None)
     matcher = Matcher(lists)
     gh = GitHub(repo, os.environ.get("GITHUB_TOKEN"), act=(mode == "enforce"))
     findings = handle_event(name, event, gh, matcher)
+    if partial:
+        for f in findings:
+            if "label" not in f.actions:
+                f.actions.append("label")
     outcomes = [carry_out(gh, f) if mode == "enforce" else [] for f in findings]
     text = summarize(mode, lists, findings, outcomes)
     print(text)

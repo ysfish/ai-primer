@@ -69,6 +69,14 @@ zensical build --strict && python3 tools/agent_files.py site
 A broken link or a link to a missing heading stops that build. A page missing from
 `nav:` doesn't, so check the menu by hand after adding one.
 
+After changing anything in `tools/` or `.github/word-filter/`, run its tests too (the
+Tests workflow runs them on every pull request):
+
+```sh
+python3 -m unittest discover -s tools
+(cd .github/word-filter && python3 -m unittest)
+```
+
 ## Which files are which
 
 - Documentation is every Markdown page, in `technical/` and `templates/` too.

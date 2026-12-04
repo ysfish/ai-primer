@@ -34,11 +34,37 @@ SNIPPET = re.compile(r'^--8<-- "([^"]+)"\s*$', re.M)
 GITHUB_ONLY = re.compile(r'<p class="github-only">.*?</p>\n*', re.S)
 LINK = re.compile(r'(\]\()([^)\s]+)(\))')
 HREF = re.compile(r'(href=")([^"]+)(")')
+# A fenced code block, indented or not: ``` or ~~~ (three or more), up to a closing fence of the same
+# kind that is at least as long, or the end of the text.
+FENCE = re.compile(r"^[ \t]*(`{3,}|~{3,})[^\n]*\n.*?(?:^[ \t]*\1[`~]*[ \t]*$|\Z)", re.M | re.S)
+# An inline code span: a run of backticks, up to the next run of the same length.
+INLINE = re.compile(r"(?<!`)(`+)(?!`).+?(?<!`)\1(?!`)", re.S)
+
+
+def outside_code(text, change):
+    """Apply change() to the text, leaving fenced and inline code exactly as it is."""
+    out, pos = [], 0
+    for fence in FENCE.finditer(text):
+        out.append(_outside_inline(text[pos:fence.start()], change))
+        out.append(fence.group(0))
+        pos = fence.end()
+    out.append(_outside_inline(text[pos:], change))
+    return "".join(out)
+
+
+def _outside_inline(text, change):
+    out, pos = [], 0
+    for span in INLINE.finditer(text):
+        out.append(change(text[pos:span.start()]))
+        out.append(span.group(0))
+        pos = span.end()
+    out.append(change(text[pos:]))
+    return "".join(out)
 
 
 def settings():
     """The site's address, title and menu pages (in order) from mkdocs.yml."""
-    text = (ROOT / "mkdocs.yml").read_text()
+    text = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
     url = re.search(r"^site_url:\s*(\S+)", text, re.M).group(1).rstrip("/") + "/"
     name = re.search(r'^site_name:\s*"?([^"\n]+)"?', text, re.M).group(1)
     nav = text.split("\nnav:", 1)[1]
@@ -48,8 +74,8 @@ def settings():
 
 def plain(page, url):
     """A page's Markdown, made to stand on its own."""
-    text = (ROOT / page).read_text()
-    text = SNIPPET.sub(lambda m: (ROOT / m.group(1)).read_text().rstrip("\n"), text)
+    text = (ROOT / page).read_text(encoding="utf-8")
+    text = SNIPPET.sub(lambda m: (ROOT / m.group(1)).read_text(encoding="utf-8").rstrip("\n"), text)
     text = GITHUB_ONLY.sub("", text)
 
     def absolute(m):
@@ -60,8 +86,9 @@ def plain(page, url):
         full = posixpath.normpath(posixpath.join(posixpath.dirname(page), path))
         return m.group(1) + url + full + ("#" + anchor if anchor else "") + m.group(3)
 
-    text = LINK.sub(absolute, text)
-    return HREF.sub(absolute, text).rstrip("\n") + "\n"
+    # Links inside code are part of the code (a regex, a script), so they stay as written.
+    text = outside_code(text, lambda part: HREF.sub(absolute, LINK.sub(absolute, part)))
+    return text.rstrip("\n") + "\n"
 
 
 def main():
@@ -77,7 +104,7 @@ def main():
     url, name, pages = settings()
 
     # Every menu page must be in llms.txt, linked by its plain copy.
-    llms = (ROOT / "llms.txt").read_text()
+    llms = (ROOT / "llms.txt").read_text(encoding="utf-8")
     missing = [p for p in pages if f"{url}{p})" not in llms]
     if missing:
         sys.exit("llms.txt is missing these pages; add a line for each:\n  " + "\n  ".join(missing))
@@ -100,7 +127,7 @@ def main():
         else:
             out = site / rel
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(content)
+            out.write_text(content, encoding="utf-8")
             print(f"wrote:       {out} ({size:,} bytes)")
 
 

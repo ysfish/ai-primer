@@ -69,8 +69,9 @@ macOS, as well as on Linux.
 #   ./sync.sh --dir PATH  put the repos in PATH instead of next to library
 #
 # repos.txt holds one repo per line: "notes" means a repo under the same
-# account as library, "someone/notes" means that account's repo. Blank lines
-# and anything after # are ignored.
+# account as library, "someone/notes" means that account's repo, and a full
+# address (https://... or git@...) is used as it is. Blank lines and anything
+# after # are ignored.
 #
 # It never overwrites anything: a repo with unsaved changes, or one that has
 # gone its own way, is skipped with a note. Works with the bash that ships
@@ -111,10 +112,26 @@ esac
 
 address_for() {
   case "$1" in
+    *://*|*@*:*) echo "$1" ;;
     */*) echo "${host}$1.git" ;;
     *)   echo "${host}${account}/$1.git" ;;
   esac
 }
+
+# "account/name" from any address, in lower case, to compare two addresses
+# that may be written differently (https or ssh, with or without .git).
+repo_key() {
+  local a="${1%/}"
+  a="${a%.git}"
+  a="${a##*[:/]}"
+  local b="${1%/}"
+  b="${b%.git}"
+  b="${b%/*}"
+  b="${b##*[:/]}"
+  printf '%s/%s' "$b" "$a" | tr '[:upper:]' '[:lower:]'
+}
+
+skip() { echo "skipped         $name ($1)"; skipped=$((skipped+1)); }
 
 cloned=0; updated=0; current=0; skipped=0
 [ "$dry_run" = 1 ] && echo "Dry run: nothing will change."
@@ -123,43 +140,60 @@ while IFS= read -r line || [ -n "$line" ]; do
   line="${line%%#*}"
   line="$(printf '%s' "$line" | tr -d '[:space:]')"
   [ -z "$line" ] && continue
-  name="${line##*/}"
+  line="${line%/}"
+  name="${line##*[:/]}"
+  name="${name%.git}"
   path="$dir/$name"
+  address="$(address_for "$line")"
 
   if [ "$path" = "$here" ]; then
     continue                                  # that's library itself
   elif [ ! -e "$path" ]; then
     if [ "$dry_run" = 1 ]; then
       echo "would download  $name"
+    elif git clone -q "$address" "$path"; then
+      echo "downloaded      $name"
     else
-      git clone -q "$(address_for "$line")" "$path" &&
-        echo "downloaded      $name" || { echo "FAILED          $name (check the name and your access)"; skipped=$((skipped+1)); continue; }
+      echo "FAILED          $name (check the name and your access)"
+      skipped=$((skipped+1)); continue
     fi
     cloned=$((cloned+1))
   elif [ ! -d "$path/.git" ]; then
-    echo "skipped         $name ($path is there but isn't a git repo)"
-    skipped=$((skipped+1))
-  elif [ -n "$(git -C "$path" status --porcelain)" ]; then
-    echo "skipped         $name (has unsaved changes; commit or put them aside first)"
-    skipped=$((skipped+1))
-  else
-    git -C "$path" fetch -q || { echo "skipped         $name (couldn't reach it)"; skipped=$((skipped+1)); continue; }
-    if [ -z "$(git -C "$path" rev-parse --abbrev-ref --symbolic-full-name '@{u}' 2>/dev/null)" ]; then
-      echo "skipped         $name (this branch isn't linked to one on GitHub)"
-      skipped=$((skipped+1))
-    elif [ "$(git -C "$path" rev-parse HEAD)" = "$(git -C "$path" rev-parse '@{u}')" ]; then
+    skip "$path is there but isn't a git repo"
+  elif [ "$(repo_key "$(git -C "$path" remote get-url origin 2>/dev/null)")" != \
+         "$(repo_key "$address")" ]; then
+    # Two lines with the same repo name under different accounts land on the
+    # same folder; this keeps one from being updated from the other.
+    skip "$path is a copy of another repo, not $(repo_key "$address")"
+  elif [ -n "$(git -C "$path" status --porcelain --untracked-files=no)" ]; then
+    skip "has unsaved changes; commit or put them aside first"
+  elif [ -z "$(git -C "$path" rev-parse --abbrev-ref --symbolic-full-name '@{u}' 2>/dev/null)" ]; then
+    skip "this branch isn't linked to one on GitHub"
+  elif [ "$dry_run" = 1 ]; then
+    # Ask GitHub where its branch is without downloading anything.
+    upstream="$(git -C "$path" rev-parse --abbrev-ref --symbolic-full-name '@{u}')"
+    theirs="$(git -C "$path" ls-remote origin "refs/heads/${upstream#*/}" 2>/dev/null | cut -f1)"
+    if [ -z "$theirs" ]; then
+      skip "couldn't reach it"
+    elif [ "$theirs" = "$(git -C "$path" rev-parse HEAD)" ]; then
       current=$((current+1))
-    elif git -C "$path" merge-base --is-ancestor HEAD '@{u}'; then
-      if [ "$dry_run" = 1 ]; then
-        echo "would update    $name"
-      else
-        git -C "$path" merge -q --ff-only '@{u}' && echo "updated         $name"
-      fi
-      updated=$((updated+1))
+    elif [ -n "$(git -C "$path" rev-list -n 1 '@{u}..HEAD')" ]; then
+      skip "has changes GitHub doesn't; push or sort them out first"
     else
-      echo "skipped         $name (has changes GitHub doesn't; push or sort them out first)"
-      skipped=$((skipped+1))
+      echo "would update    $name"
+      updated=$((updated+1))
     fi
+  elif ! git -C "$path" fetch -q; then
+    skip "couldn't reach it"
+  elif [ "$(git -C "$path" rev-parse HEAD)" = "$(git -C "$path" rev-parse '@{u}')" ]; then
+    current=$((current+1))
+  elif ! git -C "$path" merge-base --is-ancestor HEAD '@{u}'; then
+    skip "has changes GitHub doesn't; push or sort them out first"
+  elif git -C "$path" merge -q --ff-only '@{u}'; then
+    echo "updated         $name"
+    updated=$((updated+1))
+  else
+    skip "couldn't update; a file there may be in the way"
   fi
 done < "$list"
 
@@ -178,6 +212,10 @@ A few things worth knowing:
   that repo for you, rather than trying to combine them.
 - **It only touches the branch you're on.** If you left a repo on a test branch, that's
   the branch it updates.
+- **New files you haven't saved yet don't stop it,** like the `.DS_Store` files a Mac
+  leaves around. Changes to files Git already tracks do.
+- **A dry run asks GitHub where things stand but downloads nothing,** so your copies are
+  exactly as they were afterwards.
 - **Its exit code says whether anything was skipped** (0 for a clean run, 1 if
   something was skipped), so you can use it in another script if you like.
 - **A small device can take one folder of a repo,** rather than the whole thing, with
@@ -197,15 +235,26 @@ if any of them look like a password, key or token.
 # Save as .git/hooks/pre-commit in a repo and make it executable.
 # A false alarm? Commit with: git commit --no-verify
 
-# A named value: password = "...", "token": "...", API_KEY=..., aws_secret_access_key: ...
-named="(password|passwd|secret|api[_-]?key|token)([_-][[:alnum:]]+)*[\"']?[[:space:]]*[:=][[:space:]]*[\"']?[^[:space:]\"']{8,}"
-# Well-known key shapes, even with no name next to them (these are case-sensitive)
+# A named value in quotes: password = "...", "token": "...", api_key: '...'
+named="(password|passwd|secret|api[_-]?key|token)([_-][[:alnum:]]+)*[\"']?[[:space:]]*[:=][[:space:]]*[\"'][^[:space:]\"']{8,}"
+# A named value with no quotes, at the start of a line, as in a settings file:
+# API_KEY=..., export DB_PASS=..., password: ... Only a value of 8 or more
+# characters on a line that holds a digit counts, so a plain variable name like
+# max_token_limit = default_limit isn't mistaken for one.
+setting="^\+[[:space:]]*(export[[:space:]]+)?([[:alnum:]_.-]*(password|passwd|secret|api[_-]?key|token)|([[:alnum:].-]*_)?pass)([_.-][[:alnum:]]*)*[[:space:]]*[:=][[:space:]]*[^[:space:]\"'#(){}\$<]{8,}[[:space:]]*$"
+# Well-known key shapes, even with no name next to them (these are case-sensitive):
+# Amazon, GitHub, keys that start sk-, Slack, DigitalOcean, Resend, private keys
 shapes='AKIA[0-9A-Z]{16}|gh[pousr]_[[:alnum:]]{36,}|github_pat_[[:alnum:]_]{22,}'
 shapes="$shapes|(^|[^[:alnum:]_-])sk-[[:alnum:]_-]{20,}|xox[abprs]-[[:alnum:]-]{10,}"
+shapes="$shapes|do[opr]_v1_[a-f0-9]{64}|(^|[^[:alnum:]_])re_[[:alnum:]]{8,}_[[:alnum:]]{20,}"
 shapes="$shapes|BEGIN [A-Z ]*PRIVATE KEY"
+# A password inside an address, as in a database address with name:password@
+# before the host name
+in_url='[[:alpha:]][[:alnum:]+.-]*://[^/[:space:]:@]+:[^/[:space:]@$<{]{3,}@'
 
 added=$(git diff --cached -U0 --no-color | grep '^+' | grep -v '^+++')
-if printf '%s\n' "$added" | grep -Eiq "$named" ||
+if printf '%s\n' "$added" | grep -Eiq "$named|$in_url" ||
+   printf '%s\n' "$added" | grep -Ei "$setting" | grep -q '[0-9]' ||
    printf '%s\n' "$added" | grep -Eq "$shapes"; then
   echo "Stopped: this change looks like it contains a password, key or token." >&2
   echo "Move it into an ignored settings file, then commit again." >&2
@@ -220,9 +269,9 @@ don't travel with it, so add it on each computer. Your assistant can add a line 
 `sync.sh` that copies it into each repo it downloads.
 
 It's a safety net, not a guarantee. It looks for a handful of shapes: a value next to a
-word like password, secret, token or API key (in settings files and in JSON), and a few
-well-known key formats (Amazon Web Services, GitHub, Slack, keys that start `sk-`, and
-private key files). Plenty of other secrets look like none of these and will get
+word like password, secret, token or API key (in settings files and in JSON), a
+password inside an address, and a few well-known key formats (Amazon Web Services,
+GitHub, Slack, DigitalOcean, Resend, keys that start `sk-`, and private key files). Plenty of other secrets look like none of these and will get
 through. For real coverage, use a dedicated scanner such as
 [gitleaks](https://github.com/gitleaks/gitleaks) or
 [TruffleHog](https://github.com/trufflesecurity/trufflehog). At the time of writing
@@ -275,7 +324,9 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
       - name: Every folder has a contents line
         run: python3 contents-table/build_contents.py --check
 
@@ -285,7 +336,11 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      # The newest main, not the commit that started this run, in case more
+      # changes landed while it waited its turn.
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
       - name: Rebuild the table
         run: python3 contents-table/build_contents.py
       - name: Commit it if it changed
@@ -298,7 +353,17 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
           git commit -m "Contents: rebuild the table from the folder READMEs"
-          git push
+          # If main moved on in the meantime, put this commit on top and try again.
+          for try in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            echo "main moved on; trying again ($try)"
+            git pull --rebase origin main || { git rebase --abort; break; }
+            python3 contents-table/build_contents.py
+            git add README.md
+            git diff --cached --quiet || git commit --amend --no-edit
+          done
+          echo "Couldn't save the table. Run this workflow again by hand." >&2
+          exit 1
 ```
 
 The script, saved as `contents-table/build_contents.py` (that folder needs its own
@@ -335,13 +400,15 @@ Exit codes: 0 fine, 1 a folder is missing or has a bad description,
 import argparse
 import difflib
 import re
+import subprocess
 import sys
 from pathlib import Path
 
 START = "<!-- contents:start -->"
 END = "<!-- contents:end -->"
 MARKER = re.compile(r"^<!--\s*contents:\s*(.*?)\s*-->\s*$", re.M)
-FENCE = re.compile(r"^(```|~~~).*?^\1[^\S\n]*$", re.M | re.S)
+# A fenced code block, ``` or ~~~ of any length, up to a closing fence at least as long.
+FENCE = re.compile(r"^[ \t]*(`{3,}|~{3,})[^\n]*\n.*?(?:^[ \t]*\1[`~]*[ \t]*$|\Z)", re.M | re.S)
 HEADER ="| Folder | What it is |\n|--------|------------|\n"
 
 
@@ -350,9 +417,15 @@ class Problem(Exception):
 
 
 def folders(repo):
-    """Top-level folders, skipping hidden ones like .git and .github."""
+    """Top-level folders that hold files saved in Git, skipping hidden ones like
+    .github. Folders that exist only on this computer aren't listed."""
+    out = subprocess.run(["git", "-C", str(repo), "ls-files", "-z"],
+                         capture_output=True, text=True)
+    if out.returncode != 0:
+        raise SystemExit(f"{repo} isn't a Git repo: {out.stderr.strip()}")
+    names = {path.split("/", 1)[0] for path in out.stdout.split("\0") if "/" in path}
     return sorted(
-        (p for p in repo.iterdir() if p.is_dir() and not p.name.startswith(".")),
+        (repo / name for name in names if not name.startswith(".")),
         key=lambda p: p.name.lower(),
     )
 
@@ -388,7 +461,9 @@ def collect(repo):
             problems.append(str(e))
             continue
         if text is not None:
-            rows.append(f"| [{folder.name}]({folder.name}/) | {text} |\n")
+            # The <...> keeps a folder name with spaces in one working link.
+            name = folder.name.replace("[", "\\[").replace("]", "\\]")
+            rows.append(f"| [{name}](<{folder.name}/>) | {text} |\n")
     return rows, problems
 
 
@@ -487,9 +562,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           fetch-depth: 0
+          persist-credentials: false
       - name: Install the tools
         run: sudo apt-get update -qq && sudo apt-get install -y -qq shellcheck gitleaks
       - name: Run every test
@@ -574,9 +650,11 @@ show_diff=0
 [ -f "$template" ] || { echo "Can't find $template" >&2; exit 2; }
 
 # Print one "## Heading" section of a file, up to the next "## " heading,
-# without the blank lines at its end.
+# without the blank lines at its end. Windows line endings are ignored, so a
+# file saved on Windows doesn't look different everywhere.
 section() {
   awk -v want="## $2" '
+    { sub(/\r$/, "") }
     $0 == want { inside = 1; print; next }
     inside && /^## / { exit }
     inside && /^[[:space:]]*$/ { gap = gap "\n"; next }   # hold blank lines
@@ -588,11 +666,21 @@ tmp="$(mktemp -d)" || exit 2
 trap 'rm -rf "$tmp"' EXIT
 differ=0
 
+# A heading the template doesn't have would make every repo look fine.
+while IFS= read -r heading; do
+  if [ -z "$(section "$template" "$heading")" ]; then
+    echo "template/CLAUDE.md has no \"## $heading\" section; fix the list or the template." >&2
+    exit 2
+  fi
+done <<< "$shared"
+
 while IFS= read -r line || [ -n "$line" ]; do
   line="${line%%#*}"
   line="$(printf '%s' "$line" | tr -d '[:space:]')"
   [ -z "$line" ] && continue
-  name="${line##*/}"
+  line="${line%/}"
+  name="${line##*[:/]}"
+  name="${name%.git}"
   rules="$dir/$name/CLAUDE.md"
   [ -d "$dir/$name/.git" ] || continue          # not downloaded here
   if [ ! -f "$rules" ]; then
@@ -748,18 +836,30 @@ while IFS= read -r line || [ -n "$line" ]; do
   line="${line%%#*}"
   line="$(printf '%s' "$line" | tr -d '[:space:]')"
   [ -z "$line" ] && continue
-  case "$line" in */*) full="$line" ;; *) full="$account/$line" ;; esac
+  line="${line%/}"
+  case "$line" in
+    *://*|*@*:*)                              # a full address, used as it is
+      url="$line"; full="${line%.git}"
+      name="${full##*[:/]}"; full="${full%/*}"; full="${full##*[:/]}/$name" ;;
+    */*) full="$line"; url="${host}$full.git" ;;
+    *)   full="$account/$line"; url="${host}$full.git" ;;
+  esac
   copy="$dest/$full.git"
 
   if [ -d "$copy" ]; then
     kind=updated
   else
     kind=copied
-    if [ "$dry_run" = 0 ] && ! { mkdir -p "$(dirname "$copy")" && new_copy "$copy" "${host}$full.git"; }; then
+    if [ "$dry_run" = 0 ] && ! { mkdir -p "$(dirname "$copy")" && new_copy "$copy" "$url"; }; then
       echo "FAILED          $full (couldn't make $copy)"; failed=$((failed+1)); continue
     fi
   fi
   if [ "$dry_run" = 1 ]; then
+    # Check this machine can reach it, without downloading anything.
+    if ! git ls-remote -q "$url" HEAD > /dev/null 2>&1; then
+      echo "FAILED          $full (check the name and this machine's access)"
+      failed=$((failed+1)); continue
+    fi
     [ "$kind" = copied ] && echo "would copy      $full" || echo "would update    $full"
   elif git -C "$copy" fetch -q origin; then
     printf '%-16s%s\n' "$kind" "$full"
@@ -771,7 +871,11 @@ while IFS= read -r line || [ -n "$line" ]; do
   if [ "$kind" = copied ]; then made=$((made+1)); else updated=$((updated+1)); fi
 done < "$here/repos.txt"
 
-echo "Done: $made new, $updated updated, $failed failed."
+if [ "$dry_run" = 1 ]; then
+  echo "Done: $made to copy, $updated to update, $failed can't be reached."
+else
+  echo "Done: $made new, $updated updated, $failed failed."
+fi
 [ "$failed" = 0 ]
 ```
 

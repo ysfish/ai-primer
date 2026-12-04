@@ -100,6 +100,74 @@ class MatchingTests(unittest.TestCase):
         self.assertEqual(lists.terms[("blorp",)], "block")
 
 
+class EvasionTests(unittest.TestCase):
+    """Ways of writing a word that still show it on screen."""
+
+    def setUp(self):
+        self.m = wf.Matcher(make_lists())
+
+    def tier(self, text):
+        return self.m.check(text).tier
+
+    def test_markup_inside_a_word(self):
+        self.assertEqual(self.tier("zor**bel**"), "block")
+        self.assertEqual(self.tier("zor<!-- -->bel"), "block")
+        self.assertEqual(self.tier("zor<b></b>bel"), "block")
+        self.assertEqual(self.tier("&#122;orbel"), "block")
+
+    def test_marks_and_gaps_between_letters(self):
+        self.assertEqual(self.tier("zor-bel"), "block")
+        self.assertEqual(self.tier("zor_bel"), "block")
+        self.assertEqual(self.tier("zor🙂bel"), "block")
+        self.assertEqual(self.tier("z o r b e l"), "block")
+        self.assertEqual(self.tier("z.o.r.b.e.l"), "block")
+
+    def test_stretched_letters(self):
+        self.assertEqual(self.tier("zorrrbelll"), "block")
+        self.assertEqual(self.tier("fliiimflam"), "profanity")
+
+    def test_small_capitals_and_8_for_b(self):
+        self.assertEqual(self.tier("ᴢᴏʀʙᴇʟ"), "block")
+        self.assertEqual(self.tier("zor8el"), "block")
+
+    def test_plurals_of_hate_terms(self):
+        self.assertEqual(self.tier("zorbels"), "block")
+        self.assertEqual(self.tier("a zorbel's take"), "block")
+        self.assertEqual(self.tier("grim quaxit marchs"), "block")
+
+    def test_swear_words_take_no_plural(self):
+        self.assertIsNone(self.tier("flimflams"))
+
+    def test_short_words_take_no_plural(self):
+        lists = make_lists()
+        lists.add("zub", "block")
+        self.assertIsNone(wf.Matcher(lists).check("zubs").tier)
+
+    def test_phrase_written_as_one_word(self):
+        self.assertEqual(self.tier("grimquaxitmarch"), "block")
+
+    def test_ordinary_text_stays_clean(self):
+        for text in (
+            "Steps 1 2 3 and a b c.",
+            "Score was 8-8, then 14-12.",
+            "Visit www.example.com or read the README_FILE.",
+            "Use `my_var` and <b>bold</b> text, then a <br> break.",
+            "Wait... what?? Sooo good!!!",
+        ):
+            with self.subTest(text=text):
+                self.assertIsNone(self.tier(text))
+
+    def test_numbers_are_not_joined(self):
+        lists = make_lists()
+        lists.add("123", "review")
+        self.assertIsNone(wf.Matcher(lists).check("1 2 3").tier)
+        self.assertIsNone(wf.Matcher(lists).check("1-2-3").tier)
+
+    def test_allow_list_covers_new_readings(self):
+        self.assertIsNone(self.tier("snerk-tide"))
+        self.assertIsNone(self.tier("snerktide"))
+
+
 class ListLoadingTests(unittest.TestCase):
     def test_cuss_parser(self):
         js = "export const cuss = {\n  alpha: 2,\n  'beta gamma': 1,\n  \"delta\": 2\n}\n"
@@ -241,3 +309,38 @@ class EventTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def test_unreadable_pr_file_waits_for_review(self):
+        gh = FakeGitHub(files=[{"filename": "big.bin", "status": "added"}])
+        ev = event(pull_request={"number": 9, "title": "t", "body": "", "html_url": "u",
+                                 "user": {"login": "x"}})
+        (f,) = wf.handle_event("pull_request_target", ev, gh, self.m)
+        self.assertIsNone(f.result.tier)
+        self.assertEqual(f.actions, ["label"])
+        self.assertFalse(f.fails_check)
+        text = wf.summarize("report", make_lists(), [f], [[]])
+        self.assertIn("too large or binary", text)
+
+
+class ListFailureTests(unittest.TestCase):
+    def test_missing_public_lists_hold_everything_for_review(self):
+        import os
+        from unittest import mock
+
+        with tempfile.TemporaryDirectory() as tmp:
+            ev_path = Path(tmp) / "event.json"
+            ev_path.write_text(json.dumps(event(issue={"number": 3}, comment={
+                "body": "a friendly note", "html_url": "u", "node_id": "N",
+                "user": {"login": "x"}})), encoding="utf-8")
+            env = {"FILTER_MODE": "report", "GITHUB_EVENT_NAME": "issue_comment",
+                   "GITHUB_EVENT_PATH": str(ev_path), "GITHUB_REPOSITORY": "owner/repo",
+                   "GITHUB_STEP_SUMMARY": str(Path(tmp) / "summary.md")}
+            args = mock.Mock(dry_run=False, private_lists=None)
+            with mock.patch.dict(os.environ, env), \
+                    mock.patch.object(wf, "load_public", side_effect=wf.ListError("couldn't download it")), \
+                    mock.patch("sys.stdout"):
+                self.assertEqual(wf.run_event(args), 0)
+            summary = (Path(tmp) / "summary.md").read_text(encoding="utf-8")
+        self.assertIn("Couldn't download it", summary)
+        self.assertIn("Would: label it", summary)
+
