@@ -56,14 +56,24 @@ upload it where the app keeps skills. In Claude, at the time of writing, that's
 **Customize**, then **Skills**, one zip per skill, and skills need the setting for code
 execution and file creation turned on. In other apps, look for "skills" in the settings.
 
-**With a coding agent.** Unzip the whole set and put the five folders where your agent
-looks for skills. Each tool has its own folder; the table in
+**In Claude Code,** the set is a plugin. Add it with two commands, and it can be updated
+with one:
+
+```sh
+claude plugin marketplace add ysfish/symphonic-method-skills
+claude plugin install symphonic-method@symphonic-method
+```
+
+**With another coding agent.** Unzip the whole set and put the five folders where your
+agent looks for skills. Each tool has its own folder; the table in
 [Same Song, Different Band](technical/HARNESSES.md#subagents-skills-and-mcp) lists them.
 
-**From GitHub.** The skills are plain text files in
-[the skills folder](https://github.com/ysfish/ai-primer/tree/main/skills) of this
-guide's public repo, so you can read every word before you use them, or copy them into
-your own notes.
+**From GitHub.** The skills have a repo of their own,
+[ysfish/symphonic-method-skills](https://github.com/ysfish/symphonic-method-skills),
+laid out the way skill tools and directories expect. They're written in
+[this guide's repo](https://github.com/ysfish/ai-primer/tree/main/skills) and copied
+there, so you can read every word before you use them, or copy them into your own
+notes.
 
 ## Set me up
 
