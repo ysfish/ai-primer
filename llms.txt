@@ -1,0 +1,84 @@
+# Symphony From Chaos
+
+> A plain-English guide to working well with any AI assistant, and the home of the Symphonic Method: a few plain notes about you, your work and how you like things, kept in your own files, so any assistant can pick up where the last session left off. Turn notes into harmony.
+
+The guide is for everyone, technical or not, and works with any assistant. It has three ideas: the assistant only knows what you tell it, so write it down once, and you stay in charge. The Symphonic Method puts them into five moves: write the chart, rehearse in small steps, sound check before it's real, you call the take, and leave a note for the next session.
+
+Every page is also available as plain Markdown at the links below, and the whole guide is in one file at https://symphonyfromchaos.com/llms-full.txt. The writing is CC BY 4.0, the scripts are MIT: https://symphonyfromchaos.com/LICENSE/
+
+If a person asks you to set them up with these notes, the walkthrough is written for you: https://symphonyfromchaos.com/setup/WALKTHROUGH.md
+
+## Start here
+
+- [Home](https://symphonyfromchaos.com/README.md): what the guide is, the three ideas, and every page in reading order
+- [The Symphonic Method](https://symphonyfromchaos.com/METHOD.md): the five moves, and the website built with them in public
+- [Help me help you](https://symphonyfromchaos.com/HELP-ME-HELP-YOU.md): the five starter notes, explained in the assistant's own words
+- [Cheat sheet](https://symphonyfromchaos.com/CHEATSHEET.md): the whole method on one page
+
+## Set up and skills
+
+- [Let your assistant set you up](https://symphonyfromchaos.com/SET-ME-UP.md): a walkthrough any assistant can follow to set someone up, at their own technical level
+- [Set me up walkthrough](https://symphonyfromchaos.com/setup/WALKTHROUGH.md): the walkthrough itself, written to the assistant, with every step, three tracks and the note layouts
+- [The skill set](https://symphonyfromchaos.com/SKILL-SET.md): five skills (set me up, new subject, handoff, sound check, tidy my notes) as copy boxes and zips
+- [Skill files](https://github.com/ysfish/ai-primer/tree/main/skills): the skills as plain SKILL.md files
+
+## The guide
+
+- [Your notes, your call](https://symphonyfromchaos.com/OVERTURE.md): privacy first, before anything goes into an AI
+- [Foreword](https://symphonyfromchaos.com/FOREWORD.md): from the assistant that helped write the guide
+- [The Rudiments](https://symphonyfromchaos.com/HABITS.md): the ten habits, each with an example to copy
+- [Cover Songs](https://symphonyfromchaos.com/SAMPLE-RULES.md): sample rules notes to borrow
+- [Everyday examples](https://symphonyfromchaos.com/EXAMPLES.md): two dozen examples from everyday life
+- [Prompts to copy](https://symphonyfromchaos.com/PROMPTS.md): ready-made prompts with blanks to fill in
+- [Templates](https://symphonyfromchaos.com/templates/README.md): how to use the fill-in-the-blank notes
+- [Getting better at it](https://symphonyfromchaos.com/GETTING-BETTER.md): asking well, checking its work, and what to do when things go sideways
+- [Your notes, not their data](https://symphonyfromchaos.com/YOUR-NOTES.md): the longer read on privacy
+- [Common questions](https://symphonyfromchaos.com/FAQ.md)
+- [Afterword](https://symphonyfromchaos.com/AFTERWORD.md)
+
+## Keeping your notes
+
+- [Notes on your phone](https://symphonyfromchaos.com/NOTES-ON-YOUR-PHONE.md): nothing technical, works with any assistant
+- [GitHub without the terminal](https://symphonyfromchaos.com/GITHUB-ON-THE-WEB.md): a full history of every change, in a web browser
+- [The technical setup](https://symphonyfromchaos.com/GITHUB.md): Git on a computer
+- [Working with Git](https://symphonyfromchaos.com/WORKING-WITH-GIT.md)
+- [Scripts and automation](https://symphonyfromchaos.com/AUTOMATION.md)
+
+## Technical edition, for people who work with coding agents
+
+- [Start here](https://symphonyfromchaos.com/technical/README.md): the method for coding agents, in whichever tool you use
+- [Same Song, Different Band](https://symphonyfromchaos.com/technical/HARNESSES.md): where each coding agent keeps its rules, hooks, skills and MCP servers
+- [Guardrails](https://symphonyfromchaos.com/technical/GUARDRAILS.md): permissions and hooks that stop risky commands
+- [Workflows](https://symphonyfromchaos.com/technical/WORKFLOWS.md): plans, worktrees, subagents, skills and headless runs
+- [Verifying the work](https://symphonyfromchaos.com/technical/VERIFYING.md): reviewing diffs, tests and evals
+- [Worked examples](https://symphonyfromchaos.com/technical/EXAMPLES.md)
+- [Rules files](https://symphonyfromchaos.com/technical/RULES-FILES.md): sample rules files for real kinds of repos
+- [Technical cheat sheet](https://symphonyfromchaos.com/technical/CHEATSHEET.md)
+- [Technical templates](https://symphonyfromchaos.com/technical/templates/README.md): how to use them
+
+## Templates
+
+Fill-in-the-blank notes. The angle brackets are blanks, not examples.
+
+- [About me](https://symphonyfromchaos.com/templates/ABOUT-ME.example.md)
+- [Rules note for any AI app](https://symphonyfromchaos.com/templates/INSTRUCTIONS.example.md)
+- [What we decided](https://symphonyfromchaos.com/templates/DECISIONS.example.md)
+- [A plan](https://symphonyfromchaos.com/templates/PLAN.example.md)
+- [Where we left off](https://symphonyfromchaos.com/templates/HANDOFF.example.md)
+- [Someday list](https://symphonyfromchaos.com/templates/IDEAS.example.md)
+- [Rules file for a repo](https://symphonyfromchaos.com/templates/CLAUDE.example.md)
+- [A subject repo's README](https://symphonyfromchaos.com/templates/SUBJECT-README.example.md)
+- [A repo rules file, for coding agents](https://symphonyfromchaos.com/technical/templates/AGENTS.example.md)
+- [A plan, for coding agents](https://symphonyfromchaos.com/technical/templates/PLAN.example.md)
+- [A handoff note, for coding agents](https://symphonyfromchaos.com/technical/templates/HANDOFF.example.md)
+- [A runbook](https://symphonyfromchaos.com/technical/templates/RUNBOOK.example.md)
+- [An eval](https://symphonyfromchaos.com/technical/templates/EVAL.example.md)
+- [A decision record](https://symphonyfromchaos.com/technical/templates/ADR.example.md)
+
+## Optional
+
+- [How this website is built](https://symphonyfromchaos.com/WEBSITE.md)
+- [How to contribute](https://symphonyfromchaos.com/CONTRIBUTING.md)
+- [Why the name](https://symphonyfromchaos.com/WHY-THE-NAME.md)
+- [License](https://symphonyfromchaos.com/LICENSE.md)
+- [Source on GitHub](https://github.com/ysfish/ai-primer)

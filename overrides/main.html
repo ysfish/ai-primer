@@ -51,6 +51,16 @@
   {%- else %}
     {%- set share_description = config.site_description %}
   {%- endif %}
+  {#- On the home page, a short description of the site for search engines: its name,
+      address, what it is and its license. -#}
+  {%- if page and (page.is_homepage or page.url in ["", "/", "index.html"]) %}
+  <script type="application/ld+json">
+  {{ {"@context": "https://schema.org", "@type": "WebSite", "name": config.site_name,
+      "url": config.site_url, "description": config.site_description | trim,
+      "inLanguage": "en-US",
+      "license": "https://creativecommons.org/licenses/by/4.0/"} | tojson }}
+  </script>
+  {%- endif %}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ config.site_name }}">
   <meta property="og:title" content="{{ share_title }}">
