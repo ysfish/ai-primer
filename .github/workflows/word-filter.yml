@@ -26,8 +26,13 @@ on:
 
 permissions: {}
 
+# One queue per comment, review, issue or pull request. GitHub keeps only the newest waiting
+# run in a queue, so a shared queue per issue would drop checks of other people's comments;
+# per comment, a dropped run is only an older edit of the same comment.
 concurrency:
-  group: word-filter-${{ github.event.issue.number || github.event.pull_request.number }}
+  group: >-
+    word-filter-${{ github.event_name }}-${{ github.event.comment.id || github.event.review.id
+    || github.event.issue.number || github.event.pull_request.number }}
   cancel-in-progress: false
 
 jobs:

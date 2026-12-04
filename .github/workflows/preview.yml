@@ -2,6 +2,9 @@
 # comments the preview link on the pull request. More commits on the branch update
 # the same preview. Only one preview exists at a time: while one pull request has
 # it, others get a comment instead. See WEBSITE.md, "Previews for pull requests".
+#
+# No text from the pull request is placed in a script: values reach the shell as
+# environment variables only.
 name: Preview site
 
 on:
@@ -23,9 +26,15 @@ jobs:
     # the DigitalOcean token.
     if: github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      PR: ${{ github.event.pull_request.number }}
     steps:
       - name: Check out the pull request
-        uses: actions/checkout@v4
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
 
       # Each preview is a separate app, and apps past the free allowance cost money.
       # Previews are named after the repo and the pull request number, like
@@ -35,8 +44,6 @@ jobs:
         id: slot
         env:
           DIGITALOCEAN_TOKEN: ${{ secrets.DIGITALOCEAN_ACCESS_TOKEN }}
-          REPO: ${{ github.repository }}
-          PR: ${{ github.event.pull_request.number }}
         run: |
           set -euo pipefail
           prefix="$(printf '%s' "$REPO" | tr '[:upper:]/' '[:lower:]-')-"
@@ -48,22 +55,27 @@ jobs:
           echo "taken_by=$others" >> "$GITHUB_OUTPUT"
           if [ -n "$others" ]; then echo "Preview slot in use by: $others"; fi
 
+      # Said once per pull request: later pushes find the earlier comment by its marker.
       - name: Say the slot is taken
         if: steps.slot.outputs.taken_by != ''
-        uses: actions/github-script@v7
-        with:
-          script: |
-            github.rest.issues.createComment({
-              issue_number: context.issue.number,
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              body: `⏸️ No preview yet: another pull request has the one preview slot (${{ steps.slot.outputs.taken_by }}). Merge or close that one, then push a commit here, or close and reopen this pull request.`
-            })
+        env:
+          TAKEN_BY: ${{ steps.slot.outputs.taken_by }}
+        run: |
+          set -euo pipefail
+          marker='<!-- preview-slot-taken -->'
+          if gh api "repos/$REPO/issues/$PR/comments?per_page=100" --jq '.[].body' \
+              | grep -qF "$marker"; then
+            echo "Already said so on this pull request."
+            exit 0
+          fi
+          body="$(printf '%s\n⏸️ No preview yet: another pull request has the one preview slot (%s). Merge or close that one, then push a commit here, or close and reopen this pull request.' \
+            "$marker" "$TAKEN_BY")"
+          gh api "repos/$REPO/issues/$PR/comments" -f body="$body" > /dev/null
 
       - name: Deploy a preview to App Platform
         id: deploy
         if: steps.slot.outputs.taken_by == ''
-        uses: digitalocean/app_action/deploy@v2
+        uses: digitalocean/app_action/deploy@cc55bc9b848d25f9c1c9f831cf843fbab3fbfb15 # v2.0.11
         with:
           token: ${{ secrets.DIGITALOCEAN_ACCESS_TOKEN }}
           deploy_pr_preview: "true"
@@ -71,26 +83,48 @@ jobs:
           # variable; left empty, previews land in the account's default project.
           project_id: ${{ vars.DIGITALOCEAN_PROJECT_ID }}
 
-      - name: Comment the preview link
+      # Two pull requests opened at once can both find the slot free. Whichever preview
+      # was made first keeps it; the other is deleted again and says the slot is taken.
+      - name: Keep only one preview
+        id: race
         if: steps.slot.outputs.taken_by == ''
-        uses: actions/github-script@v7
-        with:
-          script: |
-            github.rest.issues.createComment({
-              issue_number: context.issue.number,
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              body: `📖 Preview is ready: ${{ fromJson(steps.deploy.outputs.app).live_url }}\n\nLooks good? Merge to publish it.`
-            })
+        env:
+          DIGITALOCEAN_TOKEN: ${{ secrets.DIGITALOCEAN_ACCESS_TOKEN }}
+          APP: ${{ steps.deploy.outputs.app }}
+        run: |
+          set -euo pipefail
+          prefix="$(printf '%s' "$REPO" | tr '[:upper:]/' '[:lower:]-')-"
+          mine="$(jq -r '.id' <<<"$APP")"
+          first="$(curl -fsS -H "Authorization: Bearer $DIGITALOCEAN_TOKEN" \
+              "https://api.digitalocean.com/v2/apps?per_page=200" \
+            | jq -r --arg p "$prefix" \
+              '[.apps[]? | select(.spec.name | startswith($p))] | sort_by(.created_at)
+               | first | "\(.id) \(.spec.name)"')"
+          if [ "${first%% *}" = "$mine" ] || [ "$first" = "null null" ]; then
+            echo "lost=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "Another preview was made first (${first#* }); deleting this one."
+          curl -fsS -X DELETE -H "Authorization: Bearer $DIGITALOCEAN_TOKEN" \
+            "https://api.digitalocean.com/v2/apps/$mine"
+          echo "lost=${first#* }" >> "$GITHUB_OUTPUT"
+          body="⏸️ No preview yet: another pull request took the one preview slot (${first#* }) at the same moment. Merge or close that one, then push a commit here, or close and reopen this pull request."
+          gh api "repos/$REPO/issues/$PR/comments" -f body="$body" > /dev/null
+
+      - name: Comment the preview link
+        if: steps.slot.outputs.taken_by == '' && steps.race.outputs.lost == ''
+        env:
+          APP: ${{ steps.deploy.outputs.app }}
+        run: |
+          set -euo pipefail
+          url="$(jq -r '.live_url' <<<"$APP")"
+          body="$(printf '📖 Preview is ready: %s\n\nLooks good? Merge to publish it.' "$url")"
+          gh api "repos/$REPO/issues/$PR/comments" -f body="$body" > /dev/null
 
       - name: Comment if the preview failed
         if: failure()
-        uses: actions/github-script@v7
-        with:
-          script: |
-            github.rest.issues.createComment({
-              issue_number: context.issue.number,
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              body: `⚠️ The preview didn't deploy. Logs: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}`
-            })
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh api "repos/$REPO/issues/$PR/comments" \
+            -f body="⚠️ The preview didn't deploy. Logs: $RUN_URL" > /dev/null
