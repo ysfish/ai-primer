@@ -8,6 +8,7 @@ the [guide](README.md).
 
 - [Which AI app should I use?](#which-ai-app-should-i-use)
 - [Do I have to pay for it?](#do-i-have-to-pay-for-it)
+- [Is there an age limit?](#is-there-an-age-limit)
 - [I'm not technical. Can I break something?](#im-not-technical-can-i-break-something)
 - [Can I talk to it instead of typing?](#can-i-talk-to-it-instead-of-typing)
 - [Can it read a photo of a letter or a form?](#can-it-read-a-photo-of-a-letter-or-a-form)
@@ -17,7 +18,7 @@ the [guide](README.md).
 **Memory and privacy**
 
 - [Does it remember me?](#does-it-remember-me)
-- [Is what I type private?](#is-what-i-type-private)
+- [Is it safe? Is what I type private?](#is-it-safe-is-what-i-type-private)
 - [Can it see my email, calendar or files?](#can-it-see-my-email-calendar-or-files)
 - [Can I use it for work?](#can-i-use-it-for-work)
 
@@ -37,7 +38,8 @@ Any of the big ones. The habits in this guide work in all of them, because they'
 about how you work, not which buttons you press. We use Claude, so the guide mentions
 Claude's names for things (like Projects), but other apps have their own versions. Pick
 one and stick with it for a month before you judge it. At work, your workplace may
-already have chosen one for you.
+already have chosen one for you. Don't have one yet?
+[Getting your first AI app](FIRST-APP.md) helps you pick.
 
 ### Do I have to pay for it?
 
@@ -45,6 +47,13 @@ Most AI apps have a free version that's plenty for trying these habits. Paid pla
 usually let you use it more each day and add more room for files. Projects are free in
 some apps (ChatGPT has offered them on its free plan since 2025) and paid in others.
 Plans change often, so check the app's own pricing page before you decide.
+
+### Is there an age limit?
+
+Yes, and it differs by app. At the time of writing, some are for ages 13 and up, some
+need a parent's or guardian's okay under 18, and some are for adults only.
+[Getting your first AI app](FIRST-APP.md#under-18) lists each one, with tips for using
+it for school.
 
 ### I'm not technical. Can I break something?
 
@@ -91,7 +100,7 @@ instructions and files, a memory feature if your app has one and you've turned i
 or a note you paste in. That's why so many of the habits are about writing things down
 in a place it reads every time.
 
-### Is what I type private?
+### Is it safe? Is what I type private?
 
 It depends on the app and your settings. Most let you choose whether your conversations
 can be used to improve the AI, and some let you delete your history. Look in the app's

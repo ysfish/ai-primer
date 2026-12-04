@@ -84,6 +84,22 @@ helping, and it's the context behind every question you'll ever ask.
 >   first thing to do and I'll ask for the next.
 > - I'm not technical, but I'm happy to learn if you explain it plainly.
 
+A student's might look like this:
+
+> About me
+>
+> - I'm Alex, 16, a junior in high school.
+> - People I'll mention: Mom, my brother Theo (12), and Coach (swim team).
+> - Right now: a chemistry test on Friday, starting a list of colleges, and a weekend job.
+> - School rules: my school lets me use AI to study, not to write my work. Explain
+>   things, quiz me and give feedback, but don't write it for me.
+> - Time: swim practice most weekdays until 6. Sunday afternoons are free.
+> - How I learn best: a short explanation with an example, then one question to check
+>   I've got it.
+
+Both are made up. Notice what the second leaves out: no last name, no school's name and
+no town. I don't need them to help.
+
 Put it where every conversation can see it: your app's personal instructions or
 memory if it has them, or at the top of each subject's rules note. If your app has
 neither, keep it in a note and paste it in when a conversation starts.
@@ -229,8 +245,9 @@ with your own words, and leave out the brackets.)
 > and what I do, the people I'll mention most, what I'm working on or toward right now,
 > my limits on money, time and energy, how I like information given to me, and anything
 > that makes my situation unusual. Don't ask for passwords, account numbers or ID
-> numbers, and tell me if I share something that doesn't need to be in it. When we're
-> done, write the note in short bullet points, under half a page.
+> numbers. Use first names only, leave out my last name, my home address and my
+> school's name, and tell me if I share something else that doesn't need to be in it.
+> When we're done, write the note in short bullet points, under half a page.
 
 Save what it writes in your notes, then put it where your conversations can see it.
 Then do the same for one subject:

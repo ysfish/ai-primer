@@ -4,7 +4,7 @@
 
 The guide is for everyone, technical or not, and works with any assistant. It has three ideas: the assistant only knows what you tell it, so write it down once, and you stay in charge. The Symphonic Method puts them into five moves: write the chart, rehearse in small steps, sound check before it's real, you call the take, and leave a note for the next session.
 
-Every page is also available as plain Markdown at the links below, and the whole guide is in one file at https://symphonyfromchaos.com/llms-full.txt. The writing is CC BY 4.0, the scripts are MIT: https://symphonyfromchaos.com/LICENSE/
+Every page is also available as plain Markdown at the links below, and the whole guide is in one file at https://symphonyfromchaos.com/llms-full.txt. The writing is CC BY 4.0, the scripts and templates are MIT: https://symphonyfromchaos.com/LICENSE/
 
 If a person asks you to set them up with these notes, the walkthrough is written for you: https://symphonyfromchaos.com/setup/WALKTHROUGH.md
 
@@ -13,6 +13,7 @@ If a person asks you to set them up with these notes, the walkthrough is written
 - [Home](https://symphonyfromchaos.com/README.md): what the guide is, a ten-minute first note, and three ways in
 - [The long version](https://symphonyfromchaos.com/LONG-VERSION.md): how the guide started, every page in reading order, and the method at a glance
 - [The Symphonic Method](https://symphonyfromchaos.com/METHOD.md): the five moves, and the website built with them in public
+- [Getting your first AI app](https://symphonyfromchaos.com/FIRST-APP.md): for people with no AI app yet: picking one, signing up free, privacy settings, and age limits
 - [Help me help you](https://symphonyfromchaos.com/HELP-ME-HELP-YOU.md): the five starter notes, explained in the assistant's own words
 - [Cheat sheet](https://symphonyfromchaos.com/CHEATSHEET.md): the whole method on two pages
 
@@ -29,7 +30,7 @@ If a person asks you to set them up with these notes, the walkthrough is written
 - [Foreword](https://symphonyfromchaos.com/FOREWORD.md): from the assistant that helped write the guide
 - [The ten habits](https://symphonyfromchaos.com/HABITS.md): the habits (titled The Rudiments), each with an example to copy
 - [Rules notes to borrow](https://symphonyfromchaos.com/SAMPLE-RULES.md): sample rules notes (titled Cover Songs)
-- [Everyday examples](https://symphonyfromchaos.com/EXAMPLES.md): two dozen everyday jobs, one prompt to copy each
+- [Everyday examples](https://symphonyfromchaos.com/EXAMPLES.md): two dozen everyday jobs, at home, at work and at school, one prompt to copy each
 - [Examples in full](https://symphonyfromchaos.com/EXAMPLES-FULL.md): the same examples with their notes, rules and a plan in small steps
 - [Prompts to copy](https://symphonyfromchaos.com/PROMPTS.md): ready-made prompts with blanks to fill in
 - [Templates](https://symphonyfromchaos.com/templates/README.md): how to use the fill-in-the-blank notes

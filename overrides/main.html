@@ -104,6 +104,9 @@
                                      border-color: var(--md-accent-fg-color); }
     /* Notes meant only for people reading the page on GitHub, which drops the class. */
     .md-typeset .github-only { display: none; }
+    /* Read out by screen readers, but not shown: "Copied." after a copy button. */
+    .sfc-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden;
+                   clip: rect(0 0 0 0); white-space: nowrap; }
     /* The "Copy the walkthrough" buttons on SET-ME-UP.md. */
     .md-typeset .walkthrough-copy { cursor: pointer; margin: 0.4em 0 0.8em; }
   </style>
@@ -131,6 +134,34 @@
       return parts.join("\n\n");
     }
 
+    // Copying needs the browser's clipboard, which some browsers keep off (older ones,
+    // or pages not on https). copyText says whether it worked, and tells screen readers.
+    function canCopy() {
+      return !!(navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext);
+    }
+    function announce(message) {
+      var live = document.getElementById("sfc-copy-status");
+      if (!live) {
+        live = document.createElement("div");
+        live.id = "sfc-copy-status";
+        live.className = "sfc-sr-only";
+        live.setAttribute("aria-live", "polite");
+        document.body.appendChild(live);
+      }
+      live.textContent = "";
+      setTimeout(function () { live.textContent = message; }, 50);
+    }
+    function copyText(text, done) {
+      if (!canCopy()) { announce("Couldn't copy."); done(false); return; }
+      navigator.clipboard.writeText(text).then(function () {
+        announce("Copied.");
+        done(true);
+      }, function () {
+        announce("Couldn't copy.");
+        done(false);
+      });
+    }
+
     function addPromptButtons() {
       document.querySelectorAll(".md-content blockquote").forEach(function (quote) {
         if (quote.classList.contains("prompt")) return;
@@ -147,9 +178,9 @@
         button.textContent = "Copy";
         button.setAttribute("aria-label", "Copy this prompt");
         button.addEventListener("click", function () {
-          navigator.clipboard.writeText(promptText(quote)).then(function () {
-            button.textContent = "Copied";
-            setTimeout(function () { button.textContent = "Copy"; }, 2000);
+          copyText(promptText(quote), function (ok) {
+            button.textContent = ok ? "Copied" : "Couldn't copy";
+            setTimeout(function () { button.textContent = "Copy"; }, ok ? 2000 : 5000);
           });
         });
         quote.appendChild(button);
@@ -169,11 +200,14 @@
       if (!code) return;
       document.querySelectorAll(".walkthrough-copy").forEach(function (button) {
         // On GitHub the button is a plain link to the walkthrough as text. On the
-        // website it copies instead.
+        // website it copies instead. Where the browser can't copy, the click goes
+        // ahead as a plain link, so the reader still gets the text to copy by hand.
         button.addEventListener("click", function (event) {
+          if (!canCopy()) return;
           event.preventDefault();
           // textContent, because innerText is empty while the box is folded away.
-          navigator.clipboard.writeText(code.textContent).then(function () {
+          copyText(code.textContent, function (ok) {
+            if (!ok) { window.location.href = button.href; return; }
             button.textContent = "Copied. Now paste it into a new conversation";
             setTimeout(function () {
               button.textContent = "Copy the walkthrough";
@@ -323,7 +357,7 @@
       function show() {
         var next = textNames[(step + 1) % 3];
         button.setAttribute("aria-label", "Text size: " + textNames[step] + ". Change to " + next);
-        button.title = "Text size: " + textNames[step];
+        button.title = "Change the text size (now " + textNames[step] + ")";
       }
       button.addEventListener("click", function () {
         step = (step + 1) % 3;

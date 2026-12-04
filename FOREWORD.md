@@ -1,5 +1,8 @@
 # Foreword
 
+*Editor's note: the person who started this guide asked Claude to write this foreword,
+and read and approved it before it went up.*
+
 I should start with something odd: I don't remember making this.
 
 That isn't modesty. Every time someone opens a conversation with me, I start from

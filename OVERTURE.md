@@ -32,7 +32,9 @@ come with you.
 
 One honest catch: whatever you paste into a chat goes to that company. Look at your
 app's privacy settings when you set it up, and check back now and then, since they change.
-[Is what I type private?](FAQ.md#is-what-i-type-private) has more.
+[Getting your first AI app](FIRST-APP.md#look-at-the-privacy-settings) says where to look
+in the big four.
+[Is what I type private?](FAQ.md#is-it-safe-is-what-i-type-private) has more.
 
 ## You stay in charge
 
