@@ -432,6 +432,12 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
   font-size: .8rem;
   color: var(--sfc-stage-brass);
 }
+/* The theme's hover for section headings uses the page's ink, which is the card's own
+   color in light mode, so the heading vanished under the pointer. Keep it light. */
+.md-nav--primary .sfc-nav-technical > .md-nav__link:is([for], [href]):is(:hover, :focus) {
+  color: var(--sfc-stage-ink);
+  background-color: rgba(243, 236, 223, .08);
+}
 /* Folded inside Backstage: a smaller gap above, and a light arrow on the dark card. */
 .md-nav--primary .md-nav .sfc-nav-technical { margin-top: .6em; }
 .md-nav--primary .sfc-nav-technical > .md-nav__link .md-nav__icon { color: var(--sfc-stage-ink); }
