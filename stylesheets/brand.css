@@ -708,6 +708,32 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
   }
 }
 
+/* The home page's "What changes" table: full width, at reading size, with its two
+   headings set like the cards' kickers, so it sits with the cards around it. */
+.md-typeset .sfc-changes table:not([class]) {
+  display: table;
+  width: 100%;
+  font-size: .8rem;
+  background: var(--sfc-paper-raised);
+  border-radius: var(--sfc-radius-lg);
+}
+.md-typeset .sfc-changes table:not([class]) th {
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--sfc-brass-text);
+  background: transparent;
+}
+.md-typeset .sfc-changes table:not([class]) th,
+.md-typeset .sfc-changes table:not([class]) td {
+  width: 50%;
+  padding: .56rem .88rem;   /* in rem, so the small headings line up with the text below */
+  vertical-align: top;
+}
+.md-typeset .sfc-changes td:first-child { color: var(--md-default-fg-color--light); }
+.md-typeset .sfc-changes td:last-child { color: var(--sfc-ink); }
+
 /* Two cards side by side where there's room (the home page's "At a glance"). */
 @media screen and (min-width: 45em) {
   .md-typeset .sfc-cards--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }

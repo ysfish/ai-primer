@@ -157,6 +157,8 @@ that page, and use your browser's back button to come back. The files ending in
 
 ## What changes
 
+<div class="sfc-changes" markdown>
+
 | Before | After |
 |--------|-------|
 | Explaining how you like things in every new conversation | A short rules note it reads every time |
@@ -167,6 +169,8 @@ that page, and use your browser's back button to come back. The files ending in
 | Starting from scratch each time you come back | A short note that picks things up where you stopped |
 | Advice that ignores your budget, your week or your family | An "about me" note that tells it who it's helping |
 | Answers that sound sure but have a wrong date in them | A quick "what are you least sure about?" before you rely on it |
+
+</div>
 
 ## At a glance
 
