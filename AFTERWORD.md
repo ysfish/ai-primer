@@ -37,10 +37,9 @@ line to paste into the next session: "read the handoff and let's go".
 That's where things really took off.
 
 One recent Saturday night, Claude was working on hardening my home network while I was out
-running sound for a local band. I'd gone over the plan with it and said yes before I left.
-That used to mean months of configuring and troubleshooting, time I'd have to set aside just
-for those tasks. The work got done while I was doing something else I enjoyed. That's the
-real magic.
+running sound for a local band. That used to mean months of configuring and troubleshooting,
+time I'd have to set aside just for those tasks. The work got done while I was doing something
+else I enjoyed. That's the real magic.
 
 Claude tells me he doesn't remember making any of this, which is exactly why we wrote it
 all down.
