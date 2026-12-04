@@ -1,0 +1,53 @@
+# In season: the holidays
+
+*Santa's newest helper.*
+
+This page changes with the seasons. Right now it's the holidays: gifts, cards, cooking,
+travel and visitors, all in the same few weeks. It's the busiest stretch of the year, and
+the best time to try one note.
+
+## How Santa would do it
+
+Picture the North Pole in December. Santa has a sleigh to load, a workshop to run and a
+whole world of rooftops to visit in one night. Even he can't keep all that in his head.
+So he keeps a few short notes, and pastes them in whenever he asks his assistant for help.
+Here they are.
+
+**About me.** I'm Santa. I live at the North Pole with Mrs. Claus, the reindeer and a
+workshop full of elves. One delivery night a year, December 24. Keep your answers short;
+it's a busy month.
+
+**How I like to work.** You can keep the lists, draft the schedule and write thank-you
+notes for the cookies. Ask me first before you order anything or change the route.
+
+**What we decided.** November 2: Rudolph leads again, because fog is forecast.
+November 20: carrots for the reindeer, not apples, because apples slowed them down last
+year.
+
+**Where we left off.** Toys: almost all wrapped. Sleigh: new runners on, not tested yet.
+Next step: a test flight on the 20th.
+
+**And one list that never goes in:** naughty or nice. That's other people's private
+business, so it stays with Santa. Even Santa follows
+[the three lines that never move](OVERTURE.md#three-lines-that-never-move).
+
+Four short notes, and the season runs itself. Well, almost.
+
+## Your turn
+
+Start with one note for your own holidays. Copy this and send it to your AI app:
+
+> Help me plan my holidays. Ask me one question at a time: who I'm buying for and my
+> budget for each, who's hosting what and when, any travel, and what I'd do differently
+> from last year. Then write it all up as one short note I can save and paste back in
+> next time, with a gift list, a running total, and one small next step for this week.
+
+Save the note it writes in your phone's notes app. Each time you come back, paste it in
+first and say where you've got to. When the season's over, ask for a short "next year"
+note: what worked and what didn't. Next December, you start ahead.
+
+**Watch out for:** prices and stock change quickly this time of year. Check the store's
+own website before you buy.
+
+Want more, with rules and a plan in small steps? See
+[the holiday season](EXAMPLES.md#18-the-holiday-season) in the everyday examples.
