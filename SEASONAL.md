@@ -8,7 +8,7 @@ restless, and Santa's to-do list has grown longer than his beard. Toys to finish
 to fix. Every rooftop in the world, in one night. And somewhere under all of it, a stack of
 thank-you notes for the cookies.
 
-Then, one snowy evening in November, Santa found [the Symphonic Method](METHOD.md).
+Then, one snowy evening in early December, Santa found [the Symphonic Method](METHOD.md).
 Instead of keeping everything in his head, he wrote a few short notes for his assistant:
 who he is, how he likes to work, what he's decided and where he left off. Now, every time
 he asks for help, it already knows the story. The list stops feeling endless, and the
