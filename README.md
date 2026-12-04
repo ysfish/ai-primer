@@ -59,8 +59,8 @@ Pick the one that fits the time you have.
   reading order is in
   [The Symphonic Method in one minute](#the-symphonic-method-in-one-minute).
 
-> **Hosting this year?** The holidays are a good time to try one note. See
-> [the holiday season](EXAMPLES.md#18-the-holiday-season) in the everyday examples.
+> **Santa's newest helper.** Even Santa keeps notes. See how he'd use this guide, then
+> try one note for your own holidays: [In season](SEASONAL.md).
 
 ## The Symphonic Method in one minute
 
@@ -145,6 +145,7 @@ Directing the work, checking it, and handing over more as trust grows.
 <span class="sfc-big">The whole method on one cheat sheet</span>
 
 - [Cheat sheet](CHEATSHEET.md), to print, save or screenshot
+- [In season](SEASONAL.md), this season's example (right now, the holidays)
 - [Common questions](FAQ.md)
 - [Afterword](AFTERWORD.md)
 

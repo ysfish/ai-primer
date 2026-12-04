@@ -109,6 +109,7 @@ validation:
 
 nav:
   - Home: README.md
+  - In season: SEASONAL.md
   # The guide reads like a symphony: an overture on privacy, three movements (one for each
   # of the three ideas in README.md) and a coda. Backstage holds the reference pages.
   - Overture:
