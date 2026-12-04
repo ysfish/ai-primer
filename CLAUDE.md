@@ -16,7 +16,11 @@ every change made here.
   skill stays in `setup/`. After changing any skill (or `setup/SKILL.md` or
   `setup/WALKTHROUGH.md`), rebuild the downloads with `python3 skills/make_zips.py`;
   a check on each pull request fails if they're out of date.
-- The reading order is `nav:` and the README's "Where everything is" list. When a page
+- The site is simple up front: the menu shows Home, Start here (`SET-ME-UP.md`), the
+  cheat sheet and In season (`SEASONAL.md`), and everything else sits behind **The long
+  version** (`LONG-VERSION.md`), like the technical edition sits backstage. Keep the home
+  page short; new material goes behind the door unless a beginner needs it on day one.
+- The reading order is `nav:` and the cards on `LONG-VERSION.md`. When a page
   is added, moved or removed, update both in the same change, and its line in
   `llms.txt` (the map for AI assistants; the build stops if a menu page is missing).
   Pages don't carry their own Back/Next links: the website's menu and its Previous/Next
