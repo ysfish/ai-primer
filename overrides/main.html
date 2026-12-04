@@ -14,6 +14,16 @@
 {% block hero %}{%- if page and (page.is_homepage or page.url in ["", "/", "index.html"]) %}{% include "partials/home-hero.html" %}{% endif %}{% endblock %}
 
 {% block extrahead %}
+  <script>
+    // Text size: the reader's last choice from the header's Aa button, set before the
+    // page draws so it doesn't jump. Sizes are steps on the page's base size.
+    (function () {
+      try {
+        var step = parseInt(localStorage.getItem("sfc-text-size") || "0", 10);
+        if (step > 0 && step < 3) document.documentElement.style.setProperty("--sfc-text", [1, 1.15, 1.3][step]);
+      } catch (e) {}
+    })();
+  </script>
   {% if config.extra.noindex %}
     <meta name="robots" content="noindex, nofollow">
   {% endif %}
@@ -294,7 +304,39 @@
         });
     }
 
+    // An "Aa" button in the header steps the text through three sizes (normal, larger,
+    // largest) and back. The choice is kept in this browser for next time.
+    var textSizes = [1, 1.15, 1.3];
+    var textNames = ["normal", "larger", "largest"];
+    function addTextSizeButton() {
+      var header = document.querySelector(".md-header__inner");
+      if (!header || header.querySelector(".sfc-text-size")) return;
+      var step = 0;
+      try { step = parseInt(localStorage.getItem("sfc-text-size") || "0", 10) || 0; } catch (e) {}
+      var button = document.createElement("button");
+      button.type = "button";
+      button.className = "md-header__button md-icon sfc-text-size";
+      button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+        '<text x="1" y="19" font-size="11" font-weight="700" fill="currentColor">A</text>' +
+        '<text x="9" y="19" font-size="17" font-weight="700" fill="currentColor">A</text></svg>';
+      function show() {
+        var next = textNames[(step + 1) % 3];
+        button.setAttribute("aria-label", "Text size: " + textNames[step] + ". Change to " + next);
+        button.title = "Text size: " + textNames[step];
+      }
+      button.addEventListener("click", function () {
+        step = (step + 1) % 3;
+        document.documentElement.style.setProperty("--sfc-text", textSizes[step]);
+        try { localStorage.setItem("sfc-text-size", String(step)); } catch (e) {}
+        show();
+      });
+      show();
+      var palette = header.querySelector('[data-md-component="palette"]');
+      header.insertBefore(button, palette || header.querySelector(".md-search"));
+    }
+
     function addButtons() {
+      addTextSizeButton();
       labelTableCells();
       markCodeIndents();
       addPromptButtons();
