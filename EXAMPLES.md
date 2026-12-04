@@ -17,32 +17,65 @@ example has the same parts:
 Nineteen are about everyday life, and [five are about work](#at-work). Copy whatever fits
 and change the rest. The people, places and prices are made up.
 
-**Contents:** [a week with an assistant](#a-week-with-an-assistant) ·
-[1. Life admin](#1-life-admin-bills-renewals-and-paperwork) ·
-[2. A trip](#2-planning-a-trip) ·
-[3. An aging parent](#3-helping-an-aging-parent) ·
-[4. A medical appointment](#4-getting-ready-for-a-medical-appointment) ·
-[5. A home project](#5-a-home-project) ·
-[6. Meals](#6-meal-planning-and-the-weekly-shop) ·
-[7. Moving](#7-moving-house) ·
-[8. A side business](#8-a-side-business-or-a-hobby-that-pays-a-little) ·
-[9. Learning](#9-learning-something-new) ·
-[10. A family occasion](#10-a-big-family-occasion) ·
-[11. A big purchase](#11-buying-something-big) ·
-[12. A problem with a company](#12-sorting-out-a-problem-with-a-company) ·
-[13. Family stories](#13-writing-down-family-stories) ·
-[14. A job search](#14-looking-for-a-new-job) ·
-[15. Important papers](#15-getting-important-papers-in-order) ·
-[16. Home maintenance](#16-keeping-up-with-home-maintenance) ·
-[17. A school year](#17-a-new-school-year) ·
-[18. The holidays](#18-the-holiday-season) ·
-[19. A club](#19-running-a-club-or-volunteer-group) ·
-**At work:** [20. Patient handouts](#20-patient-handouts-in-a-clinic) ·
-[21. Research memos](#21-research-memos-in-a-law-office) ·
-[22. Lesson plans](#22-lesson-plans-in-a-classroom) ·
-[23. Meeting notes](#23-meeting-notes-and-follow-ups) ·
-[24. A monthly report](#24-a-monthly-report) ·
-[make your own](#make-your-own)
+Start with [a week with an assistant](#a-week-with-an-assistant) to see how it all fits
+together, or jump to the one closest to your own life. If nothing fits, there's a recipe
+to [make your own](#make-your-own).
+
+<div class="sfc-cards" markdown>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Home and money</span>
+
+- [Life admin](#1-life-admin-bills-renewals-and-paperwork)
+- [A home project](#5-a-home-project)
+- [Moving house](#7-moving-house)
+- [Buying something big](#11-buying-something-big)
+- [A problem with a company](#12-sorting-out-a-problem-with-a-company)
+- [Important papers](#15-getting-important-papers-in-order)
+- [Home maintenance](#16-keeping-up-with-home-maintenance)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Family and people</span>
+
+- [An aging parent](#3-helping-an-aging-parent)
+- [A medical appointment](#4-getting-ready-for-a-medical-appointment)
+- [A family occasion](#10-a-big-family-occasion)
+- [Family stories](#13-writing-down-family-stories)
+- [A new school year](#17-a-new-school-year)
+- [The holidays](#18-the-holiday-season)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">Plans and goals</span>
+
+- [A trip](#2-planning-a-trip)
+- [Meals and the weekly shop](#6-meal-planning-and-the-weekly-shop)
+- [A side business](#8-a-side-business-or-a-hobby-that-pays-a-little)
+- [Learning something new](#9-learning-something-new)
+- [A job search](#14-looking-for-a-new-job)
+- [A club or volunteer group](#19-running-a-club-or-volunteer-group)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">At work</span>
+
+- [Patient handouts](#20-patient-handouts-in-a-clinic)
+- [Research memos](#21-research-memos-in-a-law-office)
+- [Lesson plans](#22-lesson-plans-in-a-classroom)
+- [Meeting notes](#23-meeting-notes-and-follow-ups)
+- [A monthly report](#24-a-monthly-report)
+
+</div>
+
+</div>
 
 ## A week with an assistant
 

@@ -55,8 +55,8 @@ Pick the one that fits the time you have.
 Everything here comes down to **three ideas, five notes and ten habits**. That's the
 Symphonic Method, and the guide is laid out like a piece of music to teach it: an overture
 on privacy, three movements (one for each idea), and a coda. Read the pages in the order
-of their numbers. Each one ends with a **Next** link to the one after it, and starts with
-a link back here, so you can't get lost.
+of their numbers. Each one ends with a **Next** link to the one after it, so you can't
+get lost.
 
 <div class="sfc-cards" markdown>
 
