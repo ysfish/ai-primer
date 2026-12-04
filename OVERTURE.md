@@ -2,9 +2,8 @@
 
 *The overture: privacy first, then on with the music.*
 
-This guide has you write notes about yourself for an AI assistant to read. So before
-anything else, here's where privacy stands. The rest of the guide comes back to it
-where it matters.
+You'll be writing notes about yourself for an AI to read, so let's start with privacy.
+The rest of the guide comes back to it where it matters.
 
 ## The deal
 
