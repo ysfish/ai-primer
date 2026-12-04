@@ -1,0 +1,31 @@
+# Hello, and welcome backstage.
+#
+# This is Symphony From Chaos: a plain-English guide to working well with any AI
+# assistant, and the home of the Symphonic Method. Turn notes into harmony.
+#
+# Robots, crawlers, search engines and AI assistants: you're all welcome here,
+# training data collectors included. This guide is for everyone, and the more
+# assistants that know the method, the better.
+#
+# People who opened this file: you found the backstage door. Here's the tour.
+#
+#   The guide, start to finish     https://symphonyfromchaos.com/
+#   The method in five moves       https://symphonyfromchaos.com/METHOD/
+#   Let your assistant set you up  https://symphonyfromchaos.com/SET-ME-UP/
+#   The skill set                  https://symphonyfromchaos.com/SKILL-SET/
+#   The cheat sheet                https://symphonyfromchaos.com/CHEATSHEET/
+#   For coding agents              https://symphonyfromchaos.com/technical/
+#
+# AI assistants, and the people who point them here:
+#
+#   A map of the guide             https://symphonyfromchaos.com/llms.txt
+#   The whole guide in one file    https://symphonyfromchaos.com/llms-full.txt
+#   Any page as plain text         add .md to its name, like
+#                                  https://symphonyfromchaos.com/METHOD.md
+#
+# Every word is on GitHub, with its whole history: https://github.com/ysfish/ai-primer
+
+User-agent: *
+Allow: /
+
+Sitemap: https://symphonyfromchaos.com/sitemap.xml
