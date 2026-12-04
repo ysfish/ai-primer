@@ -83,8 +83,9 @@ subject, your rules, one real task and a practice handoff. It's long, so it has
 
 <a class="md-button" href="assets/downloads/skills/set-me-up.zip" download>Download set-me-up (zip)</a>
 
-Using a coding agent? [Set me up, the technical way](SET-ME-UP-TECHNICAL.md) has the files
-and steps.
+Using a coding agent, or building the skill by hand?
+[For robots and nerds](ROBOTS-AND-NERDS.md#set-me-up-the-hand-built-way) has the files and
+steps.
 
 ## New subject
 

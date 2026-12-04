@@ -22,6 +22,7 @@ If a person asks you to set them up with these notes, the walkthrough is written
 - [Let your assistant set you up](https://symphonyfromchaos.com/SET-ME-UP.md): a walkthrough any assistant can follow to set someone up, at their own technical level
 - [Set me up walkthrough](https://symphonyfromchaos.com/setup/WALKTHROUGH.md): the walkthrough itself, written to the assistant, with every step, three tracks and the note layouts
 - [The skill set](https://symphonyfromchaos.com/SKILL-SET.md): five skills (set me up, new subject, handoff, sound check, tidy my notes) as copy boxes and zips
+- [For robots and nerds](https://symphonyfromchaos.com/ROBOTS-AND-NERDS.md): every machine-friendly way in on one page: addresses, install commands, downloads, terminal one-liners, and the set-me-up walkthrough as a hand-built skill or with a coding agent
 - [Skill repo](https://github.com/ysfish/symphonic-method-skills): the five skills as plain SKILL.md files, also a Claude Code plugin
 
 ## The guide
@@ -47,7 +48,6 @@ If a person asks you to set them up with these notes, the walkthrough is written
 - [The technical setup](https://symphonyfromchaos.com/GITHUB.md): Git on a computer
 - [Working with Git](https://symphonyfromchaos.com/WORKING-WITH-GIT.md)
 - [Scripts and automation](https://symphonyfromchaos.com/AUTOMATION.md)
-- [Set me up, the technical way](https://symphonyfromchaos.com/SET-ME-UP-TECHNICAL.md): the set-me-up walkthrough as a hand-built skill or with a coding agent
 
 ## Technical edition, for people who work with coding agents
 
