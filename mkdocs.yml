@@ -111,7 +111,9 @@ nav:
   # Up front: only what a beginner needs. Everything else waits behind The long version.
   - Home: README.md
   - Start here: SET-ME-UP.md
+  - Getting your first AI app: FIRST-APP.md
   - Cheat sheet: CHEATSHEET.md
+  - Questions: FAQ.md
   - In season: SEASONAL.md
   - The long version:
       - What's in here: LONG-VERSION.md
@@ -122,7 +124,6 @@ nav:
           - Foreword: FOREWORD.md
           - The Symphonic Method: METHOD.md
       - "I. Tuning Up: getting set up":
-          - Getting your first AI app: FIRST-APP.md
           - Help me help you: HELP-ME-HELP-YOU.md
           - The skill set: SKILL-SET.md
           - The ten habits: HABITS.md
@@ -144,8 +145,7 @@ nav:
       - "III. Performance: getting better":
           - Getting better at it: GETTING-BETTER.md
           - Your notes, not their data: YOUR-NOTES.md
-      - "Coda: questions":
-          - Common questions: FAQ.md
+      - "Coda: last words":
           - Afterword: AFTERWORD.md
   - Backstage:
       - Keeping your notes:

@@ -13,6 +13,27 @@
     <li><a href="/CHEATSHEET/">The cheat sheet</a>: the whole method on two pages</li>
     <li><a href="/LONG-VERSION/">The long version</a>: every page, in reading order</li>
   </ul>
+  <script>
+    // Page addresses here are in capitals (/SET-ME-UP/), but people often type them in
+    // lower case. Try the same address with the page name in capitals, and go there if
+    // it exists. Folder names stay lower case, and so do .md and .example endings.
+    (function () {
+      var parts = location.pathname.split("/");
+      var last = parts.length - 1;
+      if (parts[last] === "") last -= 1;
+      if (last < 1) return;
+      var name = parts[last].toUpperCase()
+        .replace(/\.EXAMPLE$/, ".example").replace(/\.MD$/, ".md")
+        .replace(/\.EXAMPLE\.md$/, ".example.md");
+      var folders = parts.slice(0, last).map(function (p) { return p.toLowerCase(); });
+      var path = folders.concat(name).join("/");
+      if (!/\.md$/.test(path)) path += "/";
+      if (path === location.pathname || !window.fetch) return;
+      fetch(path, { method: "HEAD" }).then(function (response) {
+        if (response.ok) location.replace(path + location.search + location.hash);
+      }).catch(function () {});
+    })();
+  </script>
   <p>Followed a link here from somewhere else?
     <a href="https://github.com/ysfish/ai-primer/issues">Let us know on GitHub</a>, and
     we'll fix it.</p>

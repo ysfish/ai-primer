@@ -79,7 +79,7 @@ have to write them yourself: [Help me help you](HELP-ME-HELP-YOU.md) shows how.
 
 | Note | What's in it |
 |------|--------------|
-| **About me** | Who you are, your people, your limits on money and time. One note for every subject. |
+| **About me** | Who you are, your people, your limits on money and time. One note, shared by every subject. |
 | **How I like to work** | Your rules for one subject: what it may do on its own, and what waits for you. |
 | **What's in here** | One line per document in that subject's home. |
 | **What we decided** | Each decision, with the date and the reason. |
