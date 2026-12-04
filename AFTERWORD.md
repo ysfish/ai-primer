@@ -2,9 +2,9 @@
 
 For a long time, I didn't get the AI hype. I'd use an AI assistant to make some funny
 meme images, or to get a useful bit of code, but I was always explaining myself. Every
-new conversation started with no idea what I was asking about, so I spent more time
-describing the situation, the problem, and what I needed, than actually working on a
-solution.
+new conversation started from zero. The assistant had no idea what I was asking about,
+so I spent more time describing the situation, the problem and what I needed than
+actually working on a solution.
 
 My band's website was where that started to change. That project began as "make me a
 website". To get it looking and feeling the way I wanted, I kept telling Claude more
