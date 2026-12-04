@@ -225,9 +225,10 @@ well-known key formats (Amazon Web Services, GitHub, Slack, keys that start `sk-
 private key files). Plenty of other secrets look like none of these and will get
 through. For real coverage, use a dedicated scanner such as
 [gitleaks](https://github.com/gitleaks/gitleaks) or
-[TruffleHog](https://github.com/trufflesecurity/trufflehog). Both are free and open
-source, know many more key formats, can run as a pre-commit hook, and can scan a repo's
-whole history for anything that's already slipped in. Ask your assistant to set one up.
+[TruffleHog](https://github.com/trufflesecurity/trufflehog). At the time of writing
+both are free and open source, know many more key formats, can run as a pre-commit
+hook, and can scan a repo's past commits for anything that's already slipped in. Ask
+your assistant to set one up.
 
 Either way, leave the values empty in `config.example` files rather than writing a
 pretend password, and keep the habit of having the assistant check old files before
