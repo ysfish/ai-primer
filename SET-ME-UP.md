@@ -63,9 +63,23 @@ a file called `set-me-up.md` and attach that.
 ## As a skill or with a coding agent
 
 **As a skill.** Some assistants, Claude among them, can load a skill: a folder of
-instructions they follow when a job comes up. Make a folder called `set-me-up` with two
+instructions they follow when a job comes up. Set me up is the first of the five skills
+in [the Symphonic Method skill set](SKILL-SET.md), and it comes ready to upload:
+
+<a class="md-button md-button--primary" href="assets/downloads/skills/set-me-up.zip" download>Download set-me-up (zip)</a>
+
+Upload the zip where your app keeps skills. In Claude, at the time of writing, that's
+**Customize**, then **Skills**, with the setting for code execution and file creation
+turned on. In other apps, look for "skills" in the settings. After that, saying "set me
+up" in any conversation starts it.
+
+Want the other four skills too?
+[Download the whole set](assets/downloads/symphonic-method-skills.zip) instead, or see [how to use them](SKILL-SET.md#how-to-use-them), Claude Code's plugin
+included.
+
+If you'd rather build the folder yourself, make a folder called `set-me-up` with two
 files in it: the walkthrough below, saved as `WALKTHROUGH.md`, and this one, saved as
-`SKILL.md`:
+`SKILL.md`. Then zip the folder itself, so `set-me-up/` is at the top of the zip.
 
 <div class="walkthrough-text" markdown>
 
@@ -74,10 +88,6 @@ files in it: the walkthrough below, saved as `WALKTHROUGH.md`, and this one, sav
 ```
 
 </div>
-
-Then add the folder to your assistant's skills. In Claude, at the time of writing, you
-zip the folder itself (so `set-me-up/` is at the top of the zip) and upload it in the
-skills settings. After that, saying "set me up" in any conversation starts it.
 
 **With a coding agent.** Coding agents such as Claude Code, Codex and Cursor read an
 instructions file in the folder they open. Make an empty folder, save the walkthrough
@@ -94,7 +104,7 @@ so save a second copy under that name):
 
 Open the agent in that folder and say "set me up".
 
-Once you're set up, [the skill set](SKILL-SET.md) has four more skills for everyday use:
+Once you're set up, the rest of [the skill set](SKILL-SET.md) is for everyday use:
 starting a new subject, leaving a handoff, a sound check, and tidying your notes.
 
 ## The walkthrough
