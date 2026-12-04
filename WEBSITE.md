@@ -71,6 +71,7 @@ site and check every link, the same way DigitalOcean will:
 
 ```sh
 zensical build --strict             # the website ends up in site/
+python3 tools/agent_files.py site   # adds the plain-text copies for AI assistants
 ```
 
 ## Publishing it on DigitalOcean
@@ -120,8 +121,9 @@ it, and only the built pages are published, not the repo or its history.
    Optional: so the footer shows which commit is live, add an environment variable to
    the component named `COMMIT_HASH`, with the value `${primer.COMMIT_HASH}` (put your
    component's name in place of `primer`) and the scope **Build time**. So it also
-   shows when the site was built, use this build command instead:
-   `BUILD_DATE="$(date -u '+%Y-%m-%d %H:%M UTC')" zensical build --strict`
+   shows when the site was built, and gets the plain-text copies for AI assistants
+   (see [Who can find it](#who-can-find-it)), use this build command instead:
+   `BUILD_DATE="$(date -u '+%Y-%m-%d %H:%M UTC')" zensical build --strict && python3 tools/agent_files.py site`
 6. Check that the summary shows a static site at $0.00 a month, give the app a name,
    and create it.
 
@@ -143,7 +145,7 @@ static_sites:
       branch: main
       deploy_on_push: true           # rebuild the site after every change to main
     source_dir: /                    # or the folder that holds them, like /ai-primer
-    build_command: BUILD_DATE="$(date -u '+%Y-%m-%d %H:%M UTC')" zensical build --strict
+    build_command: BUILD_DATE="$(date -u '+%Y-%m-%d %H:%M UTC')" zensical build --strict && python3 tools/agent_files.py site
     output_dir: site
     error_document: 404.html
     envs:
@@ -246,6 +248,25 @@ public.
 To let search engines list it, open `mkdocs.yml` and change `noindex: true` to
 `noindex: false` under `extra:`. Fill in `site_url` at the same time, which also gives
 search engines a list of every page.
+
+A few files welcome robots and AI assistants:
+
+- **`robots.txt`** tells crawlers they're all welcome, AI ones included, and points to
+  the list of pages. Lines starting with `#` are ignored by robots, so it opens with a
+  short tour for any person who looks.
+- **`llms.txt`** is a map of the guide written for AI assistants: a summary, then a
+  link to every page with a line about it. It's a proposed convention, not a standard,
+  and mostly read by coding tools. The build stops if a page in the menu is missing
+  from it, so add a line whenever you add a page.
+- **Plain-text copies.** After the site is built, `tools/agent_files.py` adds a Markdown
+  copy of every page (`/METHOD/` is also at `/METHOD.md`), and `/llms-full.txt`, the
+  whole guide in one file. They're made fresh each build, so they're never committed
+  and never fall behind.
+- **For search engines,** the home page carries a short description of the site in
+  their own format: its name, address, what it is and its license.
+
+If you publish your own copy, change the address in `robots.txt` and `llms.txt` to
+yours.
 
 ## What it costs
 

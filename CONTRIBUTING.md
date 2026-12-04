@@ -85,9 +85,10 @@ A broken link stops that build, so it catches mistakes early.
 
 `CLAUDE.md` and the `.claude/` folder tell an AI assistant how to behave in this repo,
 the `setup/` and `skills/` folders hold instructions that readers hand to their own
-assistants, and the `.github/`, `.do/` and `overrides/` folders, `mkdocs.yml` and `requirements.txt`
-build and publish the website. Pull requests that change them won't be merged. If you
-think one of them should change, open an issue and say why.
+assistants, `robots.txt` and `llms.txt` tell robots and AI assistants about the site,
+and the `.github/`, `.do/`, `overrides/` and `tools/` folders, `mkdocs.yml` and
+`requirements.txt` build and publish the website. Pull requests that change them won't
+be merged. If you think one of them should change, open an issue and say why.
 
 By sending a change, you agree it can be shared under the same licenses as the rest of
 the primer. See the [license](LICENSE.md).

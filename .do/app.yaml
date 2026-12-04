@@ -14,8 +14,9 @@ static_sites:
       branch: main
       deploy_on_push: true           # rebuild the site after every change to main
     source_dir: /                    # or the folder that holds them, like /ai-primer
-    # Stamps the build with the time it ran, in UTC, for the footer (see mkdocs.yml).
-    build_command: BUILD_DATE="$(date -u '+%Y-%m-%d %H:%M UTC')" zensical build --strict
+    # Stamps the build with the time it ran, in UTC, for the footer (see mkdocs.yml),
+    # then adds the plain-text copies for AI assistants (see tools/agent_files.py).
+    build_command: BUILD_DATE="$(date -u '+%Y-%m-%d %H:%M UTC')" zensical build --strict && python3 tools/agent_files.py site
     output_dir: site
     error_document: 404.html
     envs:

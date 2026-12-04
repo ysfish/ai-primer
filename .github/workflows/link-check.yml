@@ -1,0 +1,41 @@
+# Checks the links from the pages to other websites. Links inside the site are
+# already checked by `zensical build --strict`; this one catches outside pages that
+# moved or vanished. It runs on pull requests that change pages, and once a week,
+# since outside links break without anything changing here. It reads files only.
+#
+# Some sites turn away link checkers, or need a sign-in; they're in .lycheeignore.
+name: Link check
+
+on:
+  pull_request:
+    paths:
+      - "**.md"
+      - "llms.txt"
+      - ".lycheeignore"
+      - ".github/workflows/link-check.yml"
+  schedule:
+    - cron: "17 11 * * 1"   # Mondays, 11:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the files
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check outside links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: >-
+            --no-progress
+            --scheme https --scheme http
+            --max-retries 3
+            --accept 200,206,429
+            --exclude-path site
+            './**/*.md' llms.txt
+          fail: true

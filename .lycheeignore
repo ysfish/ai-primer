@@ -1,0 +1,14 @@
+# Links the weekly link check skips (see .github/workflows/link-check.yml). One
+# pattern per line. Add a site here only if it blocks link checkers or needs a
+# sign-in, and say why.
+
+# The site itself: the build checks these, and new pages aren't live until merged.
+^https?://(www\.)?symphonyfromchaos\.com
+# Placeholders in examples and templates, including blanks like <your-account>.
+%3C
+example\.(com|org|net)
+localhost
+127\.0\.0\.1
+# Pages that need a sign-in.
+^https://claude\.ai/
+^https://chatgpt\.com/
