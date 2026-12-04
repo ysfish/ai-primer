@@ -25,4 +25,4 @@ body:
     attributes:
       label: Which AI app do you use? (optional)
       description: Answers can differ a little from one app to another.
-      placeholder: "For example: ChatGPT, Claude, Gemini, Copilot"
+      placeholder: "For example: ChatGPT, Claude, Copilot, Gemini"

@@ -4,9 +4,8 @@
 
 site_name: "Symphony From Chaos"
 site_description: >-
-  Turn notes into harmony. Session notes for working with AI: a friendly,
-  plain-English guide to working well with any AI assistant, at home and at work,
-  and the home of the Symphonic Method.
+  Turn notes into harmony. A friendly, plain-English guide to getting better help
+  from any AI app, at home and at work, and the home of the Symphonic Method.
 # The site's address. If you publish your own copy, change it to yours.
 site_url: https://symphonyfromchaos.com/
 
@@ -120,8 +119,8 @@ nav:
       - Help me help you: HELP-ME-HELP-YOU.md
       - Let your assistant set you up: SET-ME-UP.md
       - The skill set: SKILL-SET.md
-      - The Rudiments: HABITS.md
-      - Cover Songs: SAMPLE-RULES.md
+      - The ten habits: HABITS.md
+      - Rules notes to borrow: SAMPLE-RULES.md
   - "II. Rehearsal":
       - Everyday examples: EXAMPLES.md
       - Prompts to copy: PROMPTS.md
