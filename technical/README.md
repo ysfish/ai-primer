@@ -191,8 +191,11 @@ The agent can't leak what it can't read.
 - Give the agent its own credentials with the least access the task needs: a
   read-only cloud role for exploring, a token scoped to one repo, never your admin
   login or a production kubeconfig.
-- Scan before every commit. The friendly guide has a
-  [pre-commit hook](../AUTOMATION.md) that catches the common shapes.
+- Scan before every commit. The friendly guide has a small
+  [pre-commit hook](../AUTOMATION.md#a-check-that-catches-secrets) that catches a few
+  common shapes and misses plenty more. For real coverage, run a dedicated scanner
+  such as [gitleaks](https://github.com/gitleaks/gitleaks) or
+  [TruffleHog](https://github.com/trufflesecurity/trufflehog) as the hook and in CI.
 - Never paste a token into a chat to "just test something". If one leaks into a
   session or a commit, rotate it. Deleting the message doesn't undo it.
 
