@@ -26,8 +26,9 @@ delete it.
 ## Where your notes live
 
 On your phone, in a notes app, or in your own folder: somewhere you own, not inside one
-company's app. Any assistant can read them there, and if you switch apps tomorrow, your
-notes come with you.
+company's app. When you want help, you copy a note and paste it into the chat. The
+assistant can't look in your notes app by itself. If you switch apps tomorrow, your notes
+come with you.
 
 One honest catch: whatever you paste into a chat goes to that company. Look at your
 app's privacy settings when you set it up, and check back now and then, since they change.

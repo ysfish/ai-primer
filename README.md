@@ -1,8 +1,8 @@
 # Symphony From Chaos
 <!-- contents: Plain-English guide for anyone on how to work well with any AI assistant: the assistant's own "help me help you" starter kit, ten habits, two dozen everyday examples, sample rules notes, a cheat sheet and FAQ; no-terminal setups for notes on your phone (Obsidian) and GitHub in a browser; an optional technical setup with Git and scripts; and a technical edition for engineers working with coding agents -->
 
-*Turn notes into harmony.* Session notes for working with AI, and the home of the
-Symphonic Method.
+*Turn notes into harmony.* A friendly guide to getting better help from AI apps like
+ChatGPT, Claude and Gemini.
 
 Every project starts as noise. Half an idea in one chat, a decision buried in another,
 a fix you meant to write down. Hand that to an AI assistant and you get a talented
@@ -37,12 +37,19 @@ can see them. No Projects in your app? A note you paste in does the same job.
 
 Pick the one that fits the time you have.
 
-- **Ten minutes: one note.** Paste
-  [prompt 10](PROMPTS.md#10-write-my-about-me-note) into your assistant. It interviews
-  you and writes an "about me" note. Save it in your notes, and paste it in at the
-  start of a conversation (or put it in your app's standing instructions, if it has
-  them). That alone stops you re-explaining your family, your budget and your week.
-  That one note is the whole trick. Everything else here is optional.
+- **Ten minutes: one note.** Copy this and send it to your AI app. It asks you a few
+  questions and writes a short note about you.
+
+    > Help me write a short "about me" note that you, or any AI assistant, can read at the
+    > start of every conversation. Interview me one question at a time: who I am and what I
+    > do, the people I'll mention most, what I'm working on now, my limits on money, time
+    > and energy, and how I like information given to me. Don't ask for passwords, account
+    > numbers or ID numbers, and tell me if I share something that doesn't need to be in
+    > it. Then write it in short bullet points, under half a page.
+
+    Save the note it writes in your phone's notes app. Next time you ask for help, paste
+    the note in first. That stops you explaining your family, your budget and your week
+    all over again. That one note is the whole trick. Everything else here is optional.
 - **An hour: the whole setup.** Copy the walkthrough from
   [Let your assistant set you up](SET-ME-UP.md) into a new conversation and say "set me
   up". It asks a few plain questions, then walks you through every note at your own
@@ -57,12 +64,9 @@ Pick the one that fits the time you have.
 
 ## The Symphonic Method in one minute
 
-Everything here comes down to **three ideas, five notes and ten habits**. The
-[Symphonic Method](METHOD.md) is the way of working that ties them together, and the guide
-is laid out like a piece of music to teach it: an overture on privacy, three movements (one
-for each idea), and a coda. The cards below are in reading order, top to bottom, and the
-**Next** button at the bottom of each page takes you to the one after it, so you can't get
-lost.
+It all comes down to an easy method, [the Symphonic Method](METHOD.md). The cards below
+are in reading order, top to bottom, and the **Next** button at the bottom of each page
+takes you to the one after it, so you can't get lost.
 
 <div class="sfc-cards" markdown>
 

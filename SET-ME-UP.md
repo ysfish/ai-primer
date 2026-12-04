@@ -42,12 +42,13 @@ typing passwords always stay with you.
 - **The button does nothing on your phone.**
   [Open the walkthrough as plain text](https://raw.githubusercontent.com/ysfish/ai-primer/main/setup/WALKTHROUGH.md),
   select all of it, and copy it from there.
-- **Your app says the message is too long.** Save the text as a file called
-  `set-me-up.md` and attach the file instead.
+- **Your app says the message is too long.** Try another app: most take long messages.
+  Or save the text as a file called `set-me-up.md` and attach the file instead. (If
+  you're not sure how, someone who set up your phone or computer can do it in a minute.)
 
-## Keep it in your app
+## Optional, for later: keep it in your app
 
-If your app takes skills (Claude does), you can add set me up once, and after that just
+You can skip this part. If your app takes skills (Claude does), you can add set me up once, and after that just
 say "set me up" in any conversation. Nothing to paste.
 
 <a class="md-button" href="assets/downloads/skills/set-me-up.zip" download>Download set-me-up (zip)</a>
