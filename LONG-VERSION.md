@@ -89,7 +89,8 @@ The notes and habits that carry the work from one session to the next.
   <dt>Habits</dt><dd>4 to 8</dd>
 </dl>
 
-- [Everyday examples](EXAMPLES.md)
+- [Everyday examples](EXAMPLES.md), one prompt each
+- [Examples in full](EXAMPLES-FULL.md), with notes, rules and a plan for each
 - [Prompts to copy](PROMPTS.md)
 - [Templates](templates/README.md)
 
