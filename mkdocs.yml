@@ -152,12 +152,17 @@ nav:
           - Notes on your phone: NOTES-ON-YOUR-PHONE.md
           - GitHub without the terminal: GITHUB-ON-THE-WEB.md
       - The technical setup:
-          - Start here: GITHUB.md
+          - Git on your computer: GITHUB.md
           - Working with Git: WORKING-WITH-GIT.md
           - Scripts and automation: AUTOMATION.md
-          - For robots and nerds: ROBOTS-AND-NERDS.md
+          - For robots and nerds:
+              - Every way in: ROBOTS-AND-NERDS.md
+              - Addresses for assistants: nerds/ADDRESSES.md
+              - Install the skill set: nerds/SKILLS.md
+              - Terminal one-liners: nerds/TERMINAL.md
+              - Set me up by hand: nerds/BY-HAND.md
       - Technical edition:
-          - Start here: technical/README.md
+          - The method for coding agents: technical/README.md
           - Same Song, Different Band: technical/HARNESSES.md
           - Guardrails: technical/GUARDRAILS.md
           - Workflows: technical/WORKFLOWS.md
