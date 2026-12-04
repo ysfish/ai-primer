@@ -4,6 +4,10 @@ The whole [technical edition](README.md) on one page, for any harness. Where a c
 belongs to one tool it says which; [Same Song, Different Band](HARNESSES.md) has the
 rest. Check your version's docs.
 
+<a class="md-button" href="../assets/downloads/symphony-from-chaos-technical-cheat-sheet.pdf" download>Download the PDF (four pages)</a>
+&nbsp; The printable version packs in more: the starter settings file, modes, hooks, the
+dry run for each tool, all eight prompts and your first week.
+
 ## Six facts
 
 1. **It remembers nothing between sessions.** The repo is the memory: rules file,
