@@ -10,10 +10,11 @@ If a person asks you to set them up with these notes, the walkthrough is written
 
 ## Start here
 
-- [Home](https://symphonyfromchaos.com/README.md): what the guide is, the three ideas, and every page in reading order
+- [Home](https://symphonyfromchaos.com/README.md): what the guide is, a ten-minute first note, and three ways in
+- [The long version](https://symphonyfromchaos.com/LONG-VERSION.md): how the guide started, every page in reading order, and the method at a glance
 - [The Symphonic Method](https://symphonyfromchaos.com/METHOD.md): the five moves, and the website built with them in public
 - [Help me help you](https://symphonyfromchaos.com/HELP-ME-HELP-YOU.md): the five starter notes, explained in the assistant's own words
-- [Cheat sheet](https://symphonyfromchaos.com/CHEATSHEET.md): the whole method on one page
+- [Cheat sheet](https://symphonyfromchaos.com/CHEATSHEET.md): the whole method on two pages
 
 ## Set up and skills
 

@@ -108,40 +108,43 @@ validation:
   anchors: warn
 
 nav:
+  # Up front: only what a beginner needs. Everything else waits behind The long version.
   - Home: README.md
+  - Start here: SET-ME-UP.md
+  - Cheat sheet: CHEATSHEET.md
   - In season: SEASONAL.md
-  # The guide reads like a symphony: an overture on privacy, three movements (one for each
-  # of the three ideas in README.md) and a coda. Backstage holds the reference pages.
-  - Overture:
-      - "Your notes, your call": OVERTURE.md
-      - Foreword: FOREWORD.md
-      - The Symphonic Method: METHOD.md
-  - "I. Tuning Up":
-      - Help me help you: HELP-ME-HELP-YOU.md
-      - Let your assistant set you up: SET-ME-UP.md
-      - The skill set: SKILL-SET.md
-      - The ten habits: HABITS.md
-      - Rules notes to borrow: SAMPLE-RULES.md
-  - "II. Rehearsal":
-      - Everyday examples: EXAMPLES.md
-      - Prompts to copy: PROMPTS.md
-      - Templates:
-          - How to use them: templates/README.md
-          - About me: templates/ABOUT-ME.example.md
-          - Rules note for any AI app: templates/INSTRUCTIONS.example.md
-          - What we decided: templates/DECISIONS.example.md
-          - A plan: templates/PLAN.example.md
-          - Where we left off: templates/HANDOFF.example.md
-          - Someday list: templates/IDEAS.example.md
-          - Rules file for a repo: templates/CLAUDE.example.md
-          - A subject repo's README: templates/SUBJECT-README.example.md
-  - "III. Performance":
-      - Getting better at it: GETTING-BETTER.md
-      - Your notes, not their data: YOUR-NOTES.md
-  - Coda:
-      - Cheat sheet: CHEATSHEET.md
-      - Common questions: FAQ.md
-      - Afterword: AFTERWORD.md
+  - The long version:
+      - What's in here: LONG-VERSION.md
+      # The guide reads like a symphony: an overture on privacy, three movements (one for each
+      # of the three ideas in LONG-VERSION.md) and a coda. Backstage holds the reference pages.
+      - Overture:
+          - "Your notes, your call": OVERTURE.md
+          - Foreword: FOREWORD.md
+          - The Symphonic Method: METHOD.md
+      - "I. Tuning Up":
+          - Help me help you: HELP-ME-HELP-YOU.md
+          - The skill set: SKILL-SET.md
+          - The ten habits: HABITS.md
+          - Rules notes to borrow: SAMPLE-RULES.md
+      - "II. Rehearsal":
+          - Everyday examples: EXAMPLES.md
+          - Prompts to copy: PROMPTS.md
+          - Templates:
+              - How to use them: templates/README.md
+              - About me: templates/ABOUT-ME.example.md
+              - Rules note for any AI app: templates/INSTRUCTIONS.example.md
+              - What we decided: templates/DECISIONS.example.md
+              - A plan: templates/PLAN.example.md
+              - Where we left off: templates/HANDOFF.example.md
+              - Someday list: templates/IDEAS.example.md
+              - Rules file for a repo: templates/CLAUDE.example.md
+              - A subject repo's README: templates/SUBJECT-README.example.md
+      - "III. Performance":
+          - Getting better at it: GETTING-BETTER.md
+          - Your notes, not their data: YOUR-NOTES.md
+      - Coda:
+          - Common questions: FAQ.md
+          - Afterword: AFTERWORD.md
   - Backstage:
       - Keeping your notes:
           - Notes on your phone: NOTES-ON-YOUR-PHONE.md
