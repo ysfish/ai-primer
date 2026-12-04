@@ -230,12 +230,12 @@ make `CLAUDE.md` a short file that imports it:
 
 </div>
 
-Claude Code reads `AGENTS.md` on its own only when there's no `CLAUDE.md` (version
-2.1.277 and later), so the import is what keeps both tools on the same rules once you
-add a `CLAUDE.md`. Copilot CLI reads `AGENTS.md` itself; if you also use Copilot in
-places that only read `.github/copilot-instructions.md`, that file can say "Follow
-AGENTS.md in the repo root". Antigravity CLI reads `AGENTS.md` and `GEMINI.md` side by
-side, so there's no need for a `GEMINI.md` as well.
+By default, Claude Code reads `AGENTS.md` on its own only when there's no `CLAUDE.md` or
+`CLAUDE.local.md` (version 2.1.277 and later), so the import is what keeps both tools on
+the same rules once you add a `CLAUDE.md`. Copilot CLI reads `AGENTS.md` itself; if you
+also use Copilot in places that only read `.github/copilot-instructions.md`, that file
+can say "Follow AGENTS.md in the repo root". Antigravity CLI reads `AGENTS.md` and
+`GEMINI.md` side by side, so there's no need for a `GEMINI.md` as well.
 
 ## Rules for part of a repo
 

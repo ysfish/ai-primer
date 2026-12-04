@@ -13,9 +13,9 @@ Antigravity CLI or whatever you use. Where a page needs a real config file to sh
 idea, it uses one tool's and says which, and
 [Same Song, Different Band](HARNESSES.md) has the same thing in each of the others.
 
-**Tool facts were checked** against each tool's own documentation: Claude Code on 28
-November 2026 with version 2.1.332, and the others on December 2, 2026. These tools
-change every few weeks, so check your version's docs before you rely on a detail.
+**Tool facts were checked** against each tool's own documentation. The
+[Last checked](#last-checked) table below says when, and with which version. These
+tools change every few weeks, so check your version's docs before you rely on a detail.
 Anything we couldn't confirm says so.
 
 > **At work:** use only the AI tools, models and plans your employer has approved, for
@@ -37,11 +37,30 @@ Anything we couldn't confirm says so.
 | [Cheat sheet](CHEATSHEET.md) | The whole thing on one page |
 | [Templates](templates/README.md) | A rules file, plan, runbook, eval, handoff note and decision record to copy |
 
-**Contents:** [the mental model](#the-mental-model) ·
+**Contents:** [last checked](#last-checked) ·
+[the mental model](#the-mental-model) ·
 [ten practices](#ten-practices) ·
 [your first week](#your-first-week) ·
 [prompts to copy](#prompts-to-copy) ·
 [where to go next](#where-to-go-next)
+
+## Last checked
+
+Every page in this edition points here instead of carrying its own date. A version
+number stays next to a feature only where that feature needs a minimum version.
+
+| Tool | What was checked | Version or date |
+|------|------------------|-----------------|
+| Claude Code | Its docs and its own `--help`, for the whole edition | Version 2.1.332, November 28, 2026 |
+| Claude Code | Rechecked against its docs: when it reads `AGENTS.md`, the mode a session starts in, hook decisions and `onFailure`, the piped-input cap, and skill sync | December 4, 2026 |
+| Claude Code | What cloud sessions in Claude's Projects load | November 29, 2026 |
+| Codex CLI | Its docs | December 2, 2026 |
+| Codex CLI | Rechecked against its docs: which approval policies it still takes | December 4, 2026 |
+| Copilot CLI, Cursor CLI, Antigravity CLI | Their docs | December 2, 2026 |
+| Gemini CLI | Its docs, and Google's notice about the move to Antigravity CLI | December 2, 2026 |
+
+The pages each tool was checked against are listed at the end of
+[Same Song, Different Band](HARNESSES.md#where-to-check).
 
 ## The mental model
 

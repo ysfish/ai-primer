@@ -6,8 +6,8 @@ rules, modes, the sandbox, hooks, credentials, MCP servers and prompt injection.
 The ideas hold in every harness. The config files on this page are Claude Code's,
 because a real file teaches more than a description of one; each section says so, and
 [Same Song, Different Band](HARNESSES.md) has the same settings for Codex CLI, Copilot
-CLI, Cursor CLI and Antigravity CLI. Claude Code facts checked against its docs on 28
-November 2026, with version 2.1.332.
+CLI, Cursor CLI and Antigravity CLI. When the Claude Code facts were checked, and with
+which version, is in the [Last checked](README.md#last-checked) table.
 
 **Contents:** [the layers](#the-layers) ·
 [permission rules](#permission-rules) ·
@@ -186,10 +186,12 @@ Shift+Tab in a session, `--permission-mode` on the command line, or
 | `dontAsk` | Anything that would ask is refused instead | Scripts and CI, where nobody's there to answer |
 | `bypassPermissions` | No checks at all | Only inside a throwaway container or VM with nothing worth stealing |
 
-Which one you start in: recent versions start terminal sessions in `auto` when your
-model and plan support it, and `claude -p` runs in Manual. If you'd rather approve
-things yourself while you build trust, put `"defaultMode": "default"` under
-`permissions` in `~/.claude/settings.json`, or start with `--permission-mode manual`.
+Which one you start in: Claude Code 2.1.283 and later starts interactive terminal and VS
+Code sessions in `auto` when your model supports it and your organization hasn't turned
+it off (earlier versions did so only on some plans), and `claude -p` runs start in
+Manual (2.1.302 and later). If you'd rather approve things yourself while you build
+trust, put `"defaultMode": "default"` under `permissions` in `~/.claude/settings.json`,
+or start with `--permission-mode manual`.
 
 Deny rules hold in every mode, `bypassPermissions` included, and ask rules like
 `Bash(git push *)` still prompt in `auto`. Managed settings can switch off `auto` and
@@ -583,14 +585,14 @@ important ones there:
 
 Two things make this layer matter more than it looks.
 
-**Not every session reads your settings.** Where a session runs decides what it
-loads. Claude's Projects cloud threads, for one, load the root `CLAUDE.md`,
-`.claude/CLAUDE.md` and `.claude/rules/`, and skip the repo's permission rules, hooks,
-`env`, `.mcp.json`, skills and agents
-([Anthropic's Projects page](https://code.claude.com/docs/en/claude-projects), 29
-November 2026). There, a deny rule in `.claude/settings.json` guards nothing. Check
-what each place you run sessions loads, and put the rules that must hold everywhere on
-the server.
+**Not every session reads your settings.** Where a session runs decides what it loads.
+Claude's Projects cloud threads, for one, load the root `CLAUDE.md`, `.claude/CLAUDE.md`
+and `.claude/rules/`, and skip the repo's permission rules, hooks, `env`, `.mcp.json`,
+skills and agents ([Anthropic's Projects
+page](https://code.claude.com/docs/en/claude-projects); see [Last
+checked](README.md#last-checked)). There, a deny rule in `.claude/settings.json` guards
+nothing. Check what each place you run sessions loads, and put the rules that must hold
+everywhere on the server.
 
 **Server-side rules can cost money.** On GitHub, branch protection and rulesets on a
 private repo need a paid plan. On Free, the rulesets API answers "Upgrade to GitHub

@@ -68,8 +68,8 @@ a [hook](GUARDRAILS.md#hooks) and the [sandbox](GUARDRAILS.md#the-sandbox).
 
 ## Commands worth knowing
 
-In Claude Code (2.1.332). Other tools have most of these under similar names; type
-`/help` in a session to see yours.
+In Claude Code ([version checked](README.md#last-checked)). Other tools have most of
+these under similar names; type `/help` in a session to see yours.
 
 | Command | What it does |
 |---------|--------------|

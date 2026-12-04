@@ -5,8 +5,8 @@ running work in parallel, handing pieces to subagents and scripts, and dry-run
 skeletons to copy.
 
 The workflow is the same in any harness. Where a section shows commands, they're
-Claude Code's (checked against its docs and its own `--help` on November 28, 2026, with
-version 2.1.332), and [Same Song, Different Band](HARNESSES.md) has the equivalents
+Claude Code's (see [Last checked](README.md#last-checked) for when, and with which
+version), and [Same Song, Different Band](HARNESSES.md) has the equivalents
 in Codex CLI, Copilot CLI, Cursor CLI and Antigravity CLI.
 
 **Contents:** [the loop](#the-loop) ·

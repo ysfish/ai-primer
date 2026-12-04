@@ -8,10 +8,11 @@ tool spells those differently. This page is the translation table.
 A **harness** is the program around the model: the part that reads your files, asks
 your permission and runs the commands. The model only proposes. The harness decides.
 
-**Checked** against each tool's own documentation on December 2, 2026. These tools
-change every few weeks, and a file name or flag here may have moved by the time you
-read it. Where the docs didn't say, the table says "see its docs" rather than guess.
-Links to each tool's pages are at the [end](#where-to-check).
+**Checked** against each tool's own documentation; the dates are in the [Last
+checked](README.md#last-checked) table. These tools change every few weeks, and a file
+name or flag here may have moved by the time you read it. Where the docs didn't say, the
+table says "see its docs" rather than guess. Links to each tool's pages are at the
+[end](#where-to-check).
 
 The tools covered: **Claude Code** (Anthropic), **Codex CLI** (OpenAI), **GitHub
 Copilot CLI**, **Cursor CLI** (the `agent` command) and **Antigravity CLI** (Google's
@@ -37,7 +38,7 @@ and [Rules files to borrow](RULES-FILES.md) has five to borrow.
 
 | Tool | In the repo | Yours, everywhere | For part of a repo |
 |------|-------------|-------------------|--------------------|
-| Claude Code | `CLAUDE.md` or `.claude/CLAUDE.md`. Reads `AGENTS.md` only when there's no `CLAUDE.md` | `~/.claude/CLAUDE.md` | `.claude/rules/*.md` with a `paths` list |
+| Claude Code | `CLAUDE.md` or `.claude/CLAUDE.md`. By default it reads `AGENTS.md` only when there's no `CLAUDE.md` or `CLAUDE.local.md` (2.1.277 and later) | `~/.claude/CLAUDE.md` | `.claude/rules/*.md` with a `paths` list |
 | Codex CLI | `AGENTS.md` (or `AGENTS.override.md`), one per folder from the repo root down to where you started. 32 KiB in total by default (`project_doc_max_bytes`) | `~/.codex/AGENTS.md` | An `AGENTS.md` in the subfolder |
 | Copilot CLI | `AGENTS.md`, `.github/copilot-instructions.md` | `~/.copilot/copilot-instructions.md` | `.github/instructions/**/*.instructions.md` with `applyTo` globs |
 | Cursor CLI | `AGENTS.md`, `CLAUDE.md` (always applied), `.cursor/rules/*.mdc` | User Rules, in Cursor's settings | `.mdc` rules with globs in their frontmatter |
@@ -69,7 +70,7 @@ a way to switch the checks off; keep that for a throwaway container or VM.
 | Tool | Modes | Everything allowed |
 |------|-------|--------------------|
 | Claude Code | `default`, `acceptEdits`, `plan`, `auto`, `dontAsk`, `bypassPermissions` ([details](GUARDRAILS.md#permission-modes)) | `--permission-mode bypassPermissions` |
-| Codex CLI | `--sandbox` (`read-only`, `workspace-write`, `danger-full-access`) and `--ask-for-approval` (`on-request`, `never`, or a granular policy). `approval_policy = "untrusted"` is retired | `--dangerously-bypass-approvals-and-sandbox`, also `--yolo` |
+| Codex CLI | `--sandbox` (`read-only`, `workspace-write`, `danger-full-access`) and `--ask-for-approval` (`on-request`, `never`, or a granular policy). `approval_policy = "untrusted"` is retired and `on-failure` is deprecated | `--dangerously-bypass-approvals-and-sandbox`, also `--yolo` |
 | Copilot CLI | Prompts as it goes; `/permissions` to manage | `--allow-all`, or `/allow-all` in a session |
 | Cursor CLI | `--mode plan` or `--mode ask`; agent is the default | `--force` (also `--yolo`) |
 | Antigravity CLI | `agentMode`: `default`, `accept-edits`, `plan`, `auto`. `toolPermission`: `request-review`, `proceed-in-sandbox`, `strict`, `always-proceed` | `--dangerously-skip-permissions` |
@@ -147,10 +148,11 @@ token, prefer read-only, and prune them often.
 If your team uses more than one harness, keep one source of truth and point the rest
 at it.
 
-- **Rules:** put the shared rules in `AGENTS.md`. Codex, Copilot, Cursor and
-  Antigravity read it as it is. Claude Code reads it only when there's no `CLAUDE.md`,
-  so make `CLAUDE.md` one line, `@AGENTS.md`, plus anything only Claude needs.
-  [Rules files to borrow](RULES-FILES.md#one-file-for-several-tools) has the details.
+- **Rules:** put the shared rules in `AGENTS.md`. Codex, Copilot, Cursor and Antigravity
+  read it as it is. Claude Code reads it only when there's no `CLAUDE.md` (or
+  `CLAUDE.local.md`), so make `CLAUDE.md` one line, `@AGENTS.md`, plus anything only
+  Claude needs. [Rules files to borrow](RULES-FILES.md#one-file-for-several-tools) has
+  the details.
 - **Skills:** `.agents/skills/` is read by Copilot, Cursor and Antigravity;
   `.claude/skills/` by Claude Code, Copilot and Cursor. Pick one and check the others
   find it before you count on it.
@@ -180,12 +182,16 @@ paid Gemini API key. If you're on it:
 
 ## Where to check
 
-The pages these tables were checked against, on December 2, 2026:
+The pages these tables were checked against (dates in the
+[Last checked](README.md#last-checked) table):
 
 - **Claude Code:** the [settings](https://code.claude.com/docs/en/settings),
   [permissions](https://code.claude.com/docs/en/permissions) and
-  [hooks](https://code.claude.com/docs/en/hooks) pages. The rest of this edition was
-  checked with Claude Code 2.1.332.
+  [hooks](https://code.claude.com/docs/en/hooks) pages, plus
+  [memory](https://code.claude.com/docs/en/memory),
+  [permission modes](https://code.claude.com/docs/en/permission-modes),
+  [skills](https://code.claude.com/docs/en/skills) and
+  [headless runs](https://code.claude.com/docs/en/headless).
 - **Codex CLI:** [approvals and security](https://developers.openai.com/codex/agent-approvals-security),
   [configuration reference](https://developers.openai.com/codex/config-reference),
   [hooks](https://developers.openai.com/codex/hooks) and
