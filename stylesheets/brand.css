@@ -639,3 +639,24 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
 }
 /* Note file names stay on one line in the cheat sheet's five notes. */
 .md-typeset .sfc-notes td:first-child code { white-space: nowrap; }
+
+/* The notes and habits each movement card covers: two short labeled rows between the
+   card's line and its page list, set apart by hairlines. */
+.md-typeset .sfc-card .sfc-meta {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: .25em .8em;
+  margin: .8em 0;
+  padding: .55em 0;
+  border-top: 1px solid var(--sfc-hairline);
+  border-bottom: 1px solid var(--sfc-hairline);
+  font-size: .72rem;
+  line-height: 1.45;
+}
+.md-typeset .sfc-card .sfc-meta dt {
+  margin: 0;
+  padding-top: .15em;
+  font-size: .58rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--sfc-ink-muted);
+}
+.md-typeset .sfc-card .sfc-meta dd { margin: 0; color: var(--sfc-ink); }

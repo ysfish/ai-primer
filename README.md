@@ -81,7 +81,10 @@ You write these notes, you keep them, and you can delete them.
 
 The assistant learns who you are and what you want.
 
-`about-me` `how-i-like-to-work` · habits 1 to 3
+<dl class="sfc-meta">
+  <dt>Notes</dt><dd>About me, How I like to work</dd>
+  <dt>Habits</dt><dd>1 to 3</dd>
+</dl>
 
 4. [Help me help you](HELP-ME-HELP-YOU.md)
 5. [Let your assistant set you up](SET-ME-UP.md)
@@ -98,7 +101,10 @@ The assistant learns who you are and what you want.
 
 The notes and habits that carry the work from one session to the next.
 
-`whats-in-here` `what-we-decided` `where-we-left-off` · habits 4 to 8
+<dl class="sfc-meta">
+  <dt>Notes</dt><dd>What's in here, What we decided, Where we left off</dd>
+  <dt>Habits</dt><dd>4 to 8</dd>
+</dl>
 
 9. [Everyday examples](EXAMPLES.md)
 10. [Prompts to copy](PROMPTS.md)
@@ -113,7 +119,10 @@ The notes and habits that carry the work from one session to the next.
 
 Directing the work, checking it, and handing over more as trust grows.
 
-All five notes, used well · habits 9 and 10
+<dl class="sfc-meta">
+  <dt>Notes</dt><dd>All five, used well</dd>
+  <dt>Habits</dt><dd>9 and 10</dd>
+</dl>
 
 12. [Getting better at it](GETTING-BETTER.md)
 13. [Your notes, not their data](YOUR-NOTES.md), the longer read on privacy
