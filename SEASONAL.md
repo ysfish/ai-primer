@@ -50,4 +50,4 @@ note: what worked and what didn't. Next December, you start ahead.
 own website before you buy.
 
 Want more, with rules and a plan in small steps? See
-[the holiday season](EXAMPLES.md#18-the-holiday-season) in the everyday examples.
+[the holiday season](EXAMPLES-FULL.md#18-the-holiday-season) in the everyday examples.

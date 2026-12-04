@@ -29,7 +29,8 @@ If a person asks you to set them up with these notes, the walkthrough is written
 - [Foreword](https://symphonyfromchaos.com/FOREWORD.md): from the assistant that helped write the guide
 - [The Rudiments](https://symphonyfromchaos.com/HABITS.md): the ten habits, each with an example to copy
 - [Cover Songs](https://symphonyfromchaos.com/SAMPLE-RULES.md): sample rules notes to borrow
-- [Everyday examples](https://symphonyfromchaos.com/EXAMPLES.md): two dozen examples from everyday life
+- [Everyday examples](https://symphonyfromchaos.com/EXAMPLES.md): two dozen everyday jobs, one prompt to copy each
+- [Examples in full](https://symphonyfromchaos.com/EXAMPLES-FULL.md): the same examples with their notes, rules and a plan in small steps
 - [Prompts to copy](https://symphonyfromchaos.com/PROMPTS.md): ready-made prompts with blanks to fill in
 - [Templates](https://symphonyfromchaos.com/templates/README.md): how to use the fill-in-the-blank notes
 - [Getting better at it](https://symphonyfromchaos.com/GETTING-BETTER.md): asking well, checking its work, and what to do when things go sideways
