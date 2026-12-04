@@ -337,11 +337,15 @@ time it opens that folder, and a small settings file lets it save its work witho
 asking while anything risky still waits for you. It's entirely optional. Every habit
 works without it.
 
-Two more pages go further for anyone who wants them:
-[WORKING-WITH-GIT.md](WORKING-WITH-GIT.md) covers the everyday Git commands and how to
-put things back, and [AUTOMATION.md](AUTOMATION.md) has the scripts, ready to copy:
-checks on every change, a ping on your phone when the assistant needs you, and a copy
-of every repo at home among them.
+Three more pages go further for anyone who wants them:
+
+- [WORKING-WITH-GIT.md](WORKING-WITH-GIT.md) covers the everyday Git commands and how to
+  put things back.
+- [AUTOMATION.md](AUTOMATION.md) has the scripts, ready to copy: checks on every change,
+  a ping on your phone when the assistant needs you, and a copy of every repo at home
+  among them.
+- [Set me up, the technical way](SET-ME-UP-TECHNICAL.md) runs the setup walkthrough as a
+  skill you build yourself, or with a coding agent.
 
 If you work in a terminal all day, the [technical edition](technical/README.md) takes
 the habits further for coding agents: permission rules, hooks and sandboxes, plans and
