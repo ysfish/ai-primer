@@ -76,7 +76,7 @@ these:
   assistant read far more than you'd ever paste in. Connect only what you need
   ([habit 9](HABITS.md#9-keep-your-toolbox-small)).
 - **Where your notes are stored matters too.** A notes app or online storage has its own
-  privacy terms. Read them once.
+  privacy terms. Read them at least once, and look again when they change.
 - **Public by mistake is still public.** A shared folder or a GitHub repository (a
   folder of files kept on GitHub) set to public can be copied like anything else on the
   web. Check who can see it before you put anything personal in it.
@@ -87,7 +87,7 @@ these:
 
 1. Write notes the way you'd brief a helpful new coworker: what they need, nothing more.
 2. Keep sensitive details out, or in a separate note you share only when it matters.
-3. Check your assistant's privacy settings once, when you set it up.
+3. Check your assistant's privacy settings when you set it up, and again now and then.
 4. Read your notes through now and then, and delete what's out of date.
 5. When in doubt, leave it out. You can always add it later. You can't take it back.
 
