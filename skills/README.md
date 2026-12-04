@@ -18,8 +18,19 @@ in a box to copy, with a download for each.
   its phrase.
 - **Apps that take skills, such as Claude:** upload a skill's zip from the website. Each
   zip has the skill's folder at the top, and the folder name matches the skill's name.
-- **Coding agents:** put the folders where your agent looks for skills. The technical
-  edition's "Same Song, Different Band" page has a table of where each tool looks.
+- **Claude Code:** `claude plugin marketplace add ysfish/symphonic-method-skills`, then
+  `claude plugin install symphonic-method@symphonic-method`.
+- **Other coding agents:** put the folders where your agent looks for skills. The
+  technical edition's "Same Song, Different Band" page has a table of where each tool
+  looks.
+
+## Published copy
+
+[ysfish/symphonic-method-skills](https://github.com/ysfish/symphonic-method-skills) holds
+the same five skills, one folder each, with a Claude Code plugin and marketplace, for
+skill directories and installers. Its "Sync skills" workflow copies them from here (run
+it by hand from that repo's Actions tab after changing a skill). Never edit the skills
+there: the next sync overwrites them.
 
 ## Changing them
 
