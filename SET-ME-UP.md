@@ -9,6 +9,13 @@ right of it.</p>
 Your assistant can set up your notes with you. Copy one thing, paste it in, and it
 takes you through the rest, one small step at a time.
 
+**Only have ten minutes?** Start smaller:
+[the about-me note on the home page](README.md#try-it-in-ten-minutes) is one prompt to
+copy, and it's the part that helps most. Come back here when you'd like the rest.
+
+**Don't have an AI app yet?** [Getting your first AI app](FIRST-APP.md) helps you pick
+one and get started.
+
 <a class="md-button md-button--primary walkthrough-copy" href="https://raw.githubusercontent.com/ysfish/ai-primer/main/setup/WALKTHROUGH.md">Copy the walkthrough</a>
 
 ## Three steps
@@ -16,7 +23,8 @@ takes you through the rest, one small step at a time.
 1. **Press the button above.** The walkthrough is now copied, ready to paste.
 2. **Start a new conversation** in your AI app: ChatGPT, Claude, Copilot, Gemini or any
    other.
-3. **Paste it in, type "set me up" on the next line, and send it.**
+3. **Paste it in, type "set me up" after it, and send it.** If it sends before you've
+   typed anything, that's fine: just send "set me up" as your next message.
 
 That's all. From there, it asks the questions and you answer them.
 
@@ -29,13 +37,13 @@ make:
 - notes for one subject in your life,
 - a few rules for how you like to work,
 
-and helps you pick where to keep them. A notes app on your phone is all most people
-need. Then it does one real task with you, so you can see the difference, and shows you
-how to pick up where you left off next time.
+and helps you pick where to keep them. A notes app on your phone or tablet is all most
+people need. Then it does one real task with you, so you can see the difference, and
+shows you how to pick up where you left off next time.
 
-Most people finish in under an hour, and you can stop whenever you like. It asks before
-it makes or changes anything, and it never asks for a password. Making accounts and
-typing passwords always stay with you.
+You can do it all in one sitting or a bit at a time, and stop whenever you like. It
+asks before it makes or changes anything, and it never asks for a password. Making
+accounts and typing passwords always stay with you.
 
 ## If something doesn't work
 
@@ -46,22 +54,10 @@ typing passwords always stay with you.
   Or save the text as a file called `set-me-up.md` and attach the file instead. (If
   you're not sure how, someone who set up your phone or computer can do it in a minute.)
 
-## Optional, for later: keep it in your app
+## Later, if you like
 
-You can skip this part. If your app takes skills (Claude does), you can add set me up once, and after that just
-say "set me up" in any conversation. Nothing to paste.
-
-<a class="md-button" href="assets/downloads/skills/set-me-up.zip" download>Download set-me-up (zip)</a>
-
-In Claude, at the time of writing, upload the zip in **Customize**, then **Skills**. The
-setting for code execution and file creation needs to be on. In other apps, look for
-"skills" in the settings.
-
-Once you're set up, [the skill set](SKILL-SET.md) has four more skills for everyday use:
-starting a new subject, leaving a handoff, a sound check, and tidying your notes.
-
-*Using a coding agent? [Set me up, the technical way](SET-ME-UP-TECHNICAL.md) has the files
-and steps.*
+Once you're set up, [the skill set](SKILL-SET.md) has set me up and four more helpers
+you can add to some apps once, so you never have to paste them again. You can skip it.
 
 ## The walkthrough
 

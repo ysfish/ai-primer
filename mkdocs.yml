@@ -117,16 +117,17 @@ nav:
       - What's in here: LONG-VERSION.md
       # The guide reads like a symphony: an overture on privacy, three movements (one for each
       # of the three ideas in LONG-VERSION.md) and a coda. Backstage holds the reference pages.
-      - Overture:
+      - "Overture: privacy first":
           - "Your notes, your call": OVERTURE.md
           - Foreword: FOREWORD.md
           - The Symphonic Method: METHOD.md
-      - "I. Tuning Up":
+      - "I. Tuning Up: getting set up":
+          - Getting your first AI app: FIRST-APP.md
           - Help me help you: HELP-ME-HELP-YOU.md
           - The skill set: SKILL-SET.md
           - The ten habits: HABITS.md
           - Rules notes to borrow: SAMPLE-RULES.md
-      - "II. Rehearsal":
+      - "II. Rehearsal: examples and prompts":
           - Everyday examples: EXAMPLES.md
           - Examples in full: EXAMPLES-FULL.md
           - Prompts to copy: PROMPTS.md
@@ -140,10 +141,10 @@ nav:
               - Someday list: templates/IDEAS.example.md
               - Rules file for a repo: templates/CLAUDE.example.md
               - A subject repo's README: templates/SUBJECT-README.example.md
-      - "III. Performance":
+      - "III. Performance: getting better":
           - Getting better at it: GETTING-BETTER.md
           - Your notes, not their data: YOUR-NOTES.md
-      - Coda:
+      - "Coda: questions":
           - Common questions: FAQ.md
           - Afterword: AFTERWORD.md
   - Backstage:

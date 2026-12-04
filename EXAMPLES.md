@@ -4,8 +4,8 @@
 > work from one session to the next, practiced on everyday jobs, with prompts and
 > templates to copy.
 
-Twenty-four everyday jobs, each with one prompt to copy. Pick the one closest to your life,
-copy the prompt, and fill in the blanks in `<angle brackets>`. Each one links to its full
+Everyday jobs, each with one prompt to copy. Pick the one closest to your life, copy the
+prompt, and fill in the blanks in `<angle brackets>`. Each one links to its full
 version, with its notes, rules and a plan in small steps. The people, places and prices
 are made up.
 
@@ -63,6 +63,15 @@ shows how it fits together.
 - [Lesson plans](#22-lesson-plans-in-a-classroom)
 - [Meeting notes](#23-meeting-notes-and-follow-ups)
 - [A monthly report](#24-a-monthly-report)
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">At school</span>
+
+- [Studying for a test](#25-studying-for-a-test)
+- [College applications](#26-college-applications)
 
 </div>
 
@@ -339,6 +348,32 @@ should.
 > estimated.
 
 [See the full version](EXAMPLES-FULL.md#24-a-monthly-report)
+
+## At school
+
+One rule first: follow your school's rules on AI, and your teacher's for each piece of
+work. Use it to understand and practice, and do the work yourself.
+
+## 25. Studying for a test
+
+A test is coming, the notes are a mess, and rereading them isn't sinking in.
+
+> I have a `<subject>` test on `<date>` covering `<topics>`. Here are my notes:
+> `<paste>`. Don't give me a summary to memorize. Quiz me one question at a time, explain
+> what I get wrong in plain words, and keep a list of what I need to go over again.
+
+[See the full version](EXAMPLES-FULL.md#25-studying-for-a-test)
+
+## 26. College applications
+
+Deadlines, forms, recommendation letters, and essays that have to sound like you.
+
+> I'm applying to college. Here's my list and what I know about each: `<paste>`. Make me
+> a list of every deadline and what each one needs, starting with the soonest. Then help
+> me brainstorm my essay by asking me questions. Give feedback on my drafts, but don't
+> write any of it for me.
+
+[See the full version](EXAMPLES-FULL.md#26-college-applications)
 
 ## Make your own
 

@@ -68,7 +68,7 @@ these:
 
 - **Whatever you paste into a chat goes to that company.** Look in the app's privacy
   settings, including whether your conversations can be used to improve the AI, and
-  turn off what you don't want. [Is what I type private?](FAQ.md#is-what-i-type-private)
+  turn off what you don't want. [Is what I type private?](FAQ.md#is-it-safe-is-what-i-type-private)
   has more.
 - **An app's own memory is its copy, not yours.** Memory features can be handy, but your
   notes are the copy you control. Find out what the app keeps, and where to see it.

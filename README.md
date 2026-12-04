@@ -10,7 +10,7 @@ the whole idea, and it's an easy method: [the Symphonic Method](METHOD.md).
 
 **One rule first:** never type in passwords, ID numbers, or card or bank numbers.
 [Your notes, your call](OVERTURE.md) has the rest of the privacy basics, and
-[is what I type private?](FAQ.md#is-what-i-type-private) answers the first question most
+[is it safe?](FAQ.md#is-it-safe-is-what-i-type-private) answers the first question most
 people ask.
 
 ## Try it in ten minutes
@@ -22,34 +22,51 @@ about you.
 > start of every conversation. Interview me one question at a time: who I am and what I
 > do, the people I'll mention most, what I'm working on now, my limits on money, time
 > and energy, and how I like information given to me. Don't ask for passwords, account
-> numbers or ID numbers, and tell me if I share something that doesn't need to be in
-> it. Then write it in short bullet points, under half a page.
+> numbers or ID numbers. Use first names only, leave out my last name, my home address
+> and my school's name, and tell me if I share something else that doesn't need to be
+> in it. Then write it in short bullet points, under half a page.
 
-Save the note it writes in your phone's notes app. Next time you ask for help, paste
-the note in first. That stops you explaining your family, your budget and your week
-all over again. That one note is the whole trick. Everything else here is optional.
+Save the note it writes in the notes app on your phone or tablet. Next time you ask for
+help, paste the note in first. That stops you explaining your family, your budget and
+your week all over again. That one note is the whole trick. Everything else here is
+optional.
 
-> **Santa's newest helper.** Even Santa keeps notes. See how he'd use this guide, then
-> try one note for your own holidays: [In season](SEASONAL.md).
+**Don't have an AI app yet?** [Getting your first AI app](FIRST-APP.md) helps you pick
+one, for free.
 
 ## Three ways in
 
 - **[Start here](SET-ME-UP.md):** copy one thing into your AI app, and it sets you up, one
-  small step at a time. Under an hour.
+  small step at a time. Stop whenever you like, and pick up later.
 - **[The cheat sheet](CHEATSHEET.md):** the whole method on two pages, to print, save or
   screenshot.
 - **[The long version](LONG-VERSION.md):** every page, the habits, two dozen everyday
   examples, and how this all started. All of it optional.
 
+> **Santa's newest helper.** Even Santa keeps notes. See how he'd use this guide, then
+> try one note for your own holidays: [In season](SEASONAL.md).
+
 <p class="github-only"><strong>Reading this on GitHub?</strong> Click any link to open
 that page, and use your browser's back button to come back. The files ending in
 <code>.md</code> are the pages, and you never need to open anything else.</p>
 
-## Help make it better
+## Who made this
 
-This guide lives on GitHub so anyone can help it grow. If something's wrong, unclear
-or missing, or the habits worked for you in a way worth sharing, see
+<div class="sfc-cards" markdown>
+
+<div class="sfc-card sfc-card--wide" markdown>
+
+One person wrote this guide, with help from Claude, an AI assistant, and every change is
+out in the open [on GitHub](https://github.com/ysfish/ai-primer). It's free: nothing to
+buy, no sign-up, no ads and no tracking.
+
+Spot a mistake, or have a question?
+[Open an issue on GitHub](https://github.com/ysfish/ai-primer/issues), or see
 [how to contribute](CONTRIBUTING.md). The one firm rule: real stories only.
 
 You're free to copy, share and adapt it, as long as you say where it came from. The
 [license](LICENSE.md) has the details.
+
+</div>
+
+</div>

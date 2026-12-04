@@ -594,14 +594,14 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
 }
 
 /* On the home page the band does the introducing, so the page's own title and
-   tagline (kept for people reading on GitHub) step aside, and so do the side menus.
-   The menu is still there behind the ☰ button. */
+   tagline (kept for people reading on GitHub) step aside, and so does the "on this
+   page" list. The menu stays: on a wide screen it's the only way to the other pages,
+   since the ☰ button only shows on narrower ones. */
 .md-container:has(.sfc-hero) .md-content__inner > h1:first-of-type,
 .md-container:has(.sfc-hero) .md-content__inner > h1:first-of-type + p { display: none; }
 @media screen and (min-width: 76.25em) {
-  .md-container:has(.sfc-hero) .md-sidebar--primary,
   .md-container:has(.sfc-hero) .md-sidebar--secondary { display: none; }
-  .md-container:has(.sfc-hero) .md-content { max-width: 46rem; margin: 0 auto; }
+  .md-container:has(.sfc-hero) .md-content { max-width: 46rem; }
 }
 
 /* ---------- Cards ---------- */
