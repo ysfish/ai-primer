@@ -49,8 +49,8 @@ one, for free.
 - **[The long version](LONG-VERSION.md):** every page, the habits, two dozen everyday
   examples, and how this all started. All of it optional.
 
-> **Santa's newest helper.** Even Santa keeps notes. See how he'd use this guide, then
-> try one note for your own holidays: [In season](SEASONAL.md).
+> **Santa's newest helper.** Even Santa keeps notes. See how he uses them, then
+> try one note for your own holidays: [the holiday special](SEASONAL.md).
 
 <p class="github-only"><strong>Reading this on GitHub?</strong> Click any link to open
 that page, and use your browser's back button to come back. The files ending in
