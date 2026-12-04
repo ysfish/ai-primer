@@ -15,8 +15,10 @@ a time.
 - **Any chat app:** copy the whole walkthrough from the website's "Let your assistant
   set you up" page, paste it into a new conversation, and say "set me up". The page
   pulls its text straight from `WALKTHROUGH.md`, so it never falls behind.
-- **As a skill:** put `SKILL.md` and `WALKTHROUGH.md` in a folder named `set-me-up`
-  and add it to the assistant's skills. In Claude, at the time of writing, you zip the
+- **As a skill:** download the ready-made `set-me-up.zip` from the website's "Let your
+  assistant set you up" page or its skill set page (built by `skills/make_zips.py`), or
+  put `SKILL.md` and `WALKTHROUGH.md` in a folder named `set-me-up` and add it to the
+  assistant's skills. In Claude, at the time of writing, you zip the
   folder itself (so `set-me-up/` is at the top of the zip) and upload it in the skills
   settings. Leave this README out.
 - **With a coding agent:** copy `AGENTS.md` and `WALKTHROUGH.md` into an empty folder,
