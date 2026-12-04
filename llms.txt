@@ -43,6 +43,7 @@ If a person asks you to set them up with these notes, the walkthrough is written
 - [The technical setup](https://symphonyfromchaos.com/GITHUB.md): Git on a computer
 - [Working with Git](https://symphonyfromchaos.com/WORKING-WITH-GIT.md)
 - [Scripts and automation](https://symphonyfromchaos.com/AUTOMATION.md)
+- [Set me up, the technical way](https://symphonyfromchaos.com/SET-ME-UP-TECHNICAL.md): the set-me-up walkthrough as a hand-built skill or with a coding agent
 
 ## Technical edition, for people who work with coding agents
 

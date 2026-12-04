@@ -151,6 +151,7 @@ nav:
           - Start here: GITHUB.md
           - Working with Git: WORKING-WITH-GIT.md
           - Scripts and automation: AUTOMATION.md
+          - "Set me up, the technical way": SET-ME-UP-TECHNICAL.md
       - Technical edition:
           - Start here: technical/README.md
           - Same Song, Different Band: technical/HARNESSES.md
