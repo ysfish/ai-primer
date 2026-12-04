@@ -742,8 +742,11 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
 @media screen and (min-width: 45em) {
   .md-typeset .sfc-cards--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-/* Note file names stay on one line in the cheat sheet's five notes. */
-.md-typeset .sfc-notes td:first-child code { white-space: nowrap; }
+/* Note file names stay on one line in the cheat sheet's five notes, except on phones,
+   where at a larger text size they would push the table wider than the screen. */
+@media screen and (min-width: 45em) {
+  .md-typeset .sfc-notes td:first-child code { white-space: nowrap; }
+}
 
 /* The notes and habits each movement card covers: two short labeled rows between the
    card's line and its page list, set apart by hairlines. */
@@ -765,3 +768,25 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
   color: var(--sfc-ink-muted);
 }
 .md-typeset .sfc-card .sfc-meta dd { margin: 0; color: var(--sfc-ink); }
+
+/* ---------- Text size ---------- */
+
+/* The header's Aa button sets --sfc-text to 1, 1.15 or 1.3 (overrides/main.html). The
+   theme sizes everything from the page's base size, which it raises on wide screens,
+   so these are its own three sizes times the reader's choice. */
+html { font-size: calc(125% * var(--sfc-text, 1)); }
+@media screen and (min-width: 100em) { html { font-size: calc(137.5% * var(--sfc-text, 1)); } }
+@media screen and (min-width: 125em) { html { font-size: calc(150% * var(--sfc-text, 1)); } }
+.md-header__button.sfc-text-size { margin: 0 .2rem; padding: .4rem; }
+.md-header__button.sfc-text-size svg { font-family: var(--sfc-font-sans); }
+/* On phones the Aa button takes room from the site's name in the header, so the name
+   sets a little smaller there, with less space around it, and still fits on one line. */
+@media screen and (max-width: 44.9375em) {
+  /* Divided by the reader's text size, so the name stays put when the reading text grows. */
+  .md-header__title {
+    margin-left: calc(.5rem / var(--sfc-text, 1));
+    margin-right: calc(.2rem / var(--sfc-text, 1));
+  }
+  .md-header__topic .md-ellipsis { font-size: calc(.78rem / var(--sfc-text, 1)); }
+  .md-header__button.sfc-text-size { margin: 0; }
+}
