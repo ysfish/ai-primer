@@ -14,7 +14,7 @@ takes you through the rest, one small step at a time.
 ## Three steps
 
 1. **Press the button above.** The walkthrough is now copied, ready to paste.
-2. **Start a new conversation** in your AI app: Claude, ChatGPT, Gemini, Copilot or any
+2. **Start a new conversation** in your AI app: ChatGPT, Claude, Copilot, Gemini or any
    other.
 3. **Paste it in, type "set me up" on the next line, and send it.**
 

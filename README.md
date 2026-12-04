@@ -1,5 +1,5 @@
 # Symphony From Chaos
-<!-- contents: Plain-English primer for anyone on working well with any AI assistant: the assistant's own "help me help you" starter kit, ten habits, two dozen everyday examples, sample rules notes, a cheat sheet and FAQ; no-terminal setups for notes on your phone (Obsidian) and GitHub in a browser; an optional technical setup with Git and scripts; and a technical edition for engineers working with coding agents -->
+<!-- contents: Plain-English guide for anyone on how to work well with any AI assistant: the assistant's own "help me help you" starter kit, ten habits, two dozen everyday examples, sample rules notes, a cheat sheet and FAQ; no-terminal setups for notes on your phone (Obsidian) and GitHub in a browser; an optional technical setup with Git and scripts; and a technical edition for engineers working with coding agents -->
 
 *Turn notes into harmony.* Session notes for working with AI, and the home of the
 Symphonic Method.
@@ -25,8 +25,8 @@ down to its name, a play on notes of both kinds: a symphony from chaos.
 of working has a name now: [the Symphonic Method](METHOD.md).*
 
 The habits ahead are those notes, tidied up for anyone. None of them needs any technical
-skill, and they work in whichever AI app you already have: ChatGPT, Claude, Gemini,
-Copilot or another.
+skill, and they work in whichever AI app you already have: ChatGPT, Claude, Copilot,
+Gemini or another.
 
 **Two words you'll see a lot.** A **prompt** is whatever you type or say to the
 assistant. A **Project** is a space in some AI apps (Claude and ChatGPT both have them)
@@ -42,21 +42,27 @@ Pick the one that fits the time you have.
   you and writes an "about me" note. Save it in your notes, and paste it in at the
   start of a conversation (or put it in your app's standing instructions, if it has
   them). That alone stops you re-explaining your family, your budget and your week.
+  That one note is the whole trick. Everything else here is optional.
 - **An hour: the whole setup.** Copy the walkthrough from
   [Let your assistant set you up](SET-ME-UP.md) into a new conversation and say "set me
   up". It asks a few plain questions, then walks you through every note at your own
   pace.
 - **Rather read first?** Start with the [overture](OVERTURE.md), one short page on
-  privacy, and follow the **Next** links from there. The full reading order is in
+  privacy, and use the **Next** button at the bottom of each page from there. The full
+  reading order is in
   [The Symphonic Method in one minute](#the-symphonic-method-in-one-minute).
+
+> **Hosting this year?** The holidays are a good time to try one note. See
+> [the holiday season](EXAMPLES.md#18-the-holiday-season) in the everyday examples.
 
 ## The Symphonic Method in one minute
 
-Everything here comes down to **three ideas, five notes and ten habits**. That's the
-Symphonic Method, and the guide is laid out like a piece of music to teach it: an overture
-on privacy, three movements (one for each idea), and a coda. The cards below are in
-reading order, top to bottom, and each page ends with a **Next** link to the one after
-it, so you can't get lost.
+Everything here comes down to **three ideas, five notes and ten habits**. The
+[Symphonic Method](METHOD.md) is the way of working that ties them together, and the guide
+is laid out like a piece of music to teach it: an overture on privacy, three movements (one
+for each idea), and a coda. The cards below are in reading order, top to bottom, and the
+**Next** button at the bottom of each page takes you to the one after it, so you can't get
+lost.
 
 <div class="sfc-cards" markdown>
 
