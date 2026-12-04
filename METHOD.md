@@ -2,10 +2,12 @@
 
 <p class="sfc-tagline">Turn notes into harmony.</p>
 
-*How this guide was made, and how you can work the same way.*
+*A simple way to work with an AI assistant, like ChatGPT, Claude, Copilot or Gemini. It's
+how this guide was made, and how you can work the same way.*
 
-Every habit in this guide came out of one way of working. It has a name now: the
-Symphonic Method. Think of the assistant as a gifted session player. It can play almost
+The Symphonic Method is a way of working with an AI assistant, the kind of app you chat
+with to get help writing, planning and sorting things out. Every habit in this guide came
+out of it. Think of the assistant as a gifted session player. It can play almost
 anything, but it has never heard your song, and it forgets every rehearsal as soon as it
 ends. The method is how you write the song down, so it can play its part anyway.
 
