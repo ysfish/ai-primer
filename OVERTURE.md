@@ -30,7 +30,7 @@ company's app. Any assistant can read them there, and if you switch apps tomorro
 notes come with you.
 
 One honest catch: whatever you paste into a chat goes to that company. Look at your
-app's privacy settings once, when you set it up.
+app's privacy settings when you set it up, and check back now and then, since they change.
 [Is what I type private?](FAQ.md#is-what-i-type-private) has more.
 
 ## You stay in charge

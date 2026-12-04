@@ -25,8 +25,8 @@ You write them on purpose, keep them where you choose, and hand over only what t
 needs. [More in the overture](OVERTURE.md).
 
 - **Never type in** passwords, ID numbers, or card or bank numbers.
-- **Check your app's privacy settings once,** including whether your chats can be used
-  to improve the AI.
+- **Stay up to date on your app's privacy settings,** including whether your chats can
+  be used to improve the AI.
 - **Connect only the apps you need.** Each one is a door.
 - **At work, use only approved tools,** and follow your company's AI policy.
 - **When in doubt, leave it out.** You can add it later. You can't take it back.
