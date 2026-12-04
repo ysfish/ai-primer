@@ -10,11 +10,10 @@ site_description: >-
 # The site's address. If you publish your own copy, change it to yours.
 site_url: https://symphonyfromchaos.com/
 
-# A line in the footer of every page: the method and its tagline, and where the name
-# comes from.
+# A line in the footer of every page: the method and its tagline. Where the name comes
+# from is under Backstage in the menu (WHY-THE-NAME.md).
 copyright: >-
-  <a href="/METHOD/">The Symphonic Method</a>: turn notes into harmony. ·
-  <a href="/WHY-THE-NAME/">The name has a backstory →</a>
+  <a href="/METHOD/">The Symphonic Method</a>: turn notes into harmony.
 
 # The pages live next to this file, so the docs folder is this folder.
 docs_dir: .
