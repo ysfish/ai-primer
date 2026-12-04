@@ -60,3 +60,10 @@ own website before you buy.
 
 Want more, with rules and a plan in small steps? See
 [the holiday season](EXAMPLES-FULL.md#18-the-holiday-season) in the everyday examples.
+
+## New here?
+
+This page is part of **Symphony From Chaos**, a free, plain-English guide to working with
+any AI assistant, for everyone, technical or not. Santa's notes are one small taste of it.
+
+[Start at the home page](README.md){ .md-button .md-button--primary }
