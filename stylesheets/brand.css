@@ -359,6 +359,25 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
 .md-typeset .md-button:hover,
 .md-typeset .walkthrough-copy:hover { color: var(--sfc-stage); background: var(--sfc-stage-brass); }
 
+/* The home page's way in, after the contents cards: one big brass button into the
+   Overture. It's a plain Markdown link, so it still works as a link on GitHub. */
+.md-typeset .sfc-begin { margin: 1.6em 0 1em; text-align: center; }
+.md-typeset .sfc-begin p { margin: 0; }
+.md-typeset .sfc-begin a {
+  display: inline-block;
+  padding: .75em 1.6em;
+  font-family: var(--sfc-font-sans);
+  font-weight: 700;
+  font-size: 1.05em;
+  text-decoration: none;
+  color: var(--sfc-stage);
+  background: var(--sfc-brass);
+  border-radius: var(--sfc-radius-md);
+}
+.md-typeset .sfc-begin a::after { content: " \2192"; }
+.md-typeset .sfc-begin a:hover,
+.md-typeset .sfc-begin a:focus { color: var(--sfc-stage); background: var(--sfc-stage-brass); }
+
 /* ---------- Focus ---------- */
 
 :focus-visible { outline-color: var(--sfc-patch-text); }
@@ -689,6 +708,36 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
   }
 }
 
+/* The home page's "What changes" table: full width, at reading size, with its two
+   headings set like the cards' kickers, so it sits with the cards around it. */
+.md-typeset .sfc-changes table:not([class]) {
+  display: table;
+  width: 100%;
+  font-size: .8rem;
+  background: var(--sfc-paper-raised);
+  border-radius: var(--sfc-radius-lg);
+}
+.md-typeset .sfc-changes table:not([class]) th {
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--sfc-brass-text);
+  background: transparent;
+}
+.md-typeset .sfc-changes table:not([class]) th,
+.md-typeset .sfc-changes table:not([class]) td {
+  width: 50%;
+  padding: .56rem .88rem;   /* in rem, so the small headings line up with the text below */
+  vertical-align: top;
+}
+.md-typeset .sfc-changes td:first-child { color: var(--md-default-fg-color--light); }
+.md-typeset .sfc-changes td:last-child { color: var(--sfc-ink); }
+
+/* Two cards side by side where there's room (the home page's "At a glance"). */
+@media screen and (min-width: 45em) {
+  .md-typeset .sfc-cards--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 /* Three cards side by side where there's room (the cheat sheet's three ideas). */
 @media screen and (min-width: 45em) {
   .md-typeset .sfc-cards--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
