@@ -142,22 +142,18 @@ Directing the work, checking it, and handing over more as trust grows.
 
 </div>
 
-After that, pick what fits you from [Going further](#going-further): your notes on
-your phone, on GitHub, or in the full technical setup. On the website, those pages are
-under **Backstage** in the menu.
+<div class="sfc-begin" markdown>
 
-**Reading this on GitHub?** Click any link to open that page, and use your browser's
-back button to come back. The files ending in `.md` are the pages, and you never need to
-open anything else.
-
-<div class="sfc-technical-card" markdown>
-
-**The technical edition, for engineers.** If you work with coding agents, the
-[technical edition](technical/README.md) is written for you: rules files, permission
-configs, hooks, sandboxes, verification and evals, with a map of where each one lives in
-Claude Code, Codex CLI, Gemini CLI, GitHub Copilot and Cursor.
+[Begin with the Overture: Your notes, your call](OVERTURE.md)
 
 </div>
+
+Or stay a while: the rest of this page is the whole method at a glance, with a link into
+each part.
+
+<p class="github-only"><strong>Reading this on GitHub?</strong> Click any link to open
+that page, and use your browser's back button to come back. The files ending in
+<code>.md</code> are the pages, and you never need to open anything else.</p>
 
 ## What changes
 
@@ -323,43 +319,17 @@ Blank versions of each note, ready to copy and fill in:
 | [Someday list](templates/IDEAS.example.md) | Ideas for later |
 | [All the templates](templates/README.md) | How to use them, plus the files for the technical setup |
 
-## Going further
+## Backstage
 
-Your notes are the most valuable thing you'll build here, so keep them somewhere you
-own. Pick the step that fits you. Each one works on its own, and you can move up later
-without starting over.
+When you want more, it's all under **Backstage** in the menu, and all of it is optional:
 
-| Step | What it is | Needs |
-|------|------------|-------|
-| Your AI app | Projects, instructions and files, as in the habits | Nothing new |
-| [Notes on your phone](NOTES-ON-YOUR-PHONE.md) | Your notes in a free notes app, ready to paste into any assistant | A phone |
-| [GitHub without the terminal](GITHUB-ON-THE-WEB.md) | Your notes on GitHub, with every version kept, and an assistant that can read and update them | A web browser |
-| [The technical setup](GITHUB.md) | GitHub with Git on your computer, rules files, a settings file and scripts | A few typed commands |
-| [The technical edition](technical/README.md) | The habits for engineers working with coding agents | A terminal, all day |
-
-### The technical setup
-
-If you're comfortable with a terminal, or curious, [the technical setup](GITHUB.md) turns the
-same habits into something sturdier. Each subject becomes a folder on GitHub with a
-full history of every change, the rules note becomes a file the assistant reads every
-time it opens that folder, and a small settings file lets it save its work without
-asking while anything risky still waits for you. It's entirely optional. Every habit
-works without it.
-
-Three more pages go further for anyone who wants them:
-
-- [Working with Git](WORKING-WITH-GIT.md) covers the everyday Git commands and how to
-  put things back.
-- [Scripts and automation](AUTOMATION.md) has the scripts, ready to copy: checks on every change,
-  a ping on your phone when the assistant needs you, and a copy of every repo at home
-  among them.
-- [Set me up, the technical way](SET-ME-UP-TECHNICAL.md) runs the setup walkthrough as a
-  skill you build yourself, or with a coding agent.
-
-If you work in a terminal all day, the [technical edition](technical/README.md) takes
-the habits further for coding agents: permission rules, hooks and sandboxes, plans and
-worktrees, reviewing an agent's diffs, evals, and fifteen worked examples for
-sysadmins, developers and ML engineers.
+- **Keeping your notes:** [on your phone](NOTES-ON-YOUR-PHONE.md), or
+  [on GitHub, with no terminal](GITHUB-ON-THE-WEB.md).
+- **[The technical setup](GITHUB.md):** Git on your computer, rules files and scripts.
+- **[The technical edition](technical/README.md):** the habits for engineers who work
+  with coding agents.
+- **[About this guide](WEBSITE.md):** how the website is built, how to help, and where
+  the name comes from.
 
 ## Help make it better
 
