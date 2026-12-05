@@ -568,12 +568,7 @@ code, kbd, pre { font-family: var(--sfc-font-mono); }
 }
 .sfc-hero__method:hover, .sfc-hero__method:focus { background: rgba(243, 236, 223, .11); }
 .sfc-hero__method > span { display: block; }
-.sfc-hero__method-kicker {
-  font-size: .65rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
-  color: var(--sfc-stage-muted);
-}
 .sfc-hero__method-name {
-  margin-top: .3rem;
   font-family: var(--sfc-font-display);
   font-weight: 600;
   font-size: 1.35rem;
