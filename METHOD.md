@@ -70,7 +70,7 @@ a website that keeps every version of a set of files. You don't need an account 
 around.)
 
 - **The chart.** The site's rules for the assistant live in one file,
-  [CLAUDE.md](https://github.com/ysfish/ai-primer/blob/main/CLAUDE.md). It covers how
+  [AGENTS.md](https://github.com/ysfish/ai-primer/blob/main/AGENTS.md). It covers how
   the pages are written, what never goes in, and what always waits for a yes. It's the
   same kind of rules note this guide teaches, just for a website.
 - **Sound checks.** Every change to the site arrives as a
