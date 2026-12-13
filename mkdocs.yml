@@ -140,7 +140,7 @@ nav:
               - A plan: templates/PLAN.example.md
               - Where we left off: templates/HANDOFF.example.md
               - Someday list: templates/IDEAS.example.md
-              - Rules file for a repo: templates/CLAUDE.example.md
+              - Rules file for a repo: templates/AGENTS.example.md
               - A subject repo's README: templates/SUBJECT-README.example.md
       - "III. Performance: getting better":
           - Getting better at it: GETTING-BETTER.md

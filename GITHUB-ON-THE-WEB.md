@@ -121,8 +121,9 @@ Once it's connected, start a conversation with something like:
 ## A rules file for your assistant
 
 An assistant that saves its own changes needs to know what it may do. Add a file called
-`CLAUDE.md` at the top of the repo (other assistants read `AGENTS.md`, so you can save
-the same text under both names). Something like this works for a notes repo:
+`AGENTS.md` at the top of the repo, which most assistants read. For Claude Code, add a
+second file called `CLAUDE.md` holding one line, `@AGENTS.md`, so it reads the same
+rules. Something like this works for a notes repo:
 
 > Rules for this repo
 >
