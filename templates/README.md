@@ -29,7 +29,7 @@ These go with [the technical setup](../GITHUB.md).
 
 | File | What it is | Where it goes |
 |------|------------|---------------|
-| [CLAUDE.example.md](CLAUDE.example.md) | The rules file Claude reads in each repo | `CLAUDE.md` in every repo, and `library/template/` |
+| [AGENTS.example.md](AGENTS.example.md) | The rules file your assistant reads in each repo | `AGENTS.md` in every repo (with a one-line `CLAUDE.md`: `@AGENTS.md`), and `library/template/` |
 | [SUBJECT-README.example.md](SUBJECT-README.example.md) | The front page of a new subject repo | `README.md` in the repo, and `library/template/` |
 
 The next three are settings files, so they're shown here for you to copy rather than

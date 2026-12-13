@@ -32,7 +32,9 @@ browser.
 - **Branch:** a side copy for trying out a change without touching the real thing. The
   real thing is called `main`.
 - **Pull request and merge:** a request to fold a branch into `main`, and the folding in.
-- **CLAUDE.md:** the rules file Claude reads every time it opens a repo.
+- **AGENTS.md:** the rules file your assistant reads every time it opens a repo. Claude Code
+  reads `CLAUDE.md` instead, so that file holds one line, `@AGENTS.md`, pointing it at the
+  same rules.
 - **Dry run:** a mode where a script shows what it would do and changes nothing.
 
 ## How the pieces fit
@@ -43,7 +45,7 @@ Here's the whole setup on one page, before the details:
 You ask
  │
  ▼
-The assistant reads CLAUDE.md,
+The assistant reads AGENTS.md,
 then works in the repo
  │
  ├─ notes and documents
@@ -67,7 +69,7 @@ Four small things make it work:
 
 | Piece | Its job | Where it lives |
 |-------|---------|----------------|
-| `CLAUDE.md` | The judgment: what goes straight to `main`, what waits for you, what's never saved | The top of each repo |
+| `AGENTS.md` (and a one-line `CLAUDE.md` for Claude Code) | The judgment: what goes straight to `main`, what waits for you, what's never saved | The top of each repo |
 | `.claude/settings.json` | The gate: which commands run without a prompt, and which never run | Each repo |
 | `repos.txt` and `sync.sh` | Keeping every computer up to date with every repo | The `library` repo |
 | The GitHub App | Letting an assistant that runs in the cloud reach your repos at all | Your GitHub account's settings |
@@ -108,6 +110,7 @@ Every subject repo has the same shape:
 ```
 cooking/
 ├── README.md
+├── AGENTS.md
 ├── CLAUDE.md
 ├── .gitignore
 └── <project>/
@@ -117,7 +120,8 @@ cooking/
 ```
 
 - `README.md` says what's in here, one line per project folder.
-- `CLAUDE.md` is the rules file.
+- `AGENTS.md` is the rules file. `CLAUDE.md` holds one line, `@AGENTS.md`, so Claude Code
+  reads the same rules.
 - `.gitignore` lists the files Git should never save.
 - Each `<project>/` folder has its own `README.md`, saying what it is and how to use
   it, its files, and a `config.example.*` with placeholder settings. The real settings
@@ -172,9 +176,11 @@ your assistant for one with a dry-run mode. Either way, run the dry run yourself
 
 ## The rules file
 
-Claude reads `CLAUDE.md` at the top of a repo every time it starts working there. Other
-assistants have their own name for it, such as `AGENTS.md`. These are the rules that
-helped us most.
+Most assistants (Codex, Copilot, Cursor, Antigravity and others) read `AGENTS.md` at the
+top of a repo every time they start working there. Claude Code reads `CLAUDE.md` instead,
+so make that a one-line file, `@AGENTS.md`, and both read the same rules
+([more on sharing one file](technical/RULES-FILES.md#one-file-for-several-tools)). These
+are the rules that helped us most.
 
 **Where changes go**
 
@@ -207,7 +213,7 @@ helped us most.
 Keep the rules the same in every repo by changing the copy in `library/template/` first.
 [A small check](AUTOMATION.md#keeping-shared-rules-the-same) tells you when a repo's copy
 has fallen behind. A ready-to-edit version is in
-[templates/CLAUDE.example.md](templates/CLAUDE.example.md).
+[templates/AGENTS.example.md](templates/AGENTS.example.md).
 
 ## Letting it save without asking
 
@@ -220,7 +226,7 @@ come back and approve it". The fix comes in two parts:
 | Part | What it does | Where it lives |
 |------|--------------|----------------|
 | The gate | Lets a push go through without a prompt, and blocks force pushes completely | `.claude/settings.json` in the repo |
-| The judgment | Decides what can go straight to `main` and what goes on a branch for you | `CLAUDE.md` |
+| The judgment | Decides what can go straight to `main` and what goes on a branch for you | `AGENTS.md` |
 
 Opening the gate doesn't change the judgment. Scripts still go on a branch, and the
 assistant still waits for you to say "merge it".
@@ -317,7 +323,7 @@ A short checklist. Most of it takes a minute, once.
   the common forms of both.
 - **The gate works on your computer.** Those deny rules only work where the assistant
   reads `.claude/settings.json`, which mostly means your own computer. Some cloud
-  sessions read the repo's `CLAUDE.md` but skip its settings. A rule that must hold
+  sessions read the repo's rules file but skip its settings. A rule that must hold
   everywhere belongs on GitHub's side.
 - **GitHub's own rules, if your plan has them.** GitHub can also refuse force pushes and
   deletion of `main` on its side, through branch protection or rulesets. On the free
@@ -338,7 +344,7 @@ A short checklist. Most of it takes a minute, once.
 - **Where-we-left-off notes in the repo.** Save them in `handoffs/` with a status line
   at the top (open, done, or replaced by a newer note). The next session starts with one
   line: `Read handoffs/2026-01-15-garden-watering.md in <account>/<repo> and follow it.`
-  Add a line to `CLAUDE.md` too: before starting, check `handoffs/` for an open note on
+  Add a line to `AGENTS.md` too: before starting, check `handoffs/` for an open note on
   the same subject.
 - **A sorting list for old files.** Before importing an old folder, ask for a checklist
   in the repo with one line per file (keep, note, let go, ask). You tick the lines, and
@@ -358,7 +364,7 @@ A short checklist. Most of it takes a minute, once.
   starting a new project folder. Skills saved inside a repo only work where that repo's
   settings are read. Skills you upload to your Claude account work in the app and in
   cloud sessions, and the terminal picks them up once you're signed in. Keep the rules
-  (what may happen without asking) in `CLAUDE.md`, and put only the steps in the skill.
+  (what may happen without asking) in `AGENTS.md`, and put only the steps in the skill.
 
 ## When something doesn't work
 
@@ -396,13 +402,15 @@ A short checklist. Most of it takes a minute, once.
 > - library: a README with a table of the subject repos; repos.txt with one repo per
 >   line; sync.sh, which downloads missing repos next to library and updates the rest
 >   (never overwriting unsaved changes, with a --dry-run mode); and a template/ folder
->   with a README, CLAUDE.md and .gitignore for new subject repos.
-> - notes and each subject repo: a README, CLAUDE.md and .gitignore from the template.
+>   with a README, AGENTS.md, a one-line CLAUDE.md (just `@AGENTS.md`) and .gitignore
+>   for new subject repos.
+> - notes and each subject repo: a README, AGENTS.md, CLAUDE.md and .gitignore from the
+>   template.
 >
-> Use the rules file I'm pasting below for every CLAUDE.md. The repos are empty, so the
+> Use the rules file I'm pasting below for every AGENTS.md. The repos are empty, so the
 > first version can go straight to main. Don't run sync.sh; give me its dry-run command.
 >
-> `<paste templates/CLAUDE.example.md here>`
+> `<paste templates/AGENTS.example.md here>`
 
 **2. Let it save without asking**
 
@@ -419,7 +427,7 @@ A short checklist. Most of it takes a minute, once.
 > open, and exactly one next step. Then give me the one line that starts the next
 > session.
 
-The starter files for this setup (`CLAUDE.md`, `.claude/settings.json`, `.gitignore` and
+The starter files for this setup (`AGENTS.md`, `.claude/settings.json`, `.gitignore` and
 `repos.txt`) are in [Templates](templates/README.md).
 
 ## Going deeper

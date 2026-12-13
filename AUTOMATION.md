@@ -607,25 +607,25 @@ A few things worth knowing:
 If most of your rules are the same in every repo, the copies drift: you improve one
 and forget the others, and a rule quietly stops applying in one place. Linking every
 repo to one shared file doesn't help much, because some sessions, cloud ones
-especially, only read the repo's own `CLAUDE.md`. So keep the copies, and let a script
+especially, only read the repo's own rules file. So keep the copies, and let a script
 tell you when one has fallen behind.
 
 `check-rules.sh` lives in the `library` repo next to `sync.sh`. It compares the shared
-sections of each repo's `CLAUDE.md` with `template/CLAUDE.md`, heading by heading, and
+sections of each repo's `AGENTS.md` with `template/AGENTS.md`, heading by heading, and
 names the repos that differ. Sections that belong to one repo, like its layout, are
 left alone. It only reads, so it needs no dry run.
 
 ```text
 $ ./check-rules.sh
 differs   house (Git)
-differs   cooking (no CLAUDE.md)
+differs   cooking (no AGENTS.md)
 Done: 2 repo(s) differ from the template.
 ```
 
 ```bash
 #!/usr/bin/env bash
-# check-rules.sh: compare the shared sections of each repo's CLAUDE.md with
-# template/CLAUDE.md, and name the repos whose copy has fallen behind.
+# check-rules.sh: compare the shared sections of each repo's AGENTS.md with
+# template/AGENTS.md, and name the repos whose copy has fallen behind.
 # Lives in the library repo next to sync.sh, and looks for the repos where
 # sync.sh puts them. It only reads, so it has no dry run.
 #
@@ -637,14 +637,14 @@ Done: 2 repo(s) differ from the template.
 set -u
 
 # The "## " headings every repo shares, one per line. The rest of a repo's
-# CLAUDE.md (its layout, for one) is its own.
+# AGENTS.md (its layout, for one) is its own.
 shared='Scripts
 Secrets and personal details
 Git'
 
 here="$(cd "$(dirname "$0")" && pwd)"
 dir="$(dirname "$here")"
-template="$here/template/CLAUDE.md"
+template="$here/template/AGENTS.md"
 show_diff=0
 [ "${1:-}" = "--diff" ] && show_diff=1
 [ -f "$template" ] || { echo "Can't find $template" >&2; exit 2; }
@@ -669,7 +669,7 @@ differ=0
 # A heading the template doesn't have would make every repo look fine.
 while IFS= read -r heading; do
   if [ -z "$(section "$template" "$heading")" ]; then
-    echo "template/CLAUDE.md has no \"## $heading\" section; fix the list or the template." >&2
+    echo "template/AGENTS.md has no \"## $heading\" section; fix the list or the template." >&2
     exit 2
   fi
 done <<< "$shared"
@@ -681,10 +681,10 @@ while IFS= read -r line || [ -n "$line" ]; do
   line="${line%/}"
   name="${line##*[:/]}"
   name="${name%.git}"
-  rules="$dir/$name/CLAUDE.md"
+  rules="$dir/$name/AGENTS.md"
   [ -d "$dir/$name/.git" ] || continue          # not downloaded here
   if [ ! -f "$rules" ]; then
-    echo "differs   $name (no CLAUDE.md)"; differ=$((differ+1)); continue
+    echo "differs   $name (no AGENTS.md)"; differ=$((differ+1)); continue
   fi
   off=""
   while IFS= read -r heading; do
@@ -693,7 +693,7 @@ while IFS= read -r line || [ -n "$line" ]; do
     if ! cmp -s "$tmp/want" "$tmp/have"; then
       off="$off, $heading"
       [ "$show_diff" = 1 ] && diff -u "$tmp/want" "$tmp/have" \
-        | sed "1s|.*|--- template/CLAUDE.md|;2s|.*|+++ $name/CLAUDE.md|"
+        | sed "1s|.*|--- template/AGENTS.md|;2s|.*|+++ $name/AGENTS.md|"
     fi
   done <<< "$shared"
   if [ -n "$off" ]; then
@@ -711,11 +711,12 @@ the template's section into that repo", which can go straight to `main` like any
 
 Two more habits keep the rules working:
 
-- **Keep must-follow rules in the main `CLAUDE.md`** at the top of the repo. Rules
-  files in subfolders, or rules that only apply to some files, are skipped by some
-  cloud sessions.
-- **Keep each `CLAUDE.md` short.** Anthropic suggests under 200 lines. Long files get
-  followed less closely.
+- **Keep must-follow rules in the main rules file** at the top of the repo (`AGENTS.md`,
+  which the one-line `CLAUDE.md` imports for Claude Code). Rules files in subfolders, or
+  rules that only apply to some files, are skipped by some cloud sessions.
+- **Keep the rules file short.** Anthropic suggests keeping `CLAUDE.md` under 200 lines,
+  and Codex reads only the first 32 KiB by default. Long files get followed less
+  closely.
 
 ## A ping when the assistant needs you
 

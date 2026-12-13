@@ -75,7 +75,7 @@ Fill-in-the-blank notes. The angle brackets are blanks, not examples.
 - [A plan](https://symphonyfromchaos.com/templates/PLAN.example.md)
 - [Where we left off](https://symphonyfromchaos.com/templates/HANDOFF.example.md)
 - [Someday list](https://symphonyfromchaos.com/templates/IDEAS.example.md)
-- [Rules file for a repo](https://symphonyfromchaos.com/templates/CLAUDE.example.md)
+- [Rules file for a repo](https://symphonyfromchaos.com/templates/AGENTS.example.md)
 - [A subject repo's README](https://symphonyfromchaos.com/templates/SUBJECT-README.example.md)
 - [A repo rules file, for coding agents](https://symphonyfromchaos.com/technical/templates/AGENTS.example.md)
 - [A plan, for coding agents](https://symphonyfromchaos.com/technical/templates/PLAN.example.md)
