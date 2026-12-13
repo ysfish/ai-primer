@@ -23,6 +23,7 @@ Each project gets its own top-level folder with its own `README.md`:
 ```
 <subject>/
 ├── README.md
+├── AGENTS.md
 ├── CLAUDE.md
 └── <project>/
     ├── README.md
@@ -31,7 +32,8 @@ Each project gets its own top-level folder with its own `README.md`:
 ```
 
 - `README.md`: this index.
-- `CLAUDE.md`: working rules for this repo.
+- `AGENTS.md`: working rules for this repo, for any AI assistant.
+- `CLAUDE.md`: one line, `@AGENTS.md`, so Claude Code reads the same rules.
 - `<project>/README.md`: what it does, how to use it, how to test it.
 - `<project>/config.example.*`: placeholder config; the real one is git-ignored.
 
