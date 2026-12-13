@@ -23,7 +23,8 @@ a time.
   settings. Leave this README out.
 - **With a coding agent:** copy `AGENTS.md` and `WALKTHROUGH.md` into an empty folder,
   open the agent there, and say "set me up". Claude Code reads `CLAUDE.md` instead, so
-  save a copy of `AGENTS.md` under that name too.
+  add a `CLAUDE.md` holding one line, `@AGENTS.md`, which loads it. (A full copy under
+  that name works too; then keep the two the same.)
 
 ## Changing it
 

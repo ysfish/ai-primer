@@ -209,7 +209,7 @@ notes/
 
 **Connecting you to GitHub** (optional). Many AI apps can connect to GitHub. Some can only read files; some can save changes too. Tell them to look for GitHub in the app's connectors, integrations or settings. When GitHub asks which repos the app may use, they choose only the `notes` repo. They approve this themselves.
 
-**The rules file.** Add a short rules file at the top of the repo, saved as `AGENTS.md` and, for Claude, also as `CLAUDE.md`. Show it, adjust it, then save it:
+**The rules file.** Add a short rules file at the top of the repo, saved as `AGENTS.md` and, for Claude, also as `CLAUDE.md`. Tell them to keep the two the same: when one changes, change the other. If they only use Claude Code, `CLAUDE.md` can instead be one line, `@AGENTS.md`, which loads the other file. Show it, adjust it, then save it:
 
 ```text
 Rules for this repo
@@ -254,7 +254,7 @@ Before any command that changes something, show it, say what it does, and wait f
 
 The five notes from Step 6 become these files: "How I like to work" is `CLAUDE.md` (step 3 below), "What's in here" is `README.md`, the someday list is `IDEAS.md`, "What we decided" is `DECISIONS.md`, and each where-we-left-off note goes in `handoffs/`. Their about-me note goes in the `notes` repo as `ABOUT-ME.md`, and in their app's personal instructions.
 
-**3. The rules file.** Write `CLAUDE.md` (and `AGENTS.md` with the same text, for other assistants) from their "How I like to work" note, plus these, adjusted to what they want:
+**3. The rules file.** Write `CLAUDE.md` (and `AGENTS.md` with the same text, for other assistants) from their "How I like to work" note, plus these, adjusted to what they want. Keep the two files the same; if they only use Claude Code, `CLAUDE.md` can be the single line `@AGENTS.md` instead:
 
 - Notes and documents go straight to `main`. Scripts and settings go on a branch, with a pull request, for them to look over. "Merge it" means merge without asking again.
 - Every script that changes anything has a `--dry-run` mode, and they run the first real test themselves.
