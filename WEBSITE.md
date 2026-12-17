@@ -253,7 +253,8 @@ A few files welcome robots and AI assistants:
 
 - **`robots.txt`** tells crawlers they're all welcome, AI ones included, and points to
   the list of pages. Lines starting with `#` are ignored by robots, so it opens with a
-  short tour for any person who looks.
+  short tour for any person who looks. It asks the big search engines (Google and Bing)
+  to skip the plain-text copies below, so they list each web page and not its copy.
 - **`llms.txt`** is a map of the guide written for AI assistants: a summary, then a
   link to every page with a line about it. It's a proposed convention, not a standard,
   and mostly read by coding tools. The build stops if a page in the menu is missing
@@ -294,3 +295,5 @@ month.
 | A page is missing from the menu | Add it under `nav:` in `mkdocs.yml`. |
 | Something written in angle brackets is missing on the site | Put it in backticks, like `<this>`. |
 | The site looks right but the old version still shows | Your browser kept a copy. Reload the page, or open it in a private window. |
+| Google Search Console says pages are "Not found (404)" | A page was renamed or moved, and its old address has nothing there now. Leave a redirect at the old address: copy `SET-ME-UP-TECHNICAL/index.html` into a folder named for the old page and change the address in it. |
+| Google Search Console says "Duplicate, Google chose different canonical than user" | Google found two addresses with the same words, often a page and its `.md` copy, and listed the other one. `robots.txt` asks Google to skip the copies; check that it still does. |

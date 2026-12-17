@@ -25,6 +25,10 @@ every change made here.
   `llms.txt` (the map for AI assistants; the build stops if a menu page is missing).
   Pages don't carry their own Back/Next links: the website's menu and its Previous/Next
   footer do that job.
+- When a page is renamed or moved, leave a redirect at its old address, so old links and
+  search engines still find it: a folder named for the old page with a small
+  `index.html` in it, like `SET-ME-UP-TECHNICAL/index.html` (copy it and change the
+  address). Without one, the old address is a "page not found" for search engines.
 - This repo is public, so it holds no working notes: no handoffs, plans, someday lists
   or research. Those live in the owner's private `symphonyfromchaos` repo, the
   project's home: handoffs in its `handoffs/` folder, ideas in its `IDEAS.md`, and the
