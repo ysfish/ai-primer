@@ -30,4 +30,14 @@
 User-agent: *
 Allow: /
 
+# Search engines: please list the web pages, not their plain-text copies. Each page's
+# .md copy has the same words as the page, so search engines can pick the copy to list
+# in its place. AI assistants and every other crawler still read the copies, under the
+# lines above. (A crawler named here follows only its own lines, so it's allowed the
+# rest of the site again.)
+User-agent: Googlebot
+User-agent: Bingbot
+Allow: /
+Disallow: /*.md$
+
 Sitemap: https://symphonyfromchaos.com/sitemap.xml
