@@ -92,6 +92,36 @@ python3 -m unittest discover -s tools
 - The scripts on these pages are for readers to copy, and follow the Scripts rules below
   like any other script.
 
+## Steps for the owner
+
+The owner's rule (2026-12-15, extended 2026-12-18): every procedure written for the
+owner, in chat or in a doc, lists **every** step. Assume he is new to the tools involved.
+
+**Every project's procedures go in a walkthrough**: a `<project>-walkthrough.md` in the
+project's folder (or the repo's root, if the repo is one project). The model to copy is
+`adsb/adsb-walkthrough.md` in the tech repo; he confirmed that style is what he wants.
+
+- An opening list of the machines, devices and addresses it uses.
+- Numbered steps, each headed with where it happens (for example
+  "Step 4: move the radio (Chrome, the Pi, the dongle, the host)"), split into lettered
+  parts where a step has phases.
+- Name a step as **step.item**: `11.22` is step 11, item 22. Number the items straight
+  through a whole step (parts only group them, and don't restart the count), in chat,
+  handoffs and docs alike.
+- Every item says which machine and which app or window (the Mac's Terminal, an SSH
+  session, a page in Chrome), how to get there from the item before, exactly what to
+  type or click (one command or click per item), and what he should see when it worked.
+- Don't add "and press Return" after a command: "type `cd ~/x`" and "answer `y`" are
+  enough.
+- Branches are explicit ("`does not exist` means … go to 3.9"). Never hand-wave ("update
+  the proxy"): spell out how, or say plainly that a step isn't needed yet and when it
+  will be.
+- Waits and quiet periods say how long ("20 to 40 minutes, mostly quiet").
+- Say what to do when something goes wrong: what to paste or report, and where to stop.
+- A rollback section wherever a change can be undone, and a check that it worked.
+- When a run shows a step was wrong or missing, fix the walkthrough straight away, not
+  just the chat.
+
 ## Scripts
 
 - Every script that changes anything has a dry-run mode (`--dry-run`) that prints what it
