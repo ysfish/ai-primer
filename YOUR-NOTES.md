@@ -74,14 +74,14 @@ these:
   notes are the copy you control. Find out what the app keeps, and where to see it.
 - **Linked apps widen the door.** Connecting your email, calendar or files lets the
   assistant read far more than you'd ever paste in. Connect only what you need
-  ([habit 9](HABITS.md#9-keep-your-toolbox-small)).
+  ([keep your toolbox small](GETTING-BETTER.md#keep-your-toolbox-small)).
 - **Where your notes are stored matters too.** A notes app or online storage has its own
   privacy terms. Read them at least once, and look again when they change.
 - **Public by mistake is still public.** A shared folder or a GitHub repository (a
   folder of files kept on GitHub) set to public can be copied like anything else on the
   web. Check who can see it before you put anything personal in it.
 - **Some things never go in a note:** passwords, ID numbers, card and bank numbers, and
-  other people's private details ([habit 10](HABITS.md#10-keep-private-things-private)).
+  other people's private details ([keep private things private](HABITS.md#10-keep-private-things-private)).
 
 ## Habits that keep you on the right side
 

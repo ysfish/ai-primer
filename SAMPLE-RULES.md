@@ -5,7 +5,7 @@
 Someone else wrote them; you make them yours. Ten complete rules notes for different kinds
 of people. Find the one closest to you,
 paste it into your AI app's standing instructions (in Claude, a Project's instructions),
-and change whatever doesn't fit. [Habit 2](HABITS.md#2-write-your-rules-down-once)
+and change whatever doesn't fit. [Write your rules down once](HABITS.md#2-write-your-rules-down-once)
 explains why this helps, and
 [templates/INSTRUCTIONS.example.md](templates/INSTRUCTIONS.example.md) is a blank
 version to fill in from scratch.

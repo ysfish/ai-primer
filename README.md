@@ -1,5 +1,5 @@
 # Symphony From Chaos
-<!-- contents: Plain-English guide for anyone on how to work well with any AI assistant: the assistant's own "help me help you" starter kit, ten habits, two dozen everyday examples, sample rules notes, a cheat sheet and FAQ; no-terminal setups for notes on your phone (Obsidian) and GitHub in a browser; an optional technical setup with Git and scripts; and a technical edition for engineers working with coding agents -->
+<!-- contents: Plain-English guide for anyone on how to work well with any AI assistant: the assistant's own "help me help you" starter kit, the habits, two dozen everyday examples, sample rules notes, a cheat sheet and FAQ; no-terminal setups for notes on your phone (Obsidian) and GitHub in a browser; an optional technical setup with Git and scripts; and a technical edition for engineers working with coding agents -->
 
 *Turn notes into harmony.* A friendly guide to getting better help from AI apps like
 ChatGPT, Claude and Gemini.
@@ -15,7 +15,7 @@ people ask.
 
 ## Three small steps { #try-it-in-ten-minutes }
 
-### 1. Write one note (ten minutes)
+### 1. Tell it who you are: one note, ten minutes
 
 Copy this and send it to your AI app. It asks you a few questions and writes a short note
 about you.
@@ -49,9 +49,9 @@ one, for free.
 **Driving, or hands full?** You can do this by talking instead of typing.
 [Here's how, and how to stay safe at the wheel](FAQ.md#can-i-talk-to-it-or-use-it-hands-free).
 
-### 2. Before you close the chat: one sentence
+### 2. Leave a note when you stop: one sentence
 
-Send this as your last message:
+Before you close the chat, send this as your last message:
 
 > Write me a short "where we left off" note: what we were doing, where it stands, and one
 > next step. Keep it under ten lines.
@@ -59,13 +59,14 @@ Send this as your last message:
 Save it next to your first note. Next time, paste both in, and you pick up where you
 stopped.
 
-### 3. When it gets something wrong: one line
+### 3. Fix the note, not the chat: one line
 
-Don't just correct it in the chat. Add a line to your note: "Keep answers short." "I'm
+When it gets something wrong, don't just correct it in the chat. Add a line to your note: "Keep answers short." "I'm
 vegetarian." "Nothing over $50." It won't make that mistake again, in any app.
 
 That's [the Symphonic Method](METHOD.md): a note about you, a note about where you left
-off, and one line added whenever it slips.
+off, and one line added whenever it slips. One rule sits over all three: you stay in
+charge. Anything sent, bought or posted waits for your yes.
 
 ## More, when you want it
 

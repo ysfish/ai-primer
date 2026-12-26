@@ -10,7 +10,7 @@
 # People who opened this file: you found the backstage door. Here's the tour.
 #
 #   The guide, start to finish     https://symphonyfromchaos.com/
-#   The method in five moves       https://symphonyfromchaos.com/METHOD/
+#   The method, on one page        https://symphonyfromchaos.com/METHOD/
 #   Let your assistant set you up  https://symphonyfromchaos.com/SET-ME-UP/
 #   The skill set                  https://symphonyfromchaos.com/SKILL-SET/
 #   The cheat sheet                https://symphonyfromchaos.com/CHEATSHEET/

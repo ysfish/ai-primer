@@ -6,9 +6,9 @@ are in <a href="https://github.com/ysfish/ai-primer/tree/main/skills">the skills
 folder</a>, and the set-me-up skill is in
 <a href="https://github.com/ysfish/ai-primer/tree/main/setup">the setup folder</a>.</p>
 
-The method has five moves: write the chart, rehearse in small steps, sound check before
-it's real, you call the take, and leave a note for the next session. This page turns
-them into five **skills**: short sets of instructions your assistant follows when a job
+The method is three steps and one rule: tell it who you are, leave a note when you stop,
+fix the note and not the chat, and you stay in charge. This page turns it into five
+**skills**: short sets of instructions your assistant follows when a job
 comes up. You say "sound check", and it checks. You say "let's stop here", and it leaves
 the note.
 
@@ -90,7 +90,7 @@ Using a coding agent, or building the skill by hand?
 
 Each subject in your life gets its own home, so nothing from one bleeds into another.
 Say "new subject" and what it is, answer a few questions one at a time, and it writes
-the five notes from [habit 1](HABITS.md#1-give-each-subject-its-own-home): how you like
+its notes, as in [give each subject its own home](GETTING-BETTER.md#give-each-subject-its-own-home): how you like
 to work, what's in here, what we decided, a someday list, and where we left off.
 
 <a class="md-button" href="assets/downloads/skills/new-subject.zip" download>Download new-subject (zip)</a>
@@ -108,7 +108,8 @@ to work, what's in here, what we decided, a someday list, and where we left off.
 The habit that makes the rest work. When you stop, it writes a short note: what you
 were doing, where it stands, and one small next step. Next time, it finds the latest
 open note and picks up from there. It's
-[habit 6](HABITS.md#6-leave-yourself-a-where-we-left-off-note), done for you.
+[leaving a "where we left off" note](HABITS.md#6-leave-yourself-a-where-we-left-off-note),
+done for you.
 
 <a class="md-button" href="assets/downloads/skills/handoff.zip" download>Download handoff (zip)</a>
 
@@ -125,7 +126,7 @@ open note and picks up from there. It's
 Before anything goes out, you hear it first. It checks every date, number and name
 against the original, flags what might have changed, lists what a change would do and
 how to undo it, and tells you what it's least sure about. Then you decide. It's
-[habit 5](HABITS.md#5-try-it-before-its-real) and
+[try it before it's real](HABITS.md#5-try-it-before-its-real) and
 [checking its work](GETTING-BETTER.md#checking-its-work), in one.
 
 <a class="md-button" href="assets/downloads/skills/sound-check.zip" download>Download sound-check (zip)</a>
@@ -143,7 +144,7 @@ how to undo it, and tells you what it's least sure about. Then you decide. It's
 Notes work best short and current. It reads a subject's notes and makes a numbered list:
 keep, note, let go or ask, for duplicates, stale facts, old handoffs and lessons that
 should be rules. You pick which ones to do, and only those get done. It's
-[habit 8](HABITS.md#8-sort-out-the-old-stuff) for your notes themselves, and it knows
+[sort out the old stuff](GETTING-BETTER.md#sort-out-the-old-stuff) for your notes themselves, and it knows
 what "retire it" means.
 
 <a class="md-button" href="assets/downloads/skills/tidy-notes.zip" download>Download tidy-notes (zip)</a>

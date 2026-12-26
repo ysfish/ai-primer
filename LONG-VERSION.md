@@ -67,13 +67,13 @@ The assistant learns who you are and what you want.
 
 <dl class="sfc-meta">
   <dt>Notes</dt><dd>About me, How I like to work</dd>
-  <dt>Habits</dt><dd>1 to 3</dd>
+  <dt>Habits</dt><dd>Write your rules down once</dd>
 </dl>
 
 - [Getting your first AI app](FIRST-APP.md), if you don't have one yet
 - [Help me help you](HELP-ME-HELP-YOU.md)
 - [The skill set](SKILL-SET.md), five skills for your assistant
-- [The ten habits](HABITS.md)
+- [The habits](HABITS.md)
 - [Rules notes to borrow](SAMPLE-RULES.md)
 
 </div>
@@ -87,7 +87,7 @@ The notes and habits that carry the work from one session to the next.
 
 <dl class="sfc-meta">
   <dt>Notes</dt><dd>What's in here, What we decided, Where we left off</dd>
-  <dt>Habits</dt><dd>4 to 8</dd>
+  <dt>Habits</dt><dd>Leave a note, small steps, try it first</dd>
 </dl>
 
 - [Everyday examples](EXAMPLES.md), one prompt each
@@ -106,8 +106,8 @@ The notes and habits that carry the work from one session to the next.
 Directing the work, checking it, and handing over more as trust grows.
 
 <dl class="sfc-meta">
-  <dt>Notes</dt><dd>All five, used well</dd>
-  <dt>Habits</dt><dd>9 and 10</dd>
+  <dt>Notes</dt><dd>All of them, used well</dd>
+  <dt>Habits</dt><dd>You stay in charge, private things stay private</dd>
 </dl>
 
 - [Getting better at it](GETTING-BETTER.md)
@@ -155,27 +155,27 @@ part.
 
 ## At a glance
 
-The ten habits, a first month, and the things to copy, for when you'd rather skim.
+The habits, a first month, and the things to copy, for when you'd rather skim.
 
 <div class="sfc-cards sfc-cards--2" markdown>
 
 <div class="sfc-card" markdown>
 
-<span class="sfc-kicker">The ten habits</span>
-<span class="sfc-big">Ten habits</span>
+<span class="sfc-kicker">The Rudiments</span>
+<span class="sfc-big">The habits</span>
 
-1. [Give each subject its own home](HABITS.md#1-give-each-subject-its-own-home)
-2. [Write your rules down once](HABITS.md#2-write-your-rules-down-once)
-3. [Agree on what it can do without asking](HABITS.md#3-could-you-please-not)
-4. [Turn big jobs into small steps](HABITS.md#4-turn-big-jobs-into-small-steps)
-5. [Try it before it's real](HABITS.md#5-try-it-before-its-real)
-6. [Leave a "where we left off" note](HABITS.md#6-leave-yourself-a-where-we-left-off-note)
-7. [Keep a someday list](HABITS.md#7-keep-a-someday-list)
-8. [Sort out the old stuff](HABITS.md#8-sort-out-the-old-stuff)
-9. [Keep your toolbox small](HABITS.md#9-keep-your-toolbox-small)
-10. [Keep private things private](HABITS.md#10-keep-private-things-private)
+- [Write your rules down once](HABITS.md#2-write-your-rules-down-once)
+- [Leave a "where we left off" note](HABITS.md#6-leave-yourself-a-where-we-left-off-note)
+- [Fix the note, not the chat](HABITS.md#fix-the-note-not-the-chat)
+- [Agree on what it can do without asking](HABITS.md#3-could-you-please-not)
+- [Try it before it's real](HABITS.md#5-try-it-before-its-real)
+- [Keep private things private](HABITS.md#10-keep-private-things-private)
+- [Turn big jobs into small steps](HABITS.md#4-turn-big-jobs-into-small-steps)
 
-Start with the first three. Add the rest as they come up.
+More, when your notes grow: [a home for each subject](GETTING-BETTER.md#give-each-subject-its-own-home),
+[a someday list](GETTING-BETTER.md#keep-a-someday-list),
+[sorting out the old stuff](GETTING-BETTER.md#sort-out-the-old-stuff) and
+[a small toolbox](GETTING-BETTER.md#keep-your-toolbox-small).
 
 </div>
 
