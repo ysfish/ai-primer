@@ -100,31 +100,13 @@ python3 -m unittest discover -s tools
 
 ## Steps for the owner
 
-The owner's rule (2026-12-15, extended 2026-12-18): every procedure written for the
-owner, in chat or in a doc, lists **every** step. Assume he is new to the tools involved.
-
-**Every project's procedures go in a walkthrough**: a `<project>-walkthrough.md` in the
-project's folder (or the repo's root, if the repo is one project). The model to copy is
-`adsb/adsb-walkthrough.md` in the tech repo; he confirmed that style is what he wants.
-
-- An opening list of the machines, devices and addresses it uses.
-- Numbered steps, each headed with where it happens (for example
-  "Step 4: move the radio (Chrome, the Pi, the dongle, the host)"), split into lettered
-  parts where a step has phases.
-- Name a step as **step.item**: `11.22` is step 11, item 22. Number the items straight
-  through a whole step (parts only group them, and don't restart the count), in chat,
-  handoffs and docs alike.
-- Every item says which machine and which app or window (the Mac's Terminal, an SSH
-  session, a page in Chrome), how to get there from the item before, exactly what to
-  type or click (one command or click per item), and what he should see when it worked.
-- Don't add "and press Return" after a command: "type `cd ~/x`" and "answer `y`" are
-  enough.
-- Branches are explicit ("`does not exist` means … go to 3.9"). Never hand-wave ("update
-  the proxy"): spell out how, or say plainly that a step isn't needed yet and when it
-  will be.
-- Waits and quiet periods say how long ("20 to 40 minutes, mostly quiet").
-- Say what to do when something goes wrong: what to paste or report, and where to stop.
-- A rollback section wherever a change can be undone, and a check that it worked.
+- Every procedure written for the owner, in chat or in a doc, lists **every** step: which
+  machine, which app or window, exactly what to type or click, and what he should see.
+  Assume he is new to the tools involved.
+- Each project's procedures go in a `<project>-walkthrough.md`. Before writing or changing
+  one, or giving him steps in chat, read the `walkthrough` skill and follow it
+  (`skills/walkthrough/SKILL.md` in the `library` repo).
+- Name a step as **step.item** everywhere: `11.22` is step 11, item 22.
 - When a run shows a step was wrong or missing, fix the walkthrough straight away, not
   just the chat.
 
@@ -134,6 +116,9 @@ project's folder (or the repo's root, if the repo is one project). The model to 
   would do and changes nothing.
 - The owner runs the first test of any new or changed script himself. Hand the script
   over with its dry-run command; do not run it against real systems first.
+- If the owner tells you to run one yourself: do the dry run first and read it, take a
+  snapshot of any Proxmox guest it changes, and stop at the first unexpected error instead
+  of improvising a fix. Afterwards, say what ran, where, and what it changed.
 
 ## Secrets and site-specific values
 
@@ -159,6 +144,8 @@ project's folder (or the repo's root, if the repo is one project). The model to 
 - Before handing a branch over for review, merge the latest `main` into it and resolve
   any conflicts, so it merges cleanly. Open a pull request for it, so GitHub shows new
   conflicts as soon as they appear and deletes the branch when it's merged.
+- Ask before deleting a repo, an unmerged branch, a tag, a release, data, configuration or
+  a backup, and before changing a repo's settings, visibility, collaborators or secrets.
 - Never force-push and never rewrite history on `main`.
 - Commit messages say what changed and why, in plain words. They don't include links
   to AI chat sessions, which nobody else can open.
