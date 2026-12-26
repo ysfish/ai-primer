@@ -1,69 +1,60 @@
-# The holiday special
+# The New Year special: Santa's day off
 
-*Santa's newest helper.*
+*Even Santa writes a "next year" note.*
 
-It's the merriest time of the year, and at the North Pole it's also the busiest. Behind the
-workshop doors, the elves are wrapping as fast as they can, the reindeer are getting
-restless, and Santa's to-do list has grown longer than his beard. Toys to finish. A sleigh
-to fix. Every rooftop in the world, in one night. And somewhere under all of it, a stack of
-thank-you notes for the cookies.
+It's December 26. The sleigh is parked and the reindeer are asleep. Santa has one job left
+before his nap: a short note for next year, written while he still remembers.
 
-Then, one snowy evening in early December, Santa found [the Symphonic Method](METHOD.md).
-Instead of keeping everything in his head, he wrote a few short notes for his assistant:
-who he is, how he likes to work, what he's decided and where he left off. Now, every time
-he asks for help, it already knows the story. The list stops feeling endless, and the
-night of December 24 doesn't seem so daunting after all.
+## Santa's "next year" note
 
-Your holidays are probably a little like his: gifts, cards, cooking, travel and visitors,
-all in the same few weeks. It's the busiest stretch of the year, and the best time to try
-one note.
+- Carrots worked. Keep them. No apples.
+- Rudolph led through the fog. Check the forecast by December 1 next time.
+- The new runners held up. Order a spare set in the summer.
+- Too many cookies in one time zone. Pace yourself.
+- First step next year: read this note.
 
-## How Santa does it
+Naughty or nice still stays out. Some lists aren't for the assistant, and even Santa
+follows [the three lines that never move](OVERTURE.md#three-lines-that-never-move).
 
-Here are Santa's notes. He pastes them in whenever he asks his assistant for help.
+Five lines, and next December starts ahead instead of from zero.
 
-**About me.** I'm Santa. I live at the North Pole with Mrs. Claus, the reindeer and a
-workshop full of elves. One delivery night a year, December 24. Keep your answers short;
-it's a busy month.
+## Your turn: two notes, ten minutes each
 
-**How I like to work.** You can keep the lists, draft the schedule and write thank-you
-notes for the cookies. Ask me first before you order anything or change the route.
+### 1. Your "next year" note
 
-**What we decided.** December 3: Rudolph leads again, because fog is forecast.
-December 5: carrots for the reindeer, not apples, because apples slowed them down last
-year.
+Do it this week, while it's fresh. Copy this and send it to your AI app:
 
-**Where we left off.** Toys: almost all wrapped. Sleigh: new runners on, not tested yet.
-Next step: a test flight on December 20.
+> Help me write a short "next year" note about the holidays that just ended. Ask me one
+> question at a time about gifts, money, food, travel and visitors: what worked, what
+> didn't, and what I'd change. Then give me a note of ten lines or fewer to save and read
+> next November. Use first names only.
 
-**And one list that never goes in:** naughty or nice. That's other people's private
-business, so it stays with Santa. Even Santa follows
-[the three lines that never move](OVERTURE.md#three-lines-that-never-move).
+Save the note it writes in the notes app on your phone or tablet, and set a reminder for
+November 1 to read it.
 
-Four short notes, and the season runs itself. Well, almost.
+### 2. One resolution, one small step
 
-## Your turn
+Put your own goal in place of the words in angle brackets, then send it:
 
-Start with one note for your own holidays. Copy this and send it to your AI app:
+> I have one goal for the new year: `<your goal>`. Ask me one question at a time about why
+> it matters, what stopped me before, and how much time I really have. Then give me a
+> short note with the goal in one line, one step small enough to do this week, and how
+> I'll know it's done. No full plan, please.
 
-> Help me plan my holidays. Ask me one question at a time: who I'm buying for and my
-> budget for each, who's hosting what and when, any travel, and what I'd do differently
-> from last year. Then write it all up as one short note I can save and paste back in
-> next time, with a gift list, a running total, and one small next step for this week.
+Save that note too. Each Sunday, paste it back in with a line about your week, and ask
+for an updated note and one step for next week.
 
-Save the note it writes in the notes app on your phone or tablet. Each time you come
-back, paste it in first and say where you've got to. When the season's over, ask for a
-short "next year" note: what worked and what didn't. Next December, you start ahead.
+Small step, note, repeat. That's most of [the Symphonic Method](METHOD.md).
 
-**Watch out for:** prices and stock change quickly this time of year. Check the store's
-own website before you buy.
+**Watch out for:** if your goal is about health or money, treat the AI as a helper, and
+check the important parts with a professional.
 
-Want more, with rules and a plan in small steps? See
-[the holiday season](EXAMPLES-FULL.md#18-the-holiday-season) in the everyday examples.
+*Missed December? Here's [the holiday special](HOLIDAY-SPECIAL.md), with Santa's notes
+from the busy season.*
 
 ## New here?
 
 This page is part of **Symphony From Chaos**, a free, plain-English guide to working with
-any AI assistant, for everyone, technical or not. Santa's notes are one small taste of it.
+any AI assistant, for everyone, technical or not. Santa's note is one small taste of it.
 
 [Start at the home page](README.md){ .md-button .md-button--primary }
