@@ -10,7 +10,7 @@ If a person asks you to set them up with these notes, the walkthrough is written
 
 ## Start here
 
-- [Home](https://symphonyfromchaos.com/README.md): what the guide is, a ten-minute first note, and three ways in
+- [Home](https://symphonyfromchaos.com/README.md): what the guide is, and three small steps: an about-me note, a where-we-left-off note, and one line added to a note whenever the assistant slips
 - [The long version](https://symphonyfromchaos.com/LONG-VERSION.md): how the guide started, every page in reading order, and the method at a glance
 - [The Symphonic Method](https://symphonyfromchaos.com/METHOD.md): the five moves, and the website built with them in public
 - [Getting your first AI app](https://symphonyfromchaos.com/FIRST-APP.md): for people with no AI app yet: picking one, signing up free, privacy settings, and age limits

@@ -13,7 +13,9 @@ the whole idea, and it's an easy method: [the Symphonic Method](METHOD.md).
 [is it safe?](FAQ.md#is-it-safe-is-what-i-type-private) answers the first question most
 people ask.
 
-## Try it in ten minutes
+## Three small steps { #try-it-in-ten-minutes }
+
+### 1. Write one note (ten minutes)
 
 Copy this and send it to your AI app. It asks you a few questions and writes a short note
 about you.
@@ -29,10 +31,17 @@ about you.
 **New to copy and paste?** On a phone, press and hold in the message box, then tap
 Paste. On a computer, click in the message box and press Ctrl+V (Cmd+V on a Mac).
 
-Save the note it writes in the notes app on your phone or tablet. Next time you ask for
-help, paste the note in first. That stops you explaining your family, your budget and
-your week all over again. That one note is the whole trick. Everything else here is
-optional.
+Save the note it writes in the notes app on your phone or tablet.
+
+**Now use it.** Open a new chat, paste your note in, and ask for something real:
+
+- "Here's my note. Help me plan dinners for this week."
+- "Here's my note. This letter came and I don't understand it. What does it want, and by
+  when?" Then paste in the letter, leaving out any account numbers.
+- "Here's my note. Help me start `<something on your mind>` with one step I can do
+  tonight."
+
+Notice what it didn't have to ask you.
 
 **Don't have an AI app yet?** [Getting your first AI app](FIRST-APP.md) helps you pick
 one, for free.
@@ -40,14 +49,31 @@ one, for free.
 **Driving, or hands full?** You can do this by talking instead of typing.
 [Here's how, and how to stay safe at the wheel](FAQ.md#can-i-talk-to-it-or-use-it-hands-free).
 
-## Three ways in
+### 2. Before you close the chat: one sentence
 
-- **[Start here](SET-ME-UP.md):** copy one thing into your AI app, and it sets you up, one
-  small step at a time. Stop whenever you like, and pick up later.
-- **[The cheat sheet](CHEATSHEET.md):** the whole method on two pages, to print, save or
+Send this as your last message:
+
+> Write me a short "where we left off" note: what we were doing, where it stands, and one
+> next step. Keep it under ten lines.
+
+Save it next to your first note. Next time, paste both in, and you pick up where you
+stopped.
+
+### 3. When it gets something wrong: one line
+
+Don't just correct it in the chat. Add a line to your note: "Keep answers short." "I'm
+vegetarian." "Nothing over $50." It won't make that mistake again, in any app.
+
+That's [the Symphonic Method](METHOD.md): a note about you, a note about where you left
+off, and one line added whenever it slips.
+
+## More, when you want it
+
+- **[Let your assistant set you up](SET-ME-UP.md):** it walks you through all of this and
+  more, one question at a time. Stop whenever you like, and pick up later.
+- **[The cheat sheet](CHEATSHEET.md):** the method on two pages, to print, save or
   screenshot.
-- **[The long version](LONG-VERSION.md):** every page, the habits, two dozen everyday
-  examples, and how this all started. All of it optional.
+- **[The long version](LONG-VERSION.md):** everything else. All of it optional.
 
 > **Santa's day off.** Even Santa writes a "next year" note. Write yours, then turn one
 > resolution into one small step: [the New Year special](SEASONAL.md).
