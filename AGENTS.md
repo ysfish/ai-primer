@@ -21,9 +21,9 @@ every change made here.
   slips), so nobody has to click to get started. The menu shows Home, the cheat sheet,
   Questions and the seasonal page (`SEASONAL.md`, now "New Year special"). Everything
   else sits under **More**: Set me up (`SET-ME-UP.md`, the guided version), Getting your
-  first AI app, **The long version** (`LONG-VERSION.md`) and Backstage. When the season changes, the old special moves to its own page
-  behind the door, like `HOLIDAY-SPECIAL.md`, and `SEASONAL.md` gets the new one, so its
-  address never changes. Keep the home page short; new material goes behind the door
+  first AI app, **The long version** (`LONG-VERSION.md`) and Backstage. When the season
+  changes, the old special moves to its own page behind the door, like
+  `HOLIDAY-SPECIAL.md`, and `SEASONAL.md` gets the new one, so its address never changes. Keep the home page short; new material goes behind the door
   unless a beginner needs it on day one.
 - The reading order is `nav:` and the cards on `LONG-VERSION.md`. When a page
   is added, moved or removed, update both in the same change, and its line in
