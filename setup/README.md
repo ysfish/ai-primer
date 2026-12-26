@@ -1,8 +1,9 @@
 # Set me up
 
-A walkthrough any AI assistant can follow to set someone up with the primer's notes,
-at their own technical level. They say "set me up", and it does the rest, one step at
-a time.
+A walkthrough any AI assistant can follow to take someone through the Symphonic Method.
+Part one is the three steps, in about twenty minutes. Part two, only for people who want
+more, sets up a home for one subject. They say "set me up", and it does the rest, one
+step at a time.
 
 | File | What it is |
 |------|------------|

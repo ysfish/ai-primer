@@ -1,7 +1,7 @@
 ---
 name: new-subject
 description: >-
-  Give a new subject its own home (a project, a trip, a hobby, a job hunt, helping someone with appointments) with the five notes the Symphonic Method uses: how I like to work, what's in here, what we decided, a someday list and where we left off. Use when the person says "new subject", "start a home for", or brings up something they'll want help with over the coming weeks. Part of the Symphonic Method skill set from Symphony From Chaos.
+  Give a new subject its own home (a project, a trip, a hobby, a job hunt, helping someone with appointments) with the notes the Symphonic Method uses for a subject: how I like to work, what's in here, what we decided, a someday list and where we left off. Use when the person says "new subject", "start a home for", or brings up something they'll want help with over the coming weeks. Part of the Symphonic Method skill set from Symphony From Chaos.
 ---
 
 # New subject
@@ -21,7 +21,7 @@ Each subject in the person's life gets its own home, with its own short notes, s
 1. Ask what the subject is, in a line. Something with a few moving parts works best. If they name more than one, take one now and offer to put the rest on a someday list.
 2. Ask where their notes live, if you don't know: a notes app, an AI app's projects, a folder, or a Git repo. The new home goes in the same place as their other subjects.
 3. Ask a few questions about the subject, one at a time: what it's for, who's involved (first names and how they're connected), any limits on money or time, what the assistant may do without asking, what it must ask about first, and anything it must never do.
-4. Write the five notes below, one at a time. Show each, fix what they want fixed, and save it the way their notes are kept.
+4. Write the notes below, one at a time. Show each, fix what they want fixed, and save it the way their notes are kept.
 5. Put the rules where the assistant reads them: if their app has projects (or something like them), the "How I like to work" note goes in this subject's instructions. Otherwise, it goes at the top of the first message of each conversation about this subject.
 6. If their about-me note has a "Right now" line, offer to add the new subject to it.
 7. End with one line on how to start a conversation about this subject next time, such as: "Here are my notes for <subject>. Read them, then let's carry on."

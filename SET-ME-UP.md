@@ -37,18 +37,18 @@ That's all. From there, it asks the questions and you answer them.
 
 ## What happens next
 
-It asks a few plain questions to see where you're starting from. Then it helps you
-make:
+First come the three steps, in about twenty minutes:
 
-- a short note about you,
-- notes for one subject in your life,
-- a few rules for how you like to work,
+- it writes a short note about you, one question at a time,
+- it does one real task with you, so you can see the difference,
+- it shows you how to pick up where you left off next time,
+- and it adds one line to your note, so a fix sticks.
 
-and helps you pick where to keep them. A notes app on your phone or tablet is all most
-people need. Then it does one real task with you, so you can see the difference, and
-shows you how to pick up where you left off next time.
+Then it asks whether you'd like to go further. If you do, it sets up notes for one
+subject in your life, with a few rules for how you like to work, and helps you pick
+where to keep them. A notes app on your phone or tablet is all most people need.
 
-You can do it all in one sitting or a bit at a time, and stop whenever you like. It
+You can stop after the first part, do it all in one sitting, or take it a bit at a time. It
 asks before it makes or changes anything, and it never asks for a password. Making
 accounts and typing passwords always stay with you.
 
