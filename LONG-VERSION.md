@@ -3,7 +3,7 @@
 *Everything else, for when you want it. None of it is required.*
 
 The [cheat sheet](CHEATSHEET.md) has the whole method on two pages, and
-[Start here](SET-ME-UP.md) sets you up. This is the rest: how it started, every page in
+[Set me up](SET-ME-UP.md) walks you through it. This is the rest: how it started, every page in
 reading order, and the method at a glance.
 
 ## How this started

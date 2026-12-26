@@ -31,8 +31,8 @@
       Pages in technical/ get the technical edition's card, and the Method page gets the
       Symphonic Method's (symphonicmethod.com and thesymphonicmethod.com redirect
       there, so links to those show it too). The seasonal page (SEASONAL.md) gets this
-      season's card when there is one: right now the New Year special has no card of its
-      own, so it uses the main one. The past holiday special keeps its card. The images
+      season's card: right now, the New Year special's. The past holiday special keeps its
+      own card. The images
       are made from the brand's cover art; their address has to be the full one, so it's
       built from site_url in mkdocs.yml. -#}
   {%- set technical = page and page.url and page.url[:10] == "technical/" %}
@@ -42,6 +42,9 @@
   {%- if technical %}
     {%- set card = "social-card-technical.png" %}
     {%- set card_alt = "Symphony From Chaos, technical edition" %}
+  {%- elif seasonal %}
+    {%- set card = "social-card-newyear.png" %}
+    {%- set card_alt = "The New Year special: Santa's day off. Fireworks made of notes over a staff that ends on one brass note" %}
   {%- elif holiday %}
     {%- set card = "social-card-holiday.png" %}
     {%- set card_alt = "The holiday special: Santa's newest helper. A tree hung with notes for lights, under a brass star" %}

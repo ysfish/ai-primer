@@ -16,12 +16,14 @@ every change made here.
   skill stays in `setup/`. After changing any skill (or `setup/SKILL.md` or
   `setup/WALKTHROUGH.md`), rebuild the downloads with `python3 skills/make_zips.py`;
   a check on each pull request fails if they're out of date.
-- The site is simple up front: the menu shows Home, Start here (`SET-ME-UP.md`), the
-  cheat sheet and the seasonal page (`SEASONAL.md`, now "New Year special"), and
-  everything else sits behind **The long version** (`LONG-VERSION.md`), like the technical
-  edition sits backstage. When the season changes, the old special moves to its own page
-  behind the door, like `HOLIDAY-SPECIAL.md`, and `SEASONAL.md` gets the new one, so its
-  address never changes. Keep the home page short; new material goes behind the door
+- The site is simple up front. The home page is the front door: it holds the three small
+  steps (an about-me note, a where-we-left-off note, one line added when the assistant
+  slips), so nobody has to click to get started. The menu shows Home, the cheat sheet,
+  Questions and the seasonal page (`SEASONAL.md`, now "New Year special"). Everything
+  else sits under **More**: Set me up (`SET-ME-UP.md`, the guided version), Getting your
+  first AI app, **The long version** (`LONG-VERSION.md`) and Backstage. When the season
+  changes, the old special moves to its own page behind the door, like
+  `HOLIDAY-SPECIAL.md`, and `SEASONAL.md` gets the new one, so its address never changes. Keep the home page short; new material goes behind the door
   unless a beginner needs it on day one.
 - The reading order is `nav:` and the cards on `LONG-VERSION.md`. When a page
   is added, moved or removed, update both in the same change, and its line in

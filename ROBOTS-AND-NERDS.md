@@ -1,7 +1,7 @@
 # For robots and nerds
 
 Every way into this guide that doesn't involve a mouse. If you'd rather click, the
-[Start here](SET-ME-UP.md) page does the same job with buttons.
+[Set me up](SET-ME-UP.md) page does the same job with buttons.
 
 The quickest one: paste this into any assistant that can read web pages.
 

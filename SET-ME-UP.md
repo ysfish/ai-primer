@@ -10,8 +10,9 @@ Your assistant can set up your notes with you. Copy one thing, paste it in, and 
 takes you through the rest, one small step at a time.
 
 **Only have ten minutes?** Start smaller:
-[the about-me note on the home page](README.md#try-it-in-ten-minutes) is one prompt to
-copy, and it's the part that helps most. Come back here when you'd like the rest.
+[the three small steps on the home page](README.md#try-it-in-ten-minutes) need nothing
+but your AI app and a notes app. This page is the guided version: the same steps and
+more, with your assistant asking the questions.
 
 **Don't have an AI app yet?** [Getting your first AI app](FIRST-APP.md) helps you pick
 one and get started.
