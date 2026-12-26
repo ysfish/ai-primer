@@ -23,8 +23,9 @@ every change made here.
   else sits under **More**: Set me up (`SET-ME-UP.md`, the guided version), Getting your
   first AI app, **The long version** (`LONG-VERSION.md`) and Backstage. When the season
   changes, the old special moves to its own page behind the door, like
-  `HOLIDAY-SPECIAL.md`, and `SEASONAL.md` gets the new one, so its address never changes. Keep the home page short; new material goes behind the door
-  unless a beginner needs it on day one.
+  `HOLIDAY-SPECIAL.md`, and `SEASONAL.md` gets the new one, so its address never changes.
+  Keep the home page short; new material goes behind the door unless a beginner needs it
+  on day one.
 - The reading order is `nav:` and the cards on `LONG-VERSION.md`. When a page
   is added, moved or removed, update both in the same change, and its line in
   `llms.txt` (the map for AI assistants; the build stops if a menu page is missing).

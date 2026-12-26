@@ -5,13 +5,18 @@
 
 Once the [habits](HABITS.md) are in place, these are the skills that make the biggest
 difference: how to ask, how to check what comes back, what to do when it goes wrong,
-and how to hand over more as trust grows.
+and how to hand over more as trust grows. After those come a few more habits, for when
+your notes grow.
 
 1. [Asking well](#asking-well)
 2. [Checking its work](#checking-its-work)
 3. [When things go sideways](#when-things-go-sideways)
 4. [Letting it do more over time](#letting-it-do-more-over-time)
-5. [Sharing a subject with someone else](#sharing-a-subject-with-someone-else)
+5. [Give each subject its own home](#give-each-subject-its-own-home)
+6. [Keep a someday list](#keep-a-someday-list)
+7. [Sort out the old stuff](#sort-out-the-old-stuff)
+8. [Keep your toolbox small](#keep-your-toolbox-small)
+9. [Sharing a subject with someone else](#sharing-a-subject-with-someone-else)
 
 ## Asking well
 
@@ -98,6 +103,117 @@ of something, and tell me what you added."
 Move one kind of job at a time, and write each change into your rules note so it sticks.
 Some things stay at step 2 however good it gets: paying, signing, deleting anything you
 can't get back, and anything that goes out in your name to someone new.
+
+## Give each subject its own home
+
+Instead of one endless conversation, or a pile of chats you can never find again, give
+each subject in your life its own place. Everything about that subject lives there: the
+documents, the notes, the decisions you've made.
+
+Some examples:
+
+| Subject | What lives there |
+|---------|------------------|
+| The house | appliance manuals, a repair log, quotes for repairs |
+| A family reunion | the guest list, the budget, the schedule, notes on the venue |
+| Patient handouts | your approved drafts, your clinic's style, reading-level guidelines |
+| Legal research | your memos, sources still to check, your office's formatting rules |
+| A volunteer role | meeting notes, the newsletter template, the year's calendar |
+| A hobby | recipes, the garden plan, knitting patterns, build notes |
+| Travel | trip plans, packing lists, places you'd go back to |
+| Learning something new | course notes, a reading list, questions to look up |
+
+**How to tell when something deserves its own home:** you keep coming back to it, it has
+its own papers, or it has its own rules ("handouts are always at a sixth-grade level").
+Everything else can share one catch-all home. Lots of people keep one called "Life
+admin" for the odd letter, form or quick question.
+
+**How to set it up, no tech needed:**
+
+- **In Claude:** make one Project for each subject. A Project keeps its own instructions
+  and its own files, and every conversation inside it can see them.
+- **In other AI apps:** look for Projects, or a feature like it that keeps
+  instructions and files together. Names change often, so
+  [Help me help you](HELP-ME-HELP-YOU.md#if-youre-using-a-different-assistant) says what
+  to look for.
+- **In any AI app at all:** keep a folder for each subject, on your computer or in
+  [a notes app on your phone](NOTES-ON-YOUR-PHONE.md), and attach or paste what you
+  need when you start a conversation.
+
+A few tips that help a lot:
+
+- Put a one-page "what's in here" note at the top of each home, with one line per
+  document. It helps you and the assistant find things.
+- Start with two or three subjects. Add a new one the first time it comes up, not
+  before.
+- Keep the names short and plain: "Garden", not "My Garden Project 2026 FINAL".
+
+A "what's in here" note can be this simple:
+
+> What's in here: The house
+>
+> - Appliance manuals: one file per appliance, named by room ("Kitchen dishwasher")
+> - Repair log: every repair, with the date, who did it and what it cost
+> - Roof quotes: the three quotes, plus my notes on each
+> - Someday list: things we'd like to do one day
+
+## Keep a someday list
+
+Good ideas show up at bad times. Keep one list per subject for "someday" ideas, each
+marked as a quick win or a big project. Writing an idea down lets you stop thinking about
+it without losing it. When you pick one up, it gets its own plan.
+
+> Someday list: the house
+>
+> - Quick win: label the breaker box
+> - Quick win: replace the weather strip on the back door
+> - Big project: turn the spare room into an office
+
+There's a template in [templates/IDEAS.example.md](templates/IDEAS.example.md).
+
+## Sort out the old stuff
+
+Got a folder of old documents, or a drawer of papers you've been meaning to deal with?
+Instead of tackling it all at once, ask the assistant for a list with one line per item
+and a suggestion for each:
+
+- **Keep:** it stays, tidied up and properly named.
+- **Note:** the useful bit becomes a short note, and the rest can go.
+- **Let go:** a duplicate, out of date, or easy to get again.
+- **Ask:** it needs your answer first.
+
+You tick the ones you agree with, and only those get done. A list for a kitchen drawer
+might start like this:
+
+> 1. Manual for the old dishwasher (replaced last year). Let go.
+> 2. Warranty card for the new fridge. Keep: file it in "The house" with the purchase
+>    date.
+> 3. Takeout menus. Let go: they're all online.
+> 4. Unopened letter from the insurance company. Ask: open it first.
+> 5. Notes from the old kitchen quote. Note: the contractor's name and number are worth
+>    keeping.
+
+It also helps to agree on a phrase like "retire it" for an old thing that was only ever
+a trial. The assistant writes a one-line note of what it was, then clears it away, with
+no long conversation about its history.
+
+## Keep your toolbox small
+
+AI apps let you add extras: connectors (links to your email, calendar and other apps),
+plug-ins and automations. They're tempting, and they pile up. With too many, the
+assistant has a harder time picking the right one. Every month or two, remove the ones
+you don't use. A good test: if you can't remember the last time you used it, you won't
+miss it.
+
+Look hardest at the ones that can act for you: send email or texts, spend or move
+money, place orders, post, or set up servers. A connector that only reads, like the
+weather or a recipe search, can't do much harm. One that acts is exactly what a
+sneaky email or web page would try to use, because the assistant reads those too.
+Keep it connected only while you need it, and set any spending limit the service
+offers.
+
+The same goes for anything that runs on a schedule, like a daily summary. After a few
+weeks, ask yourself whether it still tells you anything new. If not, switch it off.
 
 ## Sharing a subject with someone else
 

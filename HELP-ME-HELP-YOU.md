@@ -24,7 +24,7 @@ The notes keep paying off: every conversation after you write them starts furthe
 ahead than the last.
 
 1. [What I can and can't see](#what-i-can-and-cant-see)
-2. [The starter kit: five notes](#the-starter-kit-five-notes)
+2. [The starter kit](#the-starter-kit-five-notes)
 3. [What helps me most](#what-helps-me-most)
 4. [Where I go wrong](#where-i-go-wrong)
 5. [What you get back](#what-you-get-back)
@@ -48,10 +48,11 @@ the meeting is with their boss's boss, their dad doesn't hear well on the phone.
 can't guess those. When an answer from me feels generic, it's usually because I
 didn't have the one fact that would have made it specific.
 
-## The starter kit: five notes
+## The starter kit { #the-starter-kit-five-notes }
 
-If you build nothing else, build these. They're short, plain text, and you write each
-one once and add to it as you go.
+Start with two: **About me** and **Where we left off**. Add the other three when a
+subject grows. They're short, plain text, and you write each one once and add to it as
+you go.
 
 | Note | What it holds | How many |
 |------|---------------|----------|
@@ -62,7 +63,7 @@ one once and add to it as you go.
 | **What we decided** | Decisions and the reason for each | One per subject |
 
 The guide already covers [rules notes](HABITS.md#2-write-your-rules-down-once),
-["what's in here" notes](HABITS.md#1-give-each-subject-its-own-home) and
+["what's in here" notes](GETTING-BETTER.md#give-each-subject-its-own-home) and
 [where-we-left-off notes](HABITS.md#6-leave-yourself-a-where-we-left-off-note). The two
 I'd add are below.
 

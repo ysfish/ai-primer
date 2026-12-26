@@ -79,7 +79,8 @@ covers the everyday commands and how to undo things.
 
 ## One repo per subject, plus an index
 
-This is habit 1 from the guide, done with Git. Each subject gets its own private repo,
+This is [giving each subject its own home](GETTING-BETTER.md#give-each-subject-its-own-home),
+done with Git. Each subject gets its own private repo,
 and one small "index" repo keeps the list of all of them:
 
 ```
@@ -217,7 +218,8 @@ has fallen behind. A ready-to-edit version is in
 
 ## Letting it save without asking
 
-This is habit 3 from the guide, done with a settings file.
+This is ["could you please not?"](HABITS.md#3-could-you-please-not), done with a
+settings file.
 
 Even with good rules, the assistant had to stop and ask before every `git push`. So
 "put the plan in the repo" really meant "put the plan in the repo, then wait for me to

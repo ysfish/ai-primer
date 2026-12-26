@@ -34,33 +34,43 @@ needs. [More in the overture](OVERTURE.md).
 
 </div>
 
-## Three ideas behind all of it
+## Three steps and one rule
 
 <div class="sfc-cards sfc-cards--3" markdown>
 
 <div class="sfc-card" markdown>
 
-<span class="sfc-kicker">1 · Tuning Up</span>
+<span class="sfc-kicker">1 · Tell it who you are</span>
 <span class="sfc-big">It only knows what you tell it.</span>
 
-It can't see your last conversation or your papers unless something carries them over.
-Give it the letter, the file, the background.
+Write one short note about you, and paste it in when you start: who you are, your people,
+your limits on money and time.
 
 </div>
 
 <div class="sfc-card" markdown>
 
-<span class="sfc-kicker">2 · Rehearsal</span>
+<span class="sfc-kicker">2 · Leave a note when you stop</span>
+<span class="sfc-big">It forgets every session.</span>
+
+Before you close a chat, ask for a "where we left off" note. Next time, paste it in and
+start where you stopped.
+
+</div>
+
+<div class="sfc-card" markdown>
+
+<span class="sfc-kicker">3 · Fix the note, not the chat</span>
 <span class="sfc-big">Write it down once.</span>
 
-Anything you explain twice belongs in a note it reads every time: how you like things,
-what it may do alone, where a project stands.
+When it gets something wrong, add a line to a note. Anything you explain twice belongs in
+a note it reads every time.
 
 </div>
 
-<div class="sfc-card" markdown>
+<div class="sfc-card sfc-card--wide" markdown>
 
-<span class="sfc-kicker">3 · Performance</span>
+<span class="sfc-kicker">The one rule</span>
 <span class="sfc-big">You stay in charge.</span>
 
 It drafts, sorts and suggests. You decide. Anything that leaves your hands, costs money or
@@ -70,48 +80,55 @@ can't be undone waits for your yes.
 
 </div>
 
-## Start with five notes
+## Two notes to start
 
 Short, plain notes the assistant reads, so it doesn't start from zero each time. You don't
-have to write them yourself: [Help me help you](HELP-ME-HELP-YOU.md) shows how.
+have to write them yourself: [the home page](README.md#try-it-in-ten-minutes) has the
+prompts.
 
 <div class="sfc-notes" markdown>
 
 | Note | What's in it |
 |------|--------------|
 | **About me** | Who you are, your people, your limits on money and time. One note, shared by every subject. |
-| **How I like to work** | Your rules for one subject: what it may do on its own, and what waits for you. |
-| **What's in here** | One line per document in that subject's home. |
-| **What we decided** | Each decision, with the date and the reason. |
 | **Where we left off** | What you're doing, where it stands, one next step. Ask for it every time you stop. |
 
 </div>
 
-## The ten habits
+**Three more, when a subject grows.** [Help me help you](HELP-ME-HELP-YOU.md) shows how.
 
-From [the ten habits](HABITS.md), where each one has an example to copy.
+<div class="sfc-notes" markdown>
 
-<div class="sfc-two-col" markdown>
-
-1. **Give each subject its own home.** One Project or folder per subject, not one
-   endless chat.
-2. **Write your rules down once.** When it gets something wrong, add a rule so it sticks.
-3. **Could you please not?** Agree what it may do on its own. Anything that leaves your
-   hands waits for your yes.
-4. **Turn big jobs into small steps.** Each ends with a check you can see. The first
-   takes twenty minutes.
-5. **Try it before it's real.** Read the draft, see the changes, keep a copy of the
-   original.
-6. **Leave a "where we left off" note.** Next time, you start where you stopped.
-7. **Keep a someday list.** Write the idea down and get back to what you were doing.
-8. **Sort out the old stuff.** Keep, note, let go or ask. Only what you tick gets done.
-9. **Keep your toolbox small.** Link it to few other apps. Take most care with any that
-   can send, buy or post.
-10. **Keep private things private.** Passwords, ID numbers and bank numbers never go in.
+| Note | What's in it |
+|------|--------------|
+| **How I like to work** | Your rules for one subject: what it may do on its own, and what waits for you. |
+| **What's in here** | One line per document in that subject's home. |
+| **What we decided** | Each decision, with the date and the reason. |
 
 </div>
 
-**Start with the first three.** Add the rest as they come up.
+## The habits
+
+From [the habits](HABITS.md), where each one has an example to copy.
+
+<div class="sfc-two-col" markdown>
+
+- **Write your rules down once.** One short note per subject, read every time.
+- **Leave a "where we left off" note.** Next time, you start where you stopped.
+- **Fix the note, not the chat.** When it gets something wrong, add a line so it sticks.
+- **Could you please not?** Agree what it may do on its own. Anything that leaves your
+  hands waits for your yes.
+- **Try it before it's real.** Read the draft, see the changes, keep a copy of the
+  original.
+- **Keep private things private.** Passwords, ID numbers and bank numbers never go in.
+- **Turn big jobs into small steps.** Each ends with a check you can see. The first
+  takes twenty minutes.
+
+</div>
+
+**More, when your notes grow:** give each subject its own home, keep a someday list, sort
+out the old stuff, and keep your toolbox small. They're in
+[Getting better at it](GETTING-BETTER.md).
 
 ## Every session
 

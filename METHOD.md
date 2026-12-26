@@ -6,61 +6,72 @@
 how this guide was made, and how you can work the same way.*
 
 The Symphonic Method is a way of working with an AI assistant, the kind of app you chat
-with to get help writing, planning and sorting things out. Every habit in this guide came
-out of it. Think of the assistant as a gifted session player. It can play almost
-anything, but it has never heard your song, and it forgets every rehearsal as soon as it
-ends. The method is how you write the song down, so it can play its part anyway.
+with to get help writing, planning and sorting things out. Think of the assistant as a
+gifted session player. It can play almost anything, but it has never heard your song, and
+it forgets every rehearsal as soon as it ends. The method is how you write the song down,
+so it can play its part anyway.
 
-It's an easy loop: write it down, take a small step, check it, decide, and leave a note
-for next time. You repeat it as you work, and each pass tightens the music a little more.
+It comes to three steps and one rule. You repeat the steps as you work, and each time
+around, the notes get a little better, and so does the help.
 
 ## How it goes
 
-### 1. Write the chart
+### 1. Tell it who you are
 
-A chart is the sheet a session player reads from. Yours is a few plain notes: who you
-are, how you like things, and what the assistant may do on its own. It reads them at the
-start of every session, so you stop explaining yourself.
-[Help me help you](HELP-ME-HELP-YOU.md) shows you how to write them.
+*Write the chart.*
 
-### 2. Rehearse in small steps
+A chart is the sheet a session player reads from. Yours starts as one short note about
+you: who you are, the people you'll mention, your limits on money and time, and how you
+like things. Paste it in when you start, and you stop explaining yourself. It only knows
+what you tell it. [The home page](README.md#try-it-in-ten-minutes) has a prompt that
+writes the note with you.
 
-Big jobs get broken into steps small enough to start tonight, and each step ends with a
-check you can see. A plan like that survives a bad week, because there's always one
-small next step waiting. See [habit 4](HABITS.md#4-turn-big-jobs-into-small-steps).
+### 2. Leave a note when you stop
 
-### 3. Sound check before it's real
+*A note for the next session.*
 
-Before anything goes out, you look at it: the draft before it's sent, the list of
-changes before they're made. Nothing leaves your hands unheard. See
-[habit 5](HABITS.md#5-try-it-before-its-real).
+Before you close a chat, ask for a short "where we left off" note: what you were doing,
+where it stands, and one next step. It forgets every session, so the note remembers for
+it. Next time, you start there instead of from scratch. See
+[leave yourself a "where we left off" note](HABITS.md#6-leave-yourself-a-where-we-left-off-note).
 
-### 4. You call the take
+### 3. Fix the note, not the chat
+
+*Fix the chart, not the take.*
+
+Mistakes will happen. When the assistant gets something wrong, don't just correct it in
+the chat. Add a line to a note, so the same mistake doesn't come back. Anything you
+explain twice belongs in a note. That's how the chaos turns into a symphony: not all at
+once, but one fixed note at a time. See
+[fix the note, not the chat](HABITS.md#fix-the-note-not-the-chat).
+
+### The one rule: you stay in charge
+
+*You call the take.*
 
 The assistant drafts, sorts and suggests. You decide. Anything that's sent, bought,
 posted or can't be undone waits for your yes. See
-[habit 3](HABITS.md#3-could-you-please-not).
+[could you please not?](HABITS.md#3-could-you-please-not)
 
-### 5. Leave a note for the next session
+### When a job gets bigger
 
-When you stop, the assistant writes a short "where we left off" note: what you were
-doing, where it stands, and one next step. Next time, you start there instead of from
-scratch. See [habit 6](HABITS.md#6-leave-yourself-a-where-we-left-off-note).
-
-### And when a note falls flat
-
-Mistakes will happen. The method's answer is to fix the chart, not just the take.
-Whenever something goes wrong, the fix becomes a rule in your notes, so the same mistake
-doesn't come back. That's how the chaos turns into a symphony: not all at once, but one
-fixed note at a time.
+A few more things help. Break the job into steps small enough to start tonight, each
+ending with a check you can see
+([small steps](HABITS.md#4-turn-big-jobs-into-small-steps)). Look at it before it's real,
+the draft before it's sent and the list of changes before they're made: a sound check
+([try it before it's real](HABITS.md#5-try-it-before-its-real)). And give the subject its
+own notes, so nothing from one job bleeds into another
+([give each subject its own home](GETTING-BETTER.md#give-each-subject-its-own-home)).
 
 ## Try it yourself
 
 None of this needs GitHub or any technical skill. A notes app and the AI app you
-already use are enough. The quickest way in is to hand your assistant the walkthrough
-in [Let your assistant set you up](SET-ME-UP.md) and say "set me up". After that,
-[the skill set](SKILL-SET.md) puts the five moves into your assistant's hands, one
-skill at a time. The whole method fits on [one cheat sheet](CHEATSHEET.md), too.
+already use are enough. The quickest way in is the
+[three small steps on the home page](README.md#try-it-in-ten-minutes). If you'd rather be
+walked through it, hand your assistant the walkthrough in
+[Let your assistant set you up](SET-ME-UP.md) and say "set me up". After that,
+[the skill set](SKILL-SET.md) puts the method into your assistant's hands, one skill at a
+time. It all fits on [one cheat sheet](CHEATSHEET.md), too.
 
 ## For the curious: see it in action
 
