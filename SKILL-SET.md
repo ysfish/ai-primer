@@ -77,8 +77,8 @@ notes.
 
 ## Set me up
 
-The walkthrough that sets up your notes the first time: an about-me note, a home for one
-subject, your rules, one real task and a practice handoff. It's long, so it has
+The walkthrough that takes you through the method the first time: the three steps, then,
+if you like, a home for one subject and your rules for it. It's long, so it has
 [a page of its own](SET-ME-UP.md), with a copy button for the whole walkthrough.
 
 <a class="md-button" href="assets/downloads/skills/set-me-up.zip" download>Download set-me-up (zip)</a>
